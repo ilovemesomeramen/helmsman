@@ -1,0 +1,719 @@
+{
+ "meta": {
+  "generated_by": "scripts/charts/build_chart_data.py"
+ },
+ "chart": {
+  "name": "Kroatische Seekarte MK 16 Rogoznica – Split (OeSV Prüfungskarte)",
+  "note": "All chart work is drawn on this paper chart; it is not part of this repository.",
+  "extent_used": {
+   "lat_min": 43.286667,
+   "lat_max": 43.56,
+   "lon_min": 15.89,
+   "lon_max": 16.466667
+  }
+ },
+ "deviation_table": {
+  "by_MgK": {
+   "0": -2,
+   "10": 1,
+   "20": 3,
+   "30": 5,
+   "40": 7,
+   "50": 8,
+   "60": 9,
+   "70": 10,
+   "80": 10,
+   "90": 10,
+   "100": 9,
+   "110": 8,
+   "120": 7,
+   "130": 6,
+   "140": 6,
+   "150": 5,
+   "160": 4,
+   "170": 3,
+   "180": 2,
+   "190": 2,
+   "200": 1,
+   "210": -1,
+   "220": -2,
+   "230": -3,
+   "240": -4,
+   "250": -5,
+   "260": -6,
+   "270": -8,
+   "280": -9,
+   "290": -9,
+   "300": -10,
+   "310": -10,
+   "320": -9,
+   "330": -8,
+   "340": -6,
+   "350": -4,
+   "360": -2
+  },
+  "by_mwK": {
+   "0": -2,
+   "10": 1,
+   "20": 3,
+   "30": 5,
+   "40": 6,
+   "50": 7,
+   "60": 8,
+   "70": 9,
+   "80": 10,
+   "90": 10,
+   "100": 10,
+   "110": 9,
+   "120": 8,
+   "130": 7,
+   "140": 6,
+   "150": 5,
+   "160": 5,
+   "170": 3,
+   "180": 2,
+   "190": 2,
+   "200": 1,
+   "210": -1,
+   "220": -2,
+   "230": -3,
+   "240": -4,
+   "250": -6,
+   "260": -7,
+   "270": -9,
+   "280": -10,
+   "290": -10,
+   "300": -10,
+   "310": -9,
+   "320": -8,
+   "330": -7,
+   "340": -5,
+   "350": -3,
+   "360": -2
+  }
+ },
+ "moon_phases_2019": [
+  {
+   "phase": "Neumond",
+   "time": "2019-04-05T08:50"
+  },
+  {
+   "phase": "1. Viertel",
+   "time": "2019-04-12T19:05"
+  },
+  {
+   "phase": "Vollmond",
+   "time": "2019-04-19T11:12"
+  },
+  {
+   "phase": "letztes Viertel",
+   "time": "2019-04-26T22:18"
+  },
+  {
+   "phase": "Neumond",
+   "time": "2019-05-04T22:45"
+  },
+  {
+   "phase": "1. Viertel",
+   "time": "2019-05-12T01:12"
+  },
+  {
+   "phase": "Vollmond",
+   "time": "2019-05-18T21:11"
+  },
+  {
+   "phase": "letztes Viertel",
+   "time": "2019-05-26T16:33"
+  },
+  {
+   "phase": "Neumond",
+   "time": "2019-06-03T10:02"
+  },
+  {
+   "phase": "1. Viertel",
+   "time": "2019-06-10T05:59"
+  },
+  {
+   "phase": "Vollmond",
+   "time": "2019-06-17T08:30"
+  },
+  {
+   "phase": "letztes Viertel",
+   "time": "2019-06-25T09:46"
+  }
+ ],
+ "moon_phases_note": "Times in UT as printed on the OeSV sheet. Transcribed by hand from an image (Apr-Jun only).",
+ "tide_calendar": {
+  "name": "Punta Verde Mai 2019",
+  "datum": "Kartennull = Bezugsniveau",
+  "note": "Fictional practice port; graphic tide curve digitized in tide_curve.json."
+ },
+ "landmarks": [
+  {
+   "name": "Lf Balkun",
+   "lat": 43.47333,
+   "lon": 16.20333,
+   "text": "43°28,4' N / 016°12,2' E",
+   "roles": [
+    "bearing",
+    "described",
+    "transit"
+   ],
+   "light": "C Bl 3s 8m 3M"
+  },
+  {
+   "name": "Lf Borak",
+   "lat": 43.45,
+   "lon": 16.095,
+   "text": "43°27,0' N / 016°05,7' E",
+   "roles": [
+    "bearing"
+   ],
+   "light": null
+  },
+  {
+   "name": "Lf Drvenik V",
+   "lat": 43.45,
+   "lon": 16.15,
+   "text": "43°27,0' N / 016°09,0' E",
+   "roles": [
+    "bearing"
+   ],
+   "light": null
+  },
+  {
+   "name": "Lf Galera",
+   "lat": 43.47167,
+   "lon": 16.19167,
+   "text": "43°28,3' N / 016°11,5' E",
+   "roles": [
+    "bearing",
+    "transit"
+   ],
+   "light": null
+  },
+  {
+   "name": "Lf Hr Celice",
+   "lat": 43.50167,
+   "lon": 16.19833,
+   "text": "43°30,1' N / 016°11,9' E",
+   "roles": [
+    "bearing",
+    "described"
+   ],
+   "light": "B Bl (3) 10s 15m 6M"
+  },
+  {
+   "name": "Lf Hr Mulo",
+   "lat": 43.515,
+   "lon": 15.92333,
+   "text": "43°30,9' N / 015°55,4' E",
+   "roles": [
+    "bearing",
+    "transit"
+   ],
+   "light": null
+  },
+  {
+   "name": "Lf Kastela Mole",
+   "lat": 43.54667,
+   "lon": 16.40333,
+   "text": "43°32,8' N / 016°24,2' E",
+   "roles": [
+    "bearing"
+   ],
+   "light": null
+  },
+  {
+   "name": "Lf Malta",
+   "lat": 43.45333,
+   "lon": 16.11667,
+   "text": "43°27,2' N / 016°07,0' E",
+   "roles": [
+    "bearing",
+    "described"
+   ],
+   "light": "B Bl (2) 8s 11m 5M"
+  },
+  {
+   "name": "Lf Maslinica",
+   "lat": 43.395,
+   "lon": 16.20667,
+   "text": "43°23,7' N / 016°12,4' E",
+   "roles": [
+    "bearing",
+    "described"
+   ],
+   "light": "BC Bl 3s 10m 7/4M Sektor C 011° - 056°"
+  },
+  {
+   "name": "Lf Mrduja",
+   "lat": 43.33833,
+   "lon": 16.415,
+   "text": "43°20,3' N / 016°24,9' E",
+   "roles": [
+    "bearing",
+    "transit"
+   ],
+   "light": null
+  },
+  {
+   "name": "Lf Muljica",
+   "lat": 43.47333,
+   "lon": 16.01667,
+   "text": "43°28,4' N / 016°01,0' E",
+   "roles": [
+    "bearing",
+    "described"
+   ],
+   "light": "B Bl 3s 15m 5M"
+  },
+  {
+   "name": "Lf Murvica",
+   "lat": 43.46667,
+   "lon": 16.06167,
+   "text": "43°28,0' N / 016°03,7' E",
+   "roles": [
+    "bearing",
+    "described",
+    "transit"
+   ],
+   "light": "C DBl 8s 15m 7M"
+  },
+  {
+   "name": "Lf ODAS",
+   "lat": 43.52167,
+   "lon": 16.38,
+   "text": "43°31,3' N / 016°22,8' E",
+   "roles": [
+    "bearing",
+    "transit"
+   ],
+   "light": null
+  },
+  {
+   "name": "Lf Plic Garifulin",
+   "lat": 43.52,
+   "lon": 16.41833,
+   "text": "43°31,2' N / 016°25,1' E",
+   "roles": [
+    "transit"
+   ],
+   "light": null
+  },
+  {
+   "name": "Lf Plic Mlin",
+   "lat": 43.45,
+   "lon": 16.245,
+   "text": "43°27,0' N / 016°14,7' E",
+   "roles": [
+    "bearing",
+    "described",
+    "transit"
+   ],
+   "light": "B Bl (2) 10 s 7m 8M"
+  },
+  {
+   "name": "Lf Rt Artatur",
+   "lat": 43.47833,
+   "lon": 16.13333,
+   "text": "43°28,7' N / 016°08,0' E",
+   "roles": [
+    "bearing",
+    "described"
+   ],
+   "light": "C Bl 3s 8m 4M"
+  },
+  {
+   "name": "Lf Rt Bad",
+   "lat": 43.4,
+   "lon": 16.31,
+   "text": "43°24,0' N / 016°18,6' E",
+   "roles": [
+    "bearing",
+    "described"
+   ],
+   "light": "C Bl 3s 8m 4M Sektor C 018° - 288°"
+  },
+  {
+   "name": "Lf Rt Ciovo",
+   "lat": 43.48833,
+   "lon": 16.39833,
+   "text": "43°29,3' N / 016°23,9' E",
+   "roles": [
+    "bearing",
+    "transit"
+   ],
+   "light": null
+  },
+  {
+   "name": "Lf Rt Gradina",
+   "lat": 43.52333,
+   "lon": 15.96667,
+   "text": "43°31,4' N / 015°58,0' E",
+   "roles": [
+    "transit"
+   ],
+   "light": null
+  },
+  {
+   "name": "Lf Rt Livka",
+   "lat": 43.33,
+   "lon": 16.405,
+   "text": "43°19,8' N / 016°24,3' E",
+   "roles": [
+    "bearing",
+    "transit"
+   ],
+   "light": null
+  },
+  {
+   "name": "Lf Rt Marjan",
+   "lat": 43.50833,
+   "lon": 16.39333,
+   "text": "43°30,5' N / 016°23,6' E",
+   "roles": [
+    "bearing",
+    "transit"
+   ],
+   "light": null
+  },
+  {
+   "name": "Lf Rt Okruk",
+   "lat": 43.49667,
+   "lon": 16.20667,
+   "text": "43°29,8' N / 016°12,4' E",
+   "roles": [
+    "bearing",
+    "transit"
+   ],
+   "light": null
+  },
+  {
+   "name": "Lf Rt Pasike",
+   "lat": 43.455,
+   "lon": 16.07833,
+   "text": "43°27,3' N / 016°04,7' E",
+   "roles": [
+    "bearing",
+    "described",
+    "transit"
+   ],
+   "light": "B Bl (4) 15s 11m 7M"
+  },
+  {
+   "name": "Lf Rt Ploca",
+   "lat": 43.49333,
+   "lon": 15.975,
+   "text": "43°29,6' N / 015°58,5' E",
+   "roles": [
+    "bearing",
+    "described",
+    "transit"
+   ],
+   "light": "Z Bl 5s 9m 5M Sektor Z 199° - 288°"
+  },
+  {
+   "name": "Lf Rt Rat",
+   "lat": 43.395,
+   "lon": 16.33167,
+   "text": "43°23,7' N / 016°19,9' E",
+   "roles": [
+    "bearing"
+   ],
+   "light": null
+  },
+  {
+   "name": "Lf Rt Razanj",
+   "lat": 43.32,
+   "lon": 16.41333,
+   "text": "43°19,2' N / 016°24,8' E",
+   "roles": [
+    "bearing"
+   ],
+   "light": null
+  },
+  {
+   "name": "Lf Rt Sustipan",
+   "lat": 43.50333,
+   "lon": 16.43833,
+   "text": "43°30,2' N / 016°26,3' E",
+   "roles": [
+    "bearing",
+    "described"
+   ],
+   "light": "C Bl 6s 9m 5M"
+  },
+  {
+   "name": "Lf Slatine Ciovo",
+   "lat": 43.5,
+   "lon": 16.345,
+   "text": "43°30,0' N / 016°20,7' E",
+   "roles": [
+    "bearing",
+    "described"
+   ],
+   "light": "C Bl 3s 6m 3M"
+  },
+  {
+   "name": "Lf Smokvica V",
+   "lat": 43.51333,
+   "lon": 15.95333,
+   "text": "43°30,8' N / 015°57,2' E",
+   "roles": [
+    "bearing"
+   ],
+   "light": null
+  },
+  {
+   "name": "Lf Soltanski K W",
+   "lat": 43.40833,
+   "lon": 16.15167,
+   "text": "43°24,5' N / 016°09,1' E",
+   "roles": [
+    "bearing",
+    "described",
+    "transit"
+   ],
+   "light": "B Bl (2) 5s 3M"
+  },
+  {
+   "name": "Lf Split Pomorac",
+   "lat": 43.5,
+   "lon": 16.44833,
+   "text": "43°30,0' N / 016°26,9' E",
+   "roles": [
+    "bearing",
+    "described",
+    "transit"
+   ],
+   "light": "B Bl (2) 20s 10M"
+  },
+  {
+   "name": "Lf Stipanska",
+   "lat": 43.40667,
+   "lon": 16.17333,
+   "text": "43°24,4' N / 016°10,4' E",
+   "roles": [
+    "bearing",
+    "described",
+    "transit"
+   ],
+   "light": "Z Bl (2) 5s 8m 6M"
+  },
+  {
+   "name": "Lf Stomorska",
+   "lat": 43.37333,
+   "lon": 16.35833,
+   "text": "43°22,4' N / 016°21,5' E",
+   "roles": [
+    "bearing",
+    "described"
+   ],
+   "light": "C Bl (2) 5s 11m 3M"
+  },
+  {
+   "name": "Lf Südl Ciovo",
+   "lat": 43.465,
+   "lon": 16.30167,
+   "text": "43°27,9' N / 016°18,1' E",
+   "roles": [
+    "bearing"
+   ],
+   "light": null
+  },
+  {
+   "name": "Lf X Split",
+   "lat": 43.48833,
+   "lon": 16.45833,
+   "text": "43°29,3' N / 016°27,5' E",
+   "roles": [
+    "bearing",
+    "transit"
+   ],
+   "light": null
+  },
+  {
+   "name": "Lf Zaporinovac",
+   "lat": 43.47833,
+   "lon": 16.215,
+   "text": "43°28,7' N / 016°12,9' E",
+   "roles": [
+    "bearing",
+    "transit"
+   ],
+   "light": null
+  },
+  {
+   "name": "Lf nahe Rt Marjan",
+   "lat": 43.51333,
+   "lon": 16.39167,
+   "text": "43°30,8' N / 016°23,5' E",
+   "roles": [
+    "transit"
+   ],
+   "light": null
+  },
+  {
+   "name": "Sz Smokvica M",
+   "lat": 43.52,
+   "lon": 15.945,
+   "text": "43°31,2' N / 015°56,7' E",
+   "roles": [
+    "transit"
+   ],
+   "light": null
+  },
+  {
+   "name": "Sz Veli Brak",
+   "lat": 43.52833,
+   "lon": 15.91667,
+   "text": "43°31,7' N / 015°55,0' E",
+   "roles": [
+    "transit"
+   ],
+   "light": null
+  }
+ ],
+ "lights": [
+  {
+   "name": "Lf Balkun",
+   "characteristic": "C Bl 3s 8m 3M",
+   "description": "roter Blitz, Wiederkehr 3 Sek, FH 8 m, NTW 3 sm",
+   "sets": [
+    "KA203"
+   ]
+  },
+  {
+   "name": "Lf Hr Celice",
+   "characteristic": "B Bl (3) 10s 15m 6M",
+   "description": "weißer Blitz, 3-Grp, Wiederkehr 10 Sek, FH 15 m, NTW 6 sm",
+   "sets": [
+    "KA209"
+   ]
+  },
+  {
+   "name": "Lf Malta",
+   "characteristic": "B Bl (2) 8s 11m 5M",
+   "description": "weißer Blitz, 2-Grp, Wiederkehr 8 Sek, FH 11 m, NTW 5 sm",
+   "sets": [
+    "KA211"
+   ]
+  },
+  {
+   "name": "Lf Maslinica",
+   "characteristic": "BC Bl 3s 10m 7/4M Sektor C 011° - 056°",
+   "description": "weißer Blitz, Sektor rot, Wiederkehr 3 Sek, FH 10 m, NTW 7/4 sm; Sekt rot 011° - 056°",
+   "sets": [
+    "KA219"
+   ]
+  },
+  {
+   "name": "Lf Muljica",
+   "characteristic": "B Bl 3s 15m 5M",
+   "description": "weißer Blitz, Wiederkehr 3 Sek, FH 15 m, NTW 5 sm",
+   "sets": [
+    "KA201"
+   ]
+  },
+  {
+   "name": "Lf Murvica",
+   "characteristic": "C DBl 8s 15m 7M",
+   "description": "roter Blink, 8 Sek Wiederkehr, FH 15 m, NTW 7 sm",
+   "sets": [
+    "KA208",
+    "KA217",
+    "KA220"
+   ]
+  },
+  {
+   "name": "Lf Plic Mlin",
+   "characteristic": "B Bl (2) 10 s 7m 8M",
+   "description": "weißer Blitz, 2-Grp, 10 Sek Wiederkehr, FH 7 m, NTW 8 sm",
+   "sets": [
+    "KA207",
+    "KA210"
+   ]
+  },
+  {
+   "name": "Lf Rt Artatur",
+   "characteristic": "C Bl 3s 8m 4M",
+   "description": "roter Blitz, Wiederkehr 3 Sek, FH 8 m, NTW 4 sm",
+   "sets": [
+    "KA202"
+   ]
+  },
+  {
+   "name": "Lf Rt Bad",
+   "characteristic": "C Bl 3s 8m 4M Sektor C 018° - 288°",
+   "description": "roter Blitz, Wiederkehr 3 Sek, FH 8 m, NTW 4 sm; Sekt 018° - 288°",
+   "sets": [
+    "KA216"
+   ]
+  },
+  {
+   "name": "Lf Rt Pasike",
+   "characteristic": "B Bl (4) 15s 11m 7M",
+   "description": "weißer Blitz, 4-Grp, Wiederkehr 15 Sek, FH 11 m, NTW 7 sm",
+   "sets": [
+    "KA204"
+   ]
+  },
+  {
+   "name": "Lf Rt Ploca",
+   "characteristic": "Z Bl 5s 9m 5M Sektor Z 199° - 288°",
+   "description": "grüner Blitz, Wiederkehr 5 Sek, FH 9 m, NTW 5 sm; Sekt 199° - 288°",
+   "sets": [
+    "KA213"
+   ]
+  },
+  {
+   "name": "Lf Rt Sustipan",
+   "characteristic": "C Bl 6s 9m 5M",
+   "description": "roter Blitz, Wiederkehr 6 Sek, FH 9 m, NTW 5 sm",
+   "sets": [
+    "KA206"
+   ]
+  },
+  {
+   "name": "Lf Slatine Ciovo",
+   "characteristic": "C Bl 3s 6m 3M",
+   "description": "roter Blitz, Wiederkehr 3 Sek, FH 6 m, NTW 3 sm",
+   "sets": [
+    "KA215"
+   ]
+  },
+  {
+   "name": "Lf Soltanski K W",
+   "characteristic": "B Bl (2) 5s 3M",
+   "description": "weißer Blitz, 2-Grp, Wiederkehr 5 Sek, NTW 3 sm",
+   "sets": [
+    "KA218"
+   ]
+  },
+  {
+   "name": "Lf Split Pomorac",
+   "characteristic": "B Bl (2) 20s 10M",
+   "description": "weißer Blitz, 2-Grp, Wiederkehr 20 Sek, NTW 10 sm",
+   "sets": [
+    "KA214"
+   ]
+  },
+  {
+   "name": "Lf Stipanska",
+   "characteristic": "Z Bl (2) 5s 8m 6M",
+   "description": "grüner Blitz, 2-Grp, Wiederkehr 5 Sek, FH 8 m, NTW 6 sm",
+   "sets": [
+    "KA212"
+   ]
+  },
+  {
+   "name": "Lf Stomorska",
+   "characteristic": "C Bl (2) 5s 11m 3M",
+   "description": "roter Blitz, 2-Grp, Wiederkehr 5 Sek, FH 11 m, NTW 3 sm",
+   "sets": [
+    "KA205"
+   ]
+  }
+ ]
+}

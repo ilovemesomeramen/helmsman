@@ -1,0 +1,45 @@
+{
+  "_comment": "Hand-curated corrections applied by scripts/build.py on top of the parsed PDF. The parser stays faithful to the source; everything that deviates from the PDF text layer is listed here with a reason. Every entry must match exactly once, otherwise the build fails.",
+
+  "glyph_map": {
+    "_comment": "The PDF's embedded Tahoma subset has a broken ToUnicode table for three symbol glyphs. Verified by rendering the pages (PDF p.16 A011008, p.56-57 B0203xx, p.265-266 S0302xx).",
+    "¥": "√",
+    "ƻ": "Ω",
+    "Į": "α"
+  },
+
+  "text_fixes": [
+    { "id": "B030201", "field": "question",  "find": "@", "replace": "", "reason": "Stray '@' printed in the source PDF." },
+    { "id": "B030201", "field": "option:a",  "find": "@", "replace": "", "reason": "Stray '@' printed in the source PDF." },
+    { "id": "B030201", "field": "option:b",  "find": "@", "replace": "", "reason": "Stray '@' printed in the source PDF." },
+    { "id": "B030201", "field": "option:c",  "find": "@", "replace": "", "reason": "Stray '@' printed in the source PDF." },
+    { "id": "B030201", "field": "option:d",  "find": "@", "replace": "", "reason": "Stray '@' printed in the source PDF." },
+    { "id": "S030206", "field": "option:c",  "find": "90° < a < 180°", "replace": "90° < α < 180°", "reason": "Source uses Latin 'a' where all sibling options use the angle symbol α." },
+    { "id": "S030203", "field": "question",  "find": "Windeinfallswinkel a ", "replace": "Windeinfallswinkel α ", "reason": "Source stem uses Latin 'a' for the angle that the options write as α." },
+    { "id": "S030204", "field": "question",  "find": "Windeinfallswinkel a ", "replace": "Windeinfallswinkel α ", "reason": "Source stem uses Latin 'a' for the angle that the options write as α." },
+    { "id": "S030205", "field": "question",  "find": "Windeinfallswinkel a ", "replace": "Windeinfallswinkel α ", "reason": "Source stem uses Latin 'a' for the angle that the options write as α." },
+    { "id": "S030206", "field": "question",  "find": "Windeinfallswinkel a ", "replace": "Windeinfallswinkel α ", "reason": "Source stem uses Latin 'a' for the angle that the options write as α." }
+  ],
+
+  "family_overrides": [
+    { "id": "C090203D", "family": "C090202", "reason": "Code typo in source: the question ('Wie verhält man sich bei einem Seezeichen mit einem Zylinder als Toppzeichen?') is a variant of C090202A-C, not of the image question C090203." }
+  ],
+
+  "known_issues": [
+    { "id": "D010271", "severity": "blocking", "note": "Options a and c are identical ('1 langer Ton mindestens alle 2 Minuten') but only a is marked correct in the source, so the question cannot be answered fully correctly." },
+    { "id": "D010249", "severity": "info", "note": "Options c and d are identical in the source (both wrong); harmless." },
+    { "id": "E030106", "severity": "info", "note": "Options c and d are both 'Stratus' in the source (both wrong); harmless." }
+  ],
+
+  "cluster_links": [
+    { "families": ["A010102", "A010103"], "reason": "Paraphrase without variant suffix: same question about rudder effect ahead vs. astern." },
+    { "families": ["C090203", "C090410"], "reason": "Identical picture question ('Zu welchem Betonnungssystem gehört das abgebildete Seezeichen?') filed under two topics." }
+  ],
+
+  "cluster_unlinks": [],
+
+  "no_shuffle": {
+    "_comment": "Questions whose option order must be kept. Questions whose options are only the figure labels 1-4 are detected automatically; list additional ids here.",
+    "ids": []
+  }
+}

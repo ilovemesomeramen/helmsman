@@ -1,0 +1,4288 @@
+{
+ "meta": {
+  "generated_by": "scripts/charts/parse_official.py",
+  "count": 20
+ },
+ "sets": [
+  {
+   "id": "KA201",
+   "tide_id": "GA201",
+   "version_date": "21.02.2021",
+   "source": "sources/kartenarbeit/ka201_res.pdf",
+   "task1": {
+    "mw": 3,
+    "start": {
+     "lat": 43.49,
+     "lon": 15.9,
+     "text": "43°29,4' N / 015°54,0' E"
+    },
+    "start_time": 600,
+    "start_log": 700.0,
+    "waypoint": {
+     "lat": 43.35,
+     "lon": 15.983333,
+     "text": "43°21,0' N / 015°59,0' E"
+    },
+    "speed": 6.0,
+    "logge_time": 660,
+    "answers": {
+     "rwK": 156.5,
+     "MgK": 148.5,
+     "logge_pos": {
+      "lat": 43.398333,
+      "lon": 15.955,
+      "text": "43°23,9' N / 015°57,3' E"
+     },
+     "logge_log": 706.0,
+     "dist_to_wpt": 3.2,
+     "ete_min": 92,
+     "eta": 692
+    }
+   },
+   "task2": {
+    "mw": 3,
+    "fix_bearings": [
+     {
+      "name": "Lf Muljica",
+      "lat": 43.473333,
+      "lon": 16.016667,
+      "text": "43°28,4' N / 016°01,0' E",
+      "bearing": 315.0
+     },
+     {
+      "name": "Lf Malta",
+      "lat": 43.453333,
+      "lon": 16.116667,
+      "text": "43°27,2' N / 016°07,0' E",
+      "bearing": 15.0
+     }
+    ],
+    "fix_time": 960,
+    "fix_log": 900.0,
+    "MgK": 308.0,
+    "speed": 7.0,
+    "three_bearing_time": 1005,
+    "three_bearings": [
+     {
+      "name": "Lf Hr Mulo",
+      "lat": 43.515,
+      "lon": 15.923333,
+      "text": "43°30,9' N / 015°55,4' E",
+      "bearing": 312.0
+     },
+     {
+      "name": "Lf Muljica",
+      "lat": 43.473333,
+      "lon": 16.016667,
+      "text": "43°28,4' N / 016°01,0' E",
+      "bearing": 15.0
+     },
+     {
+      "name": "Lf Murvica",
+      "lat": 43.466667,
+      "lon": 16.061667,
+      "text": "43°28,0' N / 016°03,7' E",
+      "bearing": 77.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.41,
+      "lon": 16.096667,
+      "text": "43°24,6' N / 016°05,8' E"
+     },
+     "rwK": 301.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Muljica",
+      "lat": 43.473333,
+      "lon": 16.016667,
+      "text": "43°28,4' N / 016°01,0' E",
+      "characteristic": "B Bl 3s 15m 5M",
+      "description": "weißer Blitz, Wiederkehr 3 Sek, FH 15 m, NTW 5 sm"
+     }
+    }
+   },
+   "task3": {
+    "mw": 3,
+    "start": {
+     "lat": 43.55,
+     "lon": 15.916667,
+     "text": "43°33,0' N / 015°55,0' E"
+    },
+    "start_time": 660,
+    "start_log": 800.0,
+    "MgK": 220.0,
+    "speed": 6.0,
+    "wind_from": 315.0,
+    "wind_text": "NW",
+    "leeway": 4.0,
+    "transit": [
+     {
+      "name": "Sz Veli Brak",
+      "lat": 43.528333,
+      "lon": 15.916667,
+      "text": "43°31,7' N / 015°55,0' E"
+     },
+     {
+      "name": "Lf Hr Mulo",
+      "lat": 43.515,
+      "lon": 15.923333,
+      "text": "43°30,9' N / 015°55,4' E"
+     }
+    ],
+    "transit_MgK": 150.0,
+    "answers": {
+     "KdW": 217.0,
+     "deviation": 6.0
+    }
+   },
+   "task4": {
+    "mw": 3,
+    "start": {
+     "lat": 43.3,
+     "lon": 16.05,
+     "text": "43°18,0' N / 016°03,0' E"
+    },
+    "start_time": 840,
+    "start_log": 450.0,
+    "MgK": 40.0,
+    "speed": 4.0,
+    "obs_time": 930,
+    "obs_pos": {
+     "lat": 43.381667,
+     "lon": 16.126667,
+     "text": "43°22,9' N / 016°07,6' E"
+    },
+    "change_time": 930,
+    "new_MgK": 50.0,
+    "current": {
+     "dir": 315.0,
+     "kn": 1.2
+    },
+    "answers": {
+     "current": {
+      "dir": 310.0,
+      "kn": 1.1
+     },
+     "KueG": 43.5
+    }
+   },
+   "task5_sail": {
+    "mw": 3,
+    "start": {
+     "lat": 43.333333,
+     "lon": 16.166667,
+     "text": "43°20,0' N / 016°10,0' E"
+    },
+    "start_time": 540,
+    "start_log": 700.0,
+    "waypoint": {
+     "lat": 43.3,
+     "lon": 16.4,
+     "text": "43°18,0' N / 016°24,0' E"
+    },
+    "MgK": 40.0,
+    "speed": 6.0,
+    "wind_from": 90.0,
+    "wind_kn": 18.0,
+    "wind_text": "090° / 18 kn",
+    "leeway": 7.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 79.0,
+      "kn": 22.5
+     },
+     "KdW_after_tack": 137.0,
+     "ete_min": 149,
+     "eta": 689,
+     "log_at_target": 714.9
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-14T09:00",
+    "spring_delay_h": 36,
+    "spring_delay_text": "1 d 12 h",
+    "draft": 2.3,
+    "safety": 0.3,
+    "chart_depth": 1.9,
+    "answers": {
+     "tide_age": "Nippzeit",
+     "next_hw": "2019-05-14T19:37",
+     "next_lw": "2019-05-14T13:26",
+     "hw_height": 0.6,
+     "lw_height": -0.4,
+     "entry_from": "2019-05-15T06:52"
+    }
+   }
+  },
+  {
+   "id": "KA202",
+   "tide_id": "GA202",
+   "version_date": "21.02.2021",
+   "source": "sources/kartenarbeit/ka202_res.pdf",
+   "task1": {
+    "mw": 4,
+    "start": {
+     "lat": 43.5,
+     "lon": 16.403333,
+     "text": "43°30,0' N / 016°24,2' E"
+    },
+    "start_time": 580,
+    "start_log": 480.0,
+    "waypoint": {
+     "lat": 43.336667,
+     "lon": 16.426667,
+     "text": "43°20,2' N / 016°25,6' E"
+    },
+    "speed": 6.4,
+    "logge_time": 658,
+    "answers": {
+     "rwK": 174.0,
+     "MgK": 167.0,
+     "logge_pos": {
+      "lat": 43.361667,
+      "lon": 16.423333,
+      "text": "43°21,7' N / 016°25,4' E"
+     },
+     "logge_log": 488.3,
+     "dist_to_wpt": 1.6,
+     "ete_min": 92,
+     "eta": 672
+    }
+   },
+   "task2": {
+    "mw": 4,
+    "fix_bearings": [
+     {
+      "name": "Lf Balkun",
+      "lat": 43.473333,
+      "lon": 16.203333,
+      "text": "43°28,4' N / 016°12,2' E",
+      "bearing": 288.0
+     },
+     {
+      "name": "Lf Plic Mlin",
+      "lat": 43.45,
+      "lon": 16.245,
+      "text": "43°27,0' N / 016°14,7' E",
+      "bearing": 142.0
+     }
+    ],
+    "fix_time": 640,
+    "fix_log": 270.0,
+    "MgK": 272.0,
+    "speed": 6.0,
+    "three_bearing_time": 670,
+    "three_bearings": [
+     {
+      "name": "Lf Galera",
+      "lat": 43.471667,
+      "lon": 16.191667,
+      "text": "43°28,3' N / 016°11,5' E",
+      "bearing": 76.0
+     },
+     {
+      "name": "Lf Rt Artatur",
+      "lat": 43.478333,
+      "lon": 16.133333,
+      "text": "43°28,7' N / 016°08,0' E",
+      "bearing": 300.0
+     },
+     {
+      "name": "Lf Borak",
+      "lat": 43.45,
+      "lon": 16.095,
+      "text": "43°27,0' N / 016°05,7' E",
+      "bearing": 238.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.466667,
+      "lon": 16.228333,
+      "text": "43°28,0' N / 016°13,7' E"
+     },
+     "rwK": 268.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Rt Artatur",
+      "lat": 43.478333,
+      "lon": 16.133333,
+      "text": "43°28,7' N / 016°08,0' E",
+      "characteristic": "C Bl 3s 8m 4M",
+      "description": "roter Blitz, Wiederkehr 3 Sek, FH 8 m, NTW 4 sm"
+     }
+    }
+   },
+   "task3": {
+    "mw": 4,
+    "start": {
+     "lat": 43.55,
+     "lon": 15.9,
+     "text": "43°33,0' N / 015°54,0' E"
+    },
+    "start_time": 700,
+    "start_log": 66.0,
+    "MgK": 160.0,
+    "speed": 7.0,
+    "wind_from": 90.0,
+    "wind_text": "E",
+    "leeway": 6.0,
+    "transit": [
+     {
+      "name": "Lf Hr Mulo",
+      "lat": 43.515,
+      "lon": 15.923333,
+      "text": "43°30,9' N / 015°55,4' E"
+     },
+     {
+      "name": "Lf Rt Ploca",
+      "lat": 43.493333,
+      "lon": 15.975,
+      "text": "43°29,6' N / 015°58,5' E"
+     }
+    ],
+    "transit_MgK": 112.0,
+    "answers": {
+     "KdW": 174.0,
+     "deviation": 4.0
+    }
+   },
+   "task4": {
+    "mw": 4,
+    "start": {
+     "lat": 43.461667,
+     "lon": 15.933333,
+     "text": "43°27,7' N / 015°56,0' E"
+    },
+    "start_time": 815,
+    "start_log": 77.0,
+    "MgK": 102.0,
+    "speed": 5.4,
+    "obs_time": 905,
+    "obs_pos": {
+     "lat": 43.398333,
+     "lon": 16.071667,
+     "text": "43°23,9' N / 016°04,3' E"
+    },
+    "change_time": 905,
+    "new_MgK": 92.0,
+    "current": {
+     "dir": 260.0,
+     "kn": 1.0
+    },
+    "answers": {
+     "current": {
+      "dir": 254.0,
+      "kn": 0.9
+     },
+     "KueG": 111.5
+    }
+   },
+   "task5_sail": {
+    "mw": 4,
+    "start": {
+     "lat": 43.29,
+     "lon": 16.166667,
+     "text": "43°17,4' N / 016°10,0' E"
+    },
+    "start_time": 730,
+    "start_log": 100.0,
+    "waypoint": {
+     "lat": 43.323333,
+     "lon": 16.403333,
+     "text": "43°19,4' N / 016°24,2' E"
+    },
+    "MgK": 19.0,
+    "speed": 3.5,
+    "wind_from": 65.0,
+    "wind_kn": 9.0,
+    "wind_text": "065° / 9 kn",
+    "leeway": 6.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 53.0,
+      "kn": 11.7
+     },
+     "KdW_after_tack": 110.0,
+     "ete_min": 248,
+     "eta": 978,
+     "log_at_target": 114.4
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-11T12:00",
+    "spring_delay_h": 24,
+    "spring_delay_text": "1 d",
+    "draft": 2.0,
+    "safety": 0.3,
+    "chart_depth": 1.9,
+    "answers": {
+     "tide_age": "Nippzeit",
+     "next_hw": "2019-05-11T15:34",
+     "next_lw": "2019-05-11T21:48",
+     "hw_height": 0.3,
+     "lw_height": -0.4,
+     "entry_from": "2019-05-12T02:06"
+    }
+   }
+  },
+  {
+   "id": "KA203",
+   "tide_id": "GA203",
+   "version_date": "21.02.2021",
+   "source": "sources/kartenarbeit/ka203_res.pdf",
+   "task1": {
+    "mw": -3,
+    "start": {
+     "lat": 43.336667,
+     "lon": 16.426667,
+     "text": "43°20,2' N / 016°25,6' E"
+    },
+    "start_time": 870,
+    "start_log": 420.0,
+    "waypoint": {
+     "lat": 43.488333,
+     "lon": 16.281667,
+     "text": "43°29,3' N / 016°16,9' E"
+    },
+    "speed": 5.0,
+    "logge_time": 966,
+    "answers": {
+     "rwK": 325.0,
+     "MgK": 335.0,
+     "logge_pos": {
+      "lat": 43.446667,
+      "lon": 16.321667,
+      "text": "43°26,8' N / 016°19,3' E"
+     },
+     "logge_log": 428.0,
+     "dist_to_wpt": 3.1,
+     "ete_min": 133,
+     "eta": 1003
+    }
+   },
+   "task2": {
+    "mw": -3,
+    "fix_bearings": [
+     {
+      "name": "Lf Plic Mlin",
+      "lat": 43.45,
+      "lon": 16.245,
+      "text": "43°27,0' N / 016°14,7' E",
+      "bearing": 310.0
+     },
+     {
+      "name": "Lf Rt Bad",
+      "lat": 43.4,
+      "lon": 16.31,
+      "text": "43°24,0' N / 016°18,6' E",
+      "bearing": 168.0
+     }
+    ],
+    "fix_time": 930,
+    "fix_log": 510.0,
+    "MgK": 306.0,
+    "speed": 5.0,
+    "three_bearing_time": 965,
+    "three_bearings": [
+     {
+      "name": "Lf Plic Mlin",
+      "lat": 43.45,
+      "lon": 16.245,
+      "text": "43°27,0' N / 016°14,7' E",
+      "bearing": 43.0
+     },
+     {
+      "name": "Lf Balkun",
+      "lat": 43.473333,
+      "lon": 16.203333,
+      "text": "43°28,4' N / 016°12,2' E",
+      "bearing": 329.0
+     },
+     {
+      "name": "Lf Stipanska",
+      "lat": 43.406667,
+      "lon": 16.173333,
+      "text": "43°24,4' N / 016°10,4' E",
+      "bearing": 242.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.416667,
+      "lon": 16.303333,
+      "text": "43°25,0' N / 016°18,2' E"
+     },
+     "rwK": 293.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Balkun",
+      "lat": 43.473333,
+      "lon": 16.203333,
+      "text": "43°28,4' N / 016°12,2' E",
+      "characteristic": "C Bl 3s 8m 3M",
+      "description": "roter Blitz, Wiederkehr 3 Sek, FH 8 m, NTW 3 sm"
+     }
+    }
+   },
+   "task3": {
+    "mw": -3,
+    "start": {
+     "lat": 43.461667,
+     "lon": 16.0,
+     "text": "43°27,7' N / 016°00,0' E"
+    },
+    "start_time": 990,
+    "start_log": 107.0,
+    "MgK": 322.0,
+    "speed": 7.0,
+    "wind_from": 0.0,
+    "wind_text": "N",
+    "leeway": 10.0,
+    "transit": [
+     {
+      "name": "Lf Hr Mulo",
+      "lat": 43.515,
+      "lon": 15.923333,
+      "text": "43°30,9' N / 015°55,4' E"
+     },
+     {
+      "name": "Sz Smokvica M",
+      "lat": 43.52,
+      "lon": 15.945,
+      "text": "43°31,2' N / 015°56,7' E"
+     }
+    ],
+    "transit_MgK": 70.0,
+    "answers": {
+     "KdW": 300.0,
+     "deviation": 6.5
+    }
+   },
+   "task4": {
+    "mw": -3,
+    "start": {
+     "lat": 43.316667,
+     "lon": 16.25,
+     "text": "43°19,0' N / 016°15,0' E"
+    },
+    "start_time": 435,
+    "start_log": 428.0,
+    "MgK": 280.0,
+    "speed": 4.4,
+    "obs_time": 540,
+    "obs_pos": {
+     "lat": 43.338333,
+     "lon": 16.07,
+     "text": "43°20,3' N / 016°04,2' E"
+    },
+    "change_time": 540,
+    "new_MgK": 270.0,
+    "current": {
+     "dir": 360.0,
+     "kn": 1.0
+    },
+    "answers": {
+     "current": {
+      "dir": 354.0,
+      "kn": 0.9
+     },
+     "KueG": 272.0
+    }
+   },
+   "task5_sail": {
+    "mw": -3,
+    "start": {
+     "lat": 43.376667,
+     "lon": 16.006667,
+     "text": "43°22,6' N / 016°00,4' E"
+    },
+    "start_time": 1044,
+    "start_log": 318.0,
+    "waypoint": {
+     "lat": 43.468333,
+     "lon": 16.056667,
+     "text": "43°28,1' N / 016°03,4' E"
+    },
+    "MgK": 330.0,
+    "speed": 4.0,
+    "wind_from": 360.0,
+    "wind_kn": 10.0,
+    "wind_text": "360° / 10 kn",
+    "leeway": 4.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 347.5,
+      "kn": 13.1
+     },
+     "KdW_after_tack": 45.0,
+     "ete_min": 117,
+     "eta": 1161,
+     "log_at_target": 325.8
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-04T18:00",
+    "spring_delay_h": 24,
+    "spring_delay_text": "1 d",
+    "draft": 2.5,
+    "safety": 0.3,
+    "chart_depth": 1.9,
+    "answers": {
+     "tide_age": "Springzeit",
+     "next_hw": "2019-05-04T22:54",
+     "next_lw": "2019-05-05T05:08",
+     "hw_height": 0.9,
+     "lw_height": -0.5,
+     "entry_from": "2019-05-04T22:40"
+    }
+   }
+  },
+  {
+   "id": "KA204",
+   "tide_id": "GA204",
+   "version_date": "21.02.2021",
+   "source": "sources/kartenarbeit/ka204_res.pdf",
+   "task1": {
+    "mw": 4,
+    "start": {
+     "lat": 43.311667,
+     "lon": 15.93,
+     "text": "43°18,7' N / 015°55,8' E"
+    },
+    "start_time": 790,
+    "start_log": 220.0,
+    "waypoint": {
+     "lat": 43.443333,
+     "lon": 16.081667,
+     "text": "43°26,6' N / 016°04,9' E"
+    },
+    "speed": 5.6,
+    "logge_time": 865,
+    "answers": {
+     "rwK": 40.0,
+     "MgK": 30.5,
+     "logge_pos": {
+      "lat": 43.401667,
+      "lon": 16.033333,
+      "text": "43°24,1' N / 016°02,0' E"
+     },
+     "logge_log": 227.0,
+     "dist_to_wpt": 3.3,
+     "ete_min": 110,
+     "eta": 900
+    }
+   },
+   "task2": {
+    "mw": 4,
+    "fix_bearings": [
+     {
+      "name": "Lf Hr Mulo",
+      "lat": 43.515,
+      "lon": 15.923333,
+      "text": "43°30,9' N / 015°55,4' E",
+      "bearing": 317.0
+     },
+     {
+      "name": "Lf Smokvica V",
+      "lat": 43.513333,
+      "lon": 15.953333,
+      "text": "43°30,8' N / 015°57,2' E",
+      "bearing": 18.0
+     }
+    ],
+    "fix_time": 516,
+    "fix_log": 117.0,
+    "MgK": 120.0,
+    "speed": 6.2,
+    "three_bearing_time": 559,
+    "three_bearings": [
+     {
+      "name": "Lf Muljica",
+      "lat": 43.473333,
+      "lon": 16.016667,
+      "text": "43°28,4' N / 016°01,0' E",
+      "bearing": 342.0
+     },
+     {
+      "name": "Lf Rt Pasike",
+      "lat": 43.455,
+      "lon": 16.078333,
+      "text": "43°27,3' N / 016°04,7' E",
+      "bearing": 86.0
+     },
+     {
+      "name": "Lf Murvica",
+      "lat": 43.466667,
+      "lon": 16.061667,
+      "text": "43°28,0' N / 016°03,7' E",
+      "bearing": 60.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.496667,
+      "lon": 15.943333,
+      "text": "43°29,8' N / 015°56,6' E"
+     },
+     "rwK": 131.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Rt Pasike",
+      "lat": 43.455,
+      "lon": 16.078333,
+      "text": "43°27,3' N / 016°04,7' E",
+      "characteristic": "B Bl (4) 15s 11m 7M",
+      "description": "weißer Blitz, 4-Grp, Wiederkehr 15 Sek, FH 11 m, NTW 7 sm"
+     }
+    }
+   },
+   "task3": {
+    "mw": 4,
+    "start": {
+     "lat": 43.44,
+     "lon": 16.203333,
+     "text": "43°26,4' N / 016°12,2' E"
+    },
+    "start_time": 1348,
+    "start_log": 66.0,
+    "MgK": 15.0,
+    "speed": 6.0,
+    "wind_from": 315.0,
+    "wind_text": "NW",
+    "leeway": 5.0,
+    "transit": [
+     {
+      "name": "Lf Zaporinovac",
+      "lat": 43.478333,
+      "lon": 16.215,
+      "text": "43°28,7' N / 016°12,9' E"
+     },
+     {
+      "name": "Lf Rt Okruk",
+      "lat": 43.496667,
+      "lon": 16.206667,
+      "text": "43°29,8' N / 016°12,4' E"
+     }
+    ],
+    "transit_MgK": 347.0,
+    "answers": {
+     "KdW": 26.0,
+     "deviation": -9.0
+    }
+   },
+   "task4": {
+    "mw": 4,
+    "start": {
+     "lat": 43.411667,
+     "lon": 16.166667,
+     "text": "43°24,7' N / 016°10,0' E"
+    },
+    "start_time": 885,
+    "start_log": 3.0,
+    "MgK": 191.0,
+    "speed": 5.0,
+    "obs_time": 933,
+    "obs_pos": {
+     "lat": 43.358333,
+     "lon": 16.12,
+     "text": "43°21,5' N / 016°07,2' E"
+    },
+    "change_time": 933,
+    "new_MgK": 180.0,
+    "current": {
+     "dir": 315.0,
+     "kn": 1.5
+    },
+    "answers": {
+     "current": {
+      "dir": 306.0,
+      "kn": 1.3
+     },
+     "KueG": 202.0
+    }
+   },
+   "task5_sail": {
+    "mw": 4,
+    "start": {
+     "lat": 43.395,
+     "lon": 16.326667,
+     "text": "43°23,7' N / 016°19,6' E"
+    },
+    "start_time": 1220,
+    "start_log": 30.0,
+    "waypoint": {
+     "lat": 43.5,
+     "lon": 16.436667,
+     "text": "43°30,0' N / 016°26,2' E"
+    },
+    "MgK": 71.0,
+    "speed": 5.8,
+    "wind_from": 45.0,
+    "wind_kn": 16.0,
+    "wind_text": "045° / 16 kn",
+    "leeway": 8.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 57.0,
+      "kn": 20.3
+     },
+     "KdW_after_tack": 357.0,
+     "ete_min": 121,
+     "eta": 1341,
+     "log_at_target": 41.7
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-26T15:00",
+    "spring_delay_h": 36,
+    "spring_delay_text": "1 d 12 h",
+    "draft": 2.0,
+    "safety": 0.3,
+    "chart_depth": 1.9,
+    "answers": {
+     "tide_age": "Nippzeit",
+     "next_hw": "2019-05-26T16:21",
+     "next_lw": "2019-05-26T22:37",
+     "hw_height": 0.3,
+     "lw_height": -0.2,
+     "entry_from": "2019-05-27T03:08"
+    }
+   }
+  },
+  {
+   "id": "KA205",
+   "tide_id": "GA205",
+   "version_date": "21.02.2021",
+   "source": "sources/kartenarbeit/ka205_res.pdf",
+   "task1": {
+    "mw": -2,
+    "start": {
+     "lat": 43.488333,
+     "lon": 16.28,
+     "text": "43°29,3' N / 016°16,8' E"
+    },
+    "start_time": 770,
+    "start_log": 521.0,
+    "waypoint": {
+     "lat": 43.393333,
+     "lon": 16.135,
+     "text": "43°23,6' N / 016°08,1' E"
+    },
+    "speed": 4.6,
+    "logge_time": 835,
+    "answers": {
+     "rwK": 228.0,
+     "MgK": 233.0,
+     "logge_pos": {
+      "lat": 43.433333,
+      "lon": 16.195,
+      "text": "43°26,0' N / 016°11,7' E"
+     },
+     "logge_log": 526.0,
+     "dist_to_wpt": 3.5,
+     "ete_min": 111,
+     "eta": 881
+    }
+   },
+   "task2": {
+    "mw": -2,
+    "fix_bearings": [
+     {
+      "name": "Lf Rt Marjan",
+      "lat": 43.508333,
+      "lon": 16.393333,
+      "text": "43°30,5' N / 016°23,6' E",
+      "bearing": 332.0
+     },
+     {
+      "name": "Lf Rt Sustipan",
+      "lat": 43.503333,
+      "lon": 16.438333,
+      "text": "43°30,2' N / 016°26,3' E",
+      "bearing": 2.0
+     }
+    ],
+    "fix_time": 390,
+    "fix_log": 360.0,
+    "MgK": 222.0,
+    "speed": 5.0,
+    "three_bearing_time": 438,
+    "three_bearings": [
+     {
+      "name": "Lf Rt Rat",
+      "lat": 43.395,
+      "lon": 16.331667,
+      "text": "43°23,7' N / 016°19,9' E",
+      "bearing": 289.0
+     },
+     {
+      "name": "Lf Stomorska",
+      "lat": 43.373333,
+      "lon": 16.358333,
+      "text": "43°22,4' N / 016°21,5' E",
+      "bearing": 251.0
+     },
+     {
+      "name": "Lf Rt Razanj",
+      "lat": 43.32,
+      "lon": 16.413333,
+      "text": "43°19,2' N / 016°24,8' E",
+      "bearing": 175.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.451667,
+      "lon": 16.438333,
+      "text": "43°27,1' N / 016°26,3' E"
+     },
+     "rwK": 218.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Stomorska",
+      "lat": 43.373333,
+      "lon": 16.358333,
+      "text": "43°22,4' N / 016°21,5' E",
+      "characteristic": "C Bl (2) 5s 11m 3M",
+      "description": "roter Blitz, 2-Grp, Wiederkehr 5 Sek, FH 11 m, NTW 3 sm"
+     }
+    }
+   },
+   "task3": {
+    "mw": -2,
+    "start": {
+     "lat": 43.476667,
+     "lon": 16.145,
+     "text": "43°28,6' N / 016°08,7' E"
+    },
+    "start_time": 165,
+    "start_log": 542.0,
+    "MgK": 120.0,
+    "speed": 6.0,
+    "wind_from": 180.0,
+    "wind_text": "S",
+    "leeway": 4.0,
+    "transit": [
+     {
+      "name": "Lf Balkun",
+      "lat": 43.473333,
+      "lon": 16.203333,
+      "text": "43°28,4' N / 016°12,2' E"
+     },
+     {
+      "name": "Lf Zaporinovac",
+      "lat": 43.478333,
+      "lon": 16.215,
+      "text": "43°28,7' N / 016°12,9' E"
+     }
+    ],
+    "transit_MgK": 53.0,
+    "answers": {
+     "KdW": 121.0,
+     "deviation": 7.0
+    }
+   },
+   "task4": {
+    "mw": -2,
+    "start": {
+     "lat": 43.32,
+     "lon": 16.05,
+     "text": "43°19,2' N / 016°03,0' E"
+    },
+    "start_time": 1065,
+    "start_log": 547.0,
+    "MgK": 82.0,
+    "speed": 7.0,
+    "obs_time": 1101,
+    "obs_pos": {
+     "lat": 43.306667,
+     "lon": 16.148333,
+     "text": "43°18,4' N / 016°08,9' E"
+    },
+    "change_time": 1101,
+    "new_MgK": 62.0,
+    "current": {
+     "dir": 180.0,
+     "kn": 1.5
+    },
+    "answers": {
+     "current": {
+      "dir": 173.5,
+      "kn": 1.3
+     },
+     "KueG": 81.0
+    }
+   },
+   "task5_sail": {
+    "mw": -2,
+    "start": {
+     "lat": 43.366667,
+     "lon": 16.01,
+     "text": "43°22,0' N / 016°00,6' E"
+    },
+    "start_time": 317,
+    "start_log": 350.0,
+    "waypoint": {
+     "lat": 43.495,
+     "lon": 15.97,
+     "text": "43°29,7' N / 015°58,2' E"
+    },
+    "MgK": 25.0,
+    "speed": 3.5,
+    "wind_from": 330.0,
+    "wind_kn": 20.0,
+    "wind_text": "330° / 20 kn",
+    "leeway": 8.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 338.5,
+      "kn": 21.7
+     },
+     "KdW_after_tack": 265.0,
+     "ete_min": 306,
+     "eta": 623,
+     "log_at_target": 367.8
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-26T14:00",
+    "spring_delay_h": 36,
+    "spring_delay_text": "1 d 12 h",
+    "draft": 2.0,
+    "safety": 0.3,
+    "chart_depth": 1.7,
+    "answers": {
+     "tide_age": "Nippzeit",
+     "next_hw": "2019-05-26T16:21",
+     "next_lw": "2019-05-26T22:37",
+     "hw_height": 0.3,
+     "lw_height": -0.2,
+     "entry_from": "2019-05-27T05:06"
+    }
+   }
+  },
+  {
+   "id": "KA206",
+   "tide_id": "GA206",
+   "version_date": "21.02.2021",
+   "source": "sources/kartenarbeit/ka206_res.pdf",
+   "task1": {
+    "mw": 5,
+    "start": {
+     "lat": 43.435,
+     "lon": 15.933333,
+     "text": "43°26,1' N / 015°56,0' E"
+    },
+    "start_time": 623,
+    "start_log": 320.0,
+    "waypoint": {
+     "lat": 43.408333,
+     "lon": 16.123333,
+     "text": "43°24,5' N / 016°07,4' E"
+    },
+    "speed": 4.1,
+    "logge_time": 673,
+    "answers": {
+     "rwK": 101.0,
+     "MgK": 86.0,
+     "logge_pos": {
+      "lat": 43.425,
+      "lon": 16.01,
+      "text": "43°25,5' N / 016°00,6' E"
+     },
+     "logge_log": 323.4,
+     "dist_to_wpt": 5.0,
+     "ete_min": 123,
+     "eta": 746
+    }
+   },
+   "task2": {
+    "mw": 5,
+    "fix_bearings": [
+     {
+      "name": "Lf Plic Mlin",
+      "lat": 43.45,
+      "lon": 16.245,
+      "text": "43°27,0' N / 016°14,7' E",
+      "bearing": 279.0
+     },
+     {
+      "name": "Lf Rt Bad",
+      "lat": 43.4,
+      "lon": 16.31,
+      "text": "43°24,0' N / 016°18,6' E",
+      "bearing": 170.0
+     }
+    ],
+    "fix_time": 1085,
+    "fix_log": 508.0,
+    "MgK": 61.0,
+    "speed": 4.7,
+    "three_bearing_time": 1155,
+    "three_bearings": [
+     {
+      "name": "Lf Rt Marjan",
+      "lat": 43.508333,
+      "lon": 16.393333,
+      "text": "43°30,5' N / 016°23,6' E",
+      "bearing": 325.0
+     },
+     {
+      "name": "Lf Rt Sustipan",
+      "lat": 43.503333,
+      "lon": 16.438333,
+      "text": "43°30,2' N / 016°26,3' E",
+      "bearing": 3.0
+     },
+     {
+      "name": "Lf X Split",
+      "lat": 43.488333,
+      "lon": 16.458333,
+      "text": "43°29,3' N / 016°27,5' E",
+      "bearing": 55.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.438333,
+      "lon": 16.305,
+      "text": "43°26,3' N / 016°18,3' E"
+     },
+     "rwK": 75.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Rt Sustipan",
+      "lat": 43.503333,
+      "lon": 16.438333,
+      "text": "43°30,2' N / 016°26,3' E",
+      "characteristic": "C Bl 6s 9m 5M",
+      "description": "roter Blitz, Wiederkehr 6 Sek, FH 9 m, NTW 5 sm"
+     }
+    }
+   },
+   "task3": {
+    "mw": 5,
+    "start": {
+     "lat": 43.33,
+     "lon": 16.283333,
+     "text": "43°19,8' N / 016°17,0' E"
+    },
+    "start_time": 1220,
+    "start_log": 400.0,
+    "MgK": 112.0,
+    "speed": 5.5,
+    "wind_from": 157.5,
+    "wind_text": "SSE",
+    "leeway": 10.0,
+    "transit": [
+     {
+      "name": "Lf Rt Livka",
+      "lat": 43.33,
+      "lon": 16.405,
+      "text": "43°19,8' N / 016°24,3' E"
+     },
+     {
+      "name": "Lf Mrduja",
+      "lat": 43.338333,
+      "lon": 16.415,
+      "text": "43°20,3' N / 016°24,9' E"
+     }
+    ],
+    "transit_MgK": 30.0,
+    "answers": {
+     "KdW": 115.0,
+     "deviation": 6.5
+    }
+   },
+   "task4": {
+    "mw": 5,
+    "start": {
+     "lat": 43.461667,
+     "lon": 16.066667,
+     "text": "43°27,7' N / 016°04,0' E"
+    },
+    "start_time": 460,
+    "start_log": 470.0,
+    "MgK": 278.0,
+    "speed": 6.3,
+    "obs_time": 502,
+    "obs_pos": {
+     "lat": 43.458333,
+     "lon": 15.956667,
+     "text": "43°27,5' N / 015°57,4' E"
+    },
+    "change_time": 502,
+    "new_MgK": 290.0,
+    "current": {
+     "dir": 225.0,
+     "kn": 1.0
+    },
+    "answers": {
+     "current": {
+      "dir": 217.5,
+      "kn": 0.9
+     },
+     "KueG": 278.5
+    }
+   },
+   "task5_sail": {
+    "mw": 5,
+    "start": {
+     "lat": 43.3,
+     "lon": 16.116667,
+     "text": "43°18,0' N / 016°07,0' E"
+    },
+    "start_time": 1030,
+    "start_log": 822.0,
+    "waypoint": {
+     "lat": 43.42,
+     "lon": 16.166667,
+     "text": "43°25,2' N / 016°10,0' E"
+    },
+    "MgK": 318.0,
+    "speed": 4.0,
+    "wind_from": 360.0,
+    "wind_kn": 10.0,
+    "wind_text": "360° / 10 kn",
+    "leeway": 8.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 345.5,
+      "kn": 12.8
+     },
+     "KdW_after_tack": 54.0,
+     "ete_min": 184,
+     "eta": 1214,
+     "log_at_target": 834.2
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-02T06:00",
+    "spring_delay_h": 36,
+    "spring_delay_text": "1 d 12 h",
+    "draft": 2.0,
+    "safety": 0.3,
+    "chart_depth": 1.6,
+    "answers": {
+     "tide_age": "Mittzeit",
+     "next_hw": "2019-05-02T09:20",
+     "next_lw": "2019-05-02T15:31",
+     "hw_height": 0.6,
+     "lw_height": -0.5,
+     "entry_from": "2019-05-02T20:37"
+    }
+   }
+  },
+  {
+   "id": "KA207",
+   "tide_id": "GA207",
+   "version_date": "21.02.2021",
+   "source": "sources/kartenarbeit/ka207_res.pdf",
+   "task1": {
+    "mw": -2,
+    "start": {
+     "lat": 43.486667,
+     "lon": 15.956667,
+     "text": "43°29,2' N / 015°57,4' E"
+    },
+    "start_time": 965,
+    "start_log": 506.0,
+    "waypoint": {
+     "lat": 43.326667,
+     "lon": 15.925,
+     "text": "43°19,6' N / 015°55,5' E"
+    },
+    "speed": 6.5,
+    "logge_time": 1039,
+    "answers": {
+     "rwK": 188.0,
+     "MgK": 188.0,
+     "logge_pos": {
+      "lat": 43.355,
+      "lon": 15.93,
+      "text": "43°21,3' N / 015°55,8' E"
+     },
+     "logge_log": 514.0,
+     "dist_to_wpt": 1.7,
+     "ete_min": 90,
+     "eta": 1055
+    }
+   },
+   "task2": {
+    "mw": -2,
+    "fix_bearings": [
+     {
+      "name": "Lf Zaporinovac",
+      "lat": 43.478333,
+      "lon": 16.215,
+      "text": "43°28,7' N / 016°12,9' E",
+      "bearing": 336.0
+     },
+     {
+      "name": "Lf Balkun",
+      "lat": 43.473333,
+      "lon": 16.203333,
+      "text": "43°28,4' N / 016°12,2' E",
+      "bearing": 313.0
+     }
+    ],
+    "fix_time": 1390,
+    "fix_log": 532.0,
+    "MgK": 230.0,
+    "speed": 4.4,
+    "three_bearing_time": 1423,
+    "three_bearings": [
+     {
+      "name": "Lf Maslinica",
+      "lat": 43.395,
+      "lon": 16.206667,
+      "text": "43°23,7' N / 016°12,4' E",
+      "bearing": 160.0
+     },
+     {
+      "name": "Lf Plic Mlin",
+      "lat": 43.45,
+      "lon": 16.245,
+      "text": "43°27,0' N / 016°14,7' E",
+      "bearing": 65.0
+     },
+     {
+      "name": "Lf Galera",
+      "lat": 43.471667,
+      "lon": 16.191667,
+      "text": "43°28,3' N / 016°11,5' E",
+      "bearing": 359.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.458333,
+      "lon": 16.228333,
+      "text": "43°27,5' N / 016°13,7' E"
+     },
+     "rwK": 225.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Plic Mlin",
+      "lat": 43.45,
+      "lon": 16.245,
+      "text": "43°27,0' N / 016°14,7' E",
+      "characteristic": "B Bl (2) 10 s 7m 8M",
+      "description": "weißer Blitz, 2-Grp, 10 Sek Wiederkehr, FH 7 m, NTW 8 sm"
+     }
+    }
+   },
+   "task3": {
+    "mw": -2,
+    "start": {
+     "lat": 43.536667,
+     "lon": 16.435,
+     "text": "43°32,2' N / 016°26,1' E"
+    },
+    "start_time": 804,
+    "start_log": 423.0,
+    "MgK": 292.0,
+    "speed": 5.0,
+    "wind_from": 315.0,
+    "wind_text": "NW",
+    "leeway": 6.0,
+    "transit": [
+     {
+      "name": "Lf nahe Rt Marjan",
+      "lat": 43.513333,
+      "lon": 16.391667,
+      "text": "43°30,8' N / 016°23,5' E"
+     },
+     {
+      "name": "Lf Rt Marjan",
+      "lat": 43.508333,
+      "lon": 16.393333,
+      "text": "43°30,5' N / 016°23,6' E"
+     }
+    ],
+    "transit_MgK": 167.0,
+    "answers": {
+     "KdW": 275.0,
+     "deviation": 5.0
+    }
+   },
+   "task4": {
+    "mw": -2,
+    "start": {
+     "lat": 43.406667,
+     "lon": 16.333333,
+     "text": "43°24,4' N / 016°20,0' E"
+    },
+    "start_time": 515,
+    "start_log": 538.0,
+    "MgK": 42.0,
+    "speed": 5.8,
+    "obs_time": 550,
+    "obs_pos": {
+     "lat": 43.443333,
+     "lon": 16.371667,
+     "text": "43°26,6' N / 016°22,3' E"
+    },
+    "change_time": 550,
+    "new_MgK": 50.0,
+    "current": {
+     "dir": 270.0,
+     "kn": 1.5
+    },
+    "answers": {
+     "current": {
+      "dir": 262.0,
+      "kn": 1.4
+     },
+     "KueG": 45.5
+    }
+   },
+   "task5_sail": {
+    "mw": -2,
+    "start": {
+     "lat": 43.466667,
+     "lon": 16.006667,
+     "text": "43°28,0' N / 016°00,4' E"
+    },
+    "start_time": 660,
+    "start_log": 333.0,
+    "waypoint": {
+     "lat": 43.316667,
+     "lon": 16.383333,
+     "text": "43°19,0' N / 016°23,0' E"
+    },
+    "MgK": 172.0,
+    "speed": 8.0,
+    "wind_from": 135.0,
+    "wind_kn": 16.0,
+    "wind_text": "SE / 16 kn",
+    "leeway": 7.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 149.5,
+      "kn": 22.4
+     },
+     "KdW_after_tack": 90.0,
+     "ete_min": 191,
+     "eta": 851,
+     "log_at_target": 358.4
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-07T15:00",
+    "spring_delay_h": 48,
+    "spring_delay_text": "2 d",
+    "draft": 2.2,
+    "safety": 0.3,
+    "chart_depth": 1.6,
+    "answers": {
+     "tide_age": "Springzeit",
+     "next_hw": "2019-05-08T00:50",
+     "next_lw": "2019-05-07T18:08",
+     "hw_height": 1.0,
+     "lw_height": -0.7,
+     "entry_from": "2019-05-07T23:46"
+    }
+   }
+  },
+  {
+   "id": "KA208",
+   "tide_id": "GA208",
+   "version_date": "21.02.2021",
+   "source": "sources/kartenarbeit/ka208_res.pdf",
+   "task1": {
+    "mw": 4,
+    "start": {
+     "lat": 43.308333,
+     "lon": 15.911667,
+     "text": "43°18,5' N / 015°54,7' E"
+    },
+    "start_time": 736,
+    "start_log": 621.0,
+    "waypoint": {
+     "lat": 43.456667,
+     "lon": 16.13,
+     "text": "43°27,4' N / 016°07,8' E"
+    },
+    "speed": 6.3,
+    "logge_time": 812,
+    "answers": {
+     "rwK": 47.0,
+     "MgK": 36.5,
+     "logge_pos": {
+      "lat": 43.4,
+      "lon": 16.045,
+      "text": "43°24,0' N / 016°02,7' E"
+     },
+     "logge_log": 629.0,
+     "dist_to_wpt": 5.0,
+     "ete_min": 124,
+     "eta": 860
+    }
+   },
+   "task2": {
+    "mw": 4,
+    "fix_bearings": [
+     {
+      "name": "Lf Hr Mulo",
+      "lat": 43.515,
+      "lon": 15.923333,
+      "text": "43°30,9' N / 015°55,4' E",
+      "bearing": 314.0
+     },
+     {
+      "name": "Lf Smokvica V",
+      "lat": 43.513333,
+      "lon": 15.953333,
+      "text": "43°30,8' N / 015°57,2' E",
+      "bearing": 2.0
+     }
+    ],
+    "fix_time": 1269,
+    "fix_log": 901.0,
+    "MgK": 122.0,
+    "speed": 4.2,
+    "three_bearing_time": 1320,
+    "three_bearings": [
+     {
+      "name": "Lf Muljica",
+      "lat": 43.473333,
+      "lon": 16.016667,
+      "text": "43°28,4' N / 016°01,0' E",
+      "bearing": 7.0
+     },
+     {
+      "name": "Lf Murvica",
+      "lat": 43.466667,
+      "lon": 16.061667,
+      "text": "43°28,0' N / 016°03,7' E",
+      "bearing": 69.0
+     },
+     {
+      "name": "Lf Rt Pasike",
+      "lat": 43.455,
+      "lon": 16.078333,
+      "text": "43°27,3' N / 016°04,7' E",
+      "bearing": 92.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.493333,
+      "lon": 15.95,
+      "text": "43°29,6' N / 015°57,0' E"
+     },
+     "rwK": 133.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Murvica",
+      "lat": 43.466667,
+      "lon": 16.061667,
+      "text": "43°28,0' N / 016°03,7' E",
+      "characteristic": "C DBl 8s 15m 7M",
+      "description": "roter Blink, 8 Sek Wiederkehr, FH 15 m, NTW 7 sm"
+     }
+    }
+   },
+   "task3": {
+    "mw": 4,
+    "start": {
+     "lat": 43.48,
+     "lon": 16.403333,
+     "text": "43°28,8' N / 016°24,2' E"
+    },
+    "start_time": 257,
+    "start_log": 714.0,
+    "MgK": 242.0,
+    "speed": 6.5,
+    "wind_from": 180.0,
+    "wind_text": "S",
+    "leeway": 5.0,
+    "transit": [
+     {
+      "name": "Lf Plic Mlin",
+      "lat": 43.45,
+      "lon": 16.245,
+      "text": "43°27,0' N / 016°14,7' E"
+     },
+     {
+      "name": "Lf Galera",
+      "lat": 43.471667,
+      "lon": 16.191667,
+      "text": "43°28,3' N / 016°11,5' E"
+     }
+    ],
+    "transit_MgK": 304.0,
+    "answers": {
+     "KdW": 247.0,
+     "deviation": -7.5
+    }
+   },
+   "task4": {
+    "mw": 4,
+    "start": {
+     "lat": 43.408333,
+     "lon": 16.166667,
+     "text": "43°24,5' N / 016°10,0' E"
+    },
+    "start_time": 628,
+    "start_log": 820.0,
+    "MgK": 206.0,
+    "speed": 6.8,
+    "obs_time": 672,
+    "obs_pos": {
+     "lat": 43.35,
+     "lon": 16.106667,
+     "text": "43°21,0' N / 016°06,4' E"
+    },
+    "change_time": 672,
+    "new_MgK": 195.0,
+    "current": {
+     "dir": 360.0,
+     "kn": 1.2
+    },
+    "answers": {
+     "current": {
+      "dir": 351.5,
+      "kn": 1.1
+     },
+     "KueG": 204.5
+    }
+   },
+   "task5_sail": {
+    "mw": 4,
+    "start": {
+     "lat": 43.466667,
+     "lon": 16.405,
+     "text": "43°28,0' N / 016°24,3' E"
+    },
+    "start_time": 437,
+    "start_log": 715.0,
+    "waypoint": {
+     "lat": 43.328333,
+     "lon": 16.435,
+     "text": "43°19,7' N / 016°26,1' E"
+    },
+    "MgK": 220.0,
+    "speed": 3.2,
+    "wind_from": 180.0,
+    "wind_kn": 17.0,
+    "wind_text": "S / 17 kn",
+    "leeway": 9.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 187.5,
+      "kn": 19.2
+     },
+     "KdW_after_tack": 129.0,
+     "ete_min": 247,
+     "eta": 684,
+     "log_at_target": 728.2
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-28T18:00",
+    "spring_delay_h": 36,
+    "spring_delay_text": "1 d 12 h",
+    "draft": 1.8,
+    "safety": 0.5,
+    "chart_depth": 1.7,
+    "answers": {
+     "tide_age": "Nippzeit",
+     "next_hw": "2019-05-28T18:56",
+     "next_lw": "2019-05-29T00:59",
+     "hw_height": 0.4,
+     "lw_height": -0.2,
+     "entry_from": "2019-05-29T19:33"
+    }
+   }
+  },
+  {
+   "id": "KA209",
+   "tide_id": "GA209",
+   "version_date": "21.02.2021",
+   "source": "sources/kartenarbeit/ka209_res.pdf",
+   "task1": {
+    "mw": -5,
+    "start": {
+     "lat": 43.303333,
+     "lon": 16.383333,
+     "text": "43°18,2' N / 016°23,0' E"
+    },
+    "start_time": 1212,
+    "start_log": 613.0,
+    "waypoint": {
+     "lat": 43.351667,
+     "lon": 16.096667,
+     "text": "43°21,1' N / 016°05,8' E"
+    },
+    "speed": 4.5,
+    "logge_time": 1312,
+    "answers": {
+     "rwK": 283.0,
+     "MgK": 298.0,
+     "logge_pos": {
+      "lat": 43.331667,
+      "lon": 16.216667,
+      "text": "43°19,9' N / 016°13,0' E"
+     },
+     "logge_log": 620.5,
+     "dist_to_wpt": 5.3,
+     "ete_min": 171,
+     "eta": 1383
+    }
+   },
+   "task2": {
+    "mw": -5,
+    "fix_bearings": [
+     {
+      "name": "Lf Borak",
+      "lat": 43.45,
+      "lon": 16.095,
+      "text": "43°27,0' N / 016°05,7' E",
+      "bearing": 224.0
+     },
+     {
+      "name": "Lf Drvenik V",
+      "lat": 43.45,
+      "lon": 16.15,
+      "text": "43°27,0' N / 016°09,0' E",
+      "bearing": 112.0
+     }
+    ],
+    "fix_time": 20,
+    "fix_log": 888.0,
+    "MgK": 61.0,
+    "speed": 3.8,
+    "three_bearing_time": 80,
+    "three_bearings": [
+     {
+      "name": "Lf Balkun",
+      "lat": 43.473333,
+      "lon": 16.203333,
+      "text": "43°28,4' N / 016°12,2' E",
+      "bearing": 142.0
+     },
+     {
+      "name": "Lf Hr Celice",
+      "lat": 43.501667,
+      "lon": 16.198333,
+      "text": "43°30,1' N / 016°11,9' E",
+      "bearing": 35.0
+     },
+     {
+      "name": "Lf Rt Artatur",
+      "lat": 43.478333,
+      "lon": 16.133333,
+      "text": "43°28,7' N / 016°08,0' E",
+      "bearing": 268.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.46,
+      "lon": 16.106667,
+      "text": "43°27,6' N / 016°06,4' E"
+     },
+     "rwK": 65.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Hr Celice",
+      "lat": 43.501667,
+      "lon": 16.198333,
+      "text": "43°30,1' N / 016°11,9' E",
+      "characteristic": "B Bl (3) 10s 15m 6M",
+      "description": "weißer Blitz, 3-Grp, Wiederkehr 10 Sek, FH 15 m, NTW 6 sm"
+     }
+    }
+   },
+   "task3": {
+    "mw": -5,
+    "start": {
+     "lat": 43.485,
+     "lon": 15.986667,
+     "text": "43°29,1' N / 015°59,2' E"
+    },
+    "start_time": 640,
+    "start_log": 714.0,
+    "MgK": 88.0,
+    "speed": 6.0,
+    "wind_from": 45.0,
+    "wind_text": "NE",
+    "leeway": 8.0,
+    "transit": [
+     {
+      "name": "Lf Murvica",
+      "lat": 43.466667,
+      "lon": 16.061667,
+      "text": "43°28,0' N / 016°03,7' E"
+     },
+     {
+      "name": "Lf Rt Pasike",
+      "lat": 43.455,
+      "lon": 16.078333,
+      "text": "43°27,3' N / 016°04,7' E"
+     }
+    ],
+    "transit_MgK": 136.0,
+    "answers": {
+     "KdW": 101.0,
+     "deviation": 3.0
+    }
+   },
+   "task4": {
+    "mw": -5,
+    "start": {
+     "lat": 43.421667,
+     "lon": 16.21,
+     "text": "43°25,3' N / 016°12,6' E"
+    },
+    "start_time": 1030,
+    "start_log": 242.0,
+    "MgK": 70.0,
+    "speed": 6.4,
+    "obs_time": 1077,
+    "obs_pos": {
+     "lat": 43.458333,
+     "lon": 16.33,
+     "text": "43°27,5' N / 016°19,8' E"
+    },
+    "change_time": 1077,
+    "new_MgK": 80.0,
+    "current": {
+     "dir": 30.0,
+     "kn": 1.4
+    },
+    "answers": {
+     "current": {
+      "dir": 23.0,
+      "kn": 1.2
+     },
+     "KueG": 76.0
+    }
+   },
+   "task5_sail": {
+    "mw": -5,
+    "start": {
+     "lat": 43.301667,
+     "lon": 15.98,
+     "text": "43°18,1' N / 015°58,8' E"
+    },
+    "start_time": 410,
+    "start_log": 560.0,
+    "waypoint": {
+     "lat": 43.43,
+     "lon": 16.103333,
+     "text": "43°25,8' N / 016°06,2' E"
+    },
+    "MgK": 3.0,
+    "speed": 4.9,
+    "wind_from": 45.0,
+    "wind_kn": 15.0,
+    "wind_text": "NE / 15 kn",
+    "leeway": 7.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 32.5,
+      "kn": 18.3
+     },
+     "KdW_after_tack": 100.0,
+     "ete_min": 197,
+     "eta": 607,
+     "log_at_target": 576.1
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-19T03:00",
+    "spring_delay_h": 36,
+    "spring_delay_text": "1 d 12 h",
+    "draft": 1.8,
+    "safety": 0.5,
+    "chart_depth": 1.5,
+    "answers": {
+     "tide_age": "Springzeit",
+     "next_hw": "2019-05-19T10:49",
+     "next_lw": "2019-05-19T05:07",
+     "hw_height": 0.6,
+     "lw_height": -0.5,
+     "entry_from": "2019-05-19T21:45"
+    }
+   }
+  },
+  {
+   "id": "KA210",
+   "tide_id": "GA210",
+   "version_date": "21.02.2021",
+   "source": "sources/kartenarbeit/ka210_res.pdf",
+   "task1": {
+    "mw": 3,
+    "start": {
+     "lat": 43.3,
+     "lon": 15.941667,
+     "text": "43°18,0' N / 015°56,5' E"
+    },
+    "start_time": 1005,
+    "start_log": 303.0,
+    "waypoint": {
+     "lat": 43.356667,
+     "lon": 16.28,
+     "text": "43°21,4' N / 016°16,8' E"
+    },
+    "speed": 7.4,
+    "logge_time": 1054,
+    "answers": {
+     "rwK": 77.0,
+     "MgK": 64.5,
+     "logge_pos": {
+      "lat": 43.323333,
+      "lon": 16.076667,
+      "text": "43°19,4' N / 016°04,6' E"
+     },
+     "logge_log": 309.0,
+     "dist_to_wpt": 9.1,
+     "ete_min": 123,
+     "eta": 1128
+    }
+   },
+   "task2": {
+    "mw": 3,
+    "fix_bearings": [
+     {
+      "name": "Lf Soltanski K W",
+      "lat": 43.408333,
+      "lon": 16.151667,
+      "text": "43°24,5' N / 016°09,1' E",
+      "bearing": 233.0
+     },
+     {
+      "name": "Lf Stipanska",
+      "lat": 43.406667,
+      "lon": 16.173333,
+      "text": "43°24,4' N / 016°10,4' E",
+      "bearing": 197.0
+     }
+    ],
+    "fix_time": 210,
+    "fix_log": 110.0,
+    "MgK": 69.0,
+    "speed": 5.3,
+    "three_bearing_time": 280,
+    "three_bearings": [
+     {
+      "name": "Lf südl Ciovo",
+      "lat": 43.465,
+      "lon": 16.301667,
+      "text": "43°27,9' N / 016°18,1' E",
+      "bearing": 357.0
+     },
+     {
+      "name": "Lf Plic Mlin",
+      "lat": 43.45,
+      "lon": 16.245,
+      "text": "43°27,0' N / 016°14,7' E",
+      "bearing": 284.0
+     },
+     {
+      "name": "Lf Rt Bad",
+      "lat": 43.4,
+      "lon": 16.31,
+      "text": "43°24,0' N / 016°18,6' E",
+      "bearing": 159.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.423333,
+      "lon": 16.181667,
+      "text": "43°25,4' N / 016°10,9' E"
+     },
+     "rwK": 82.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Plic Mlin",
+      "lat": 43.45,
+      "lon": 16.245,
+      "text": "43°27,0' N / 016°14,7' E",
+      "characteristic": "B Bl (2) 10 s 7m 8M",
+      "description": "weißer Blitz, 2-Grp, Wiederkehr 10 Sek, FH 7 m, NTW 8 sm"
+     }
+    }
+   },
+   "task3": {
+    "mw": 3,
+    "start": {
+     "lat": 43.468333,
+     "lon": 16.333333,
+     "text": "43°28,1' N / 016°20,0' E"
+    },
+    "start_time": 1287,
+    "start_log": 714.0,
+    "MgK": 70.0,
+    "speed": 5.0,
+    "wind_from": 135.0,
+    "wind_text": "SE",
+    "leeway": 8.0,
+    "transit": [
+     {
+      "name": "Lf Rt Marjan",
+      "lat": 43.508333,
+      "lon": 16.393333,
+      "text": "43°30,5' N / 016°23,6' E"
+     },
+     {
+      "name": "Lf ODAS",
+      "lat": 43.521667,
+      "lon": 16.38,
+      "text": "43°31,3' N / 016°22,8' E"
+     }
+    ],
+    "transit_MgK": 325.0,
+    "answers": {
+     "KdW": 75.0,
+     "deviation": -2.0
+    }
+   },
+   "task4": {
+    "mw": 3,
+    "start": {
+     "lat": 43.483333,
+     "lon": 16.466667,
+     "text": "43°29,0' N / 016°28,0' E"
+    },
+    "start_time": 550,
+    "start_log": 919.0,
+    "MgK": 220.0,
+    "speed": 4.4,
+    "obs_time": 629,
+    "obs_pos": {
+     "lat": 43.43,
+     "lon": 16.376667,
+     "text": "43°25,8' N / 016°22,6' E"
+    },
+    "change_time": 629,
+    "new_MgK": 210.0,
+    "current": {
+     "dir": 360.0,
+     "kn": 1.0
+    },
+    "answers": {
+     "current": {
+      "dir": 354.5,
+      "kn": 0.9
+     },
+     "KueG": 220.5
+    }
+   },
+   "task5_sail": {
+    "mw": 3,
+    "start": {
+     "lat": 43.483333,
+     "lon": 15.89,
+     "text": "43°29,0' N / 015°53,4' E"
+    },
+    "start_time": 745,
+    "start_log": 577.0,
+    "waypoint": {
+     "lat": 43.441667,
+     "lon": 16.08,
+     "text": "43°26,5' N / 016°04,8' E"
+    },
+    "MgK": 120.0,
+    "speed": 4.0,
+    "wind_from": 90.0,
+    "wind_kn": 10.0,
+    "wind_text": "E / 10 kn",
+    "leeway": 6.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 102.5,
+      "kn": 13.1
+     },
+     "KdW_after_tack": 44.0,
+     "ete_min": 179,
+     "eta": 924,
+     "log_at_target": 588.9
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-22T15:00",
+    "spring_delay_h": 24,
+    "spring_delay_text": "1 d",
+    "draft": 1.9,
+    "safety": 0.5,
+    "chart_depth": 2.0,
+    "answers": {
+     "tide_age": "Mittzeit",
+     "next_hw": "2019-05-23T01:43",
+     "next_lw": "2019-05-22T18:52",
+     "hw_height": 0.9,
+     "lw_height": -0.6,
+     "entry_from": "2019-05-22T23:02"
+    }
+   }
+  },
+  {
+   "id": "KA211",
+   "tide_id": "GA211",
+   "version_date": "21.02.2021",
+   "source": "sources/kartenarbeit/ka211_res.pdf",
+   "task1": {
+    "mw": -4,
+    "start": {
+     "lat": 43.29,
+     "lon": 16.356667,
+     "text": "43°17,4' N / 016°21,4' E"
+    },
+    "start_time": 942,
+    "start_log": 934.0,
+    "waypoint": {
+     "lat": 43.34,
+     "lon": 16.083333,
+     "text": "43°20,4' N / 016°05,0' E"
+    },
+    "speed": 5.4,
+    "logge_time": 1044,
+    "answers": {
+     "rwK": 284.0,
+     "MgK": 298.0,
+     "logge_pos": {
+      "lat": 43.326667,
+      "lon": 16.153333,
+      "text": "43°19,6' N / 016°09,2' E"
+     },
+     "logge_log": 943.2,
+     "dist_to_wpt": 3.1,
+     "ete_min": 137,
+     "eta": 1079
+    }
+   },
+   "task2": {
+    "mw": -4,
+    "fix_bearings": [
+     {
+      "name": "Lf Rt Razanj",
+      "lat": 43.32,
+      "lon": 16.413333,
+      "text": "43°19,2' N / 016°24,8' E",
+      "bearing": 107.0
+     },
+     {
+      "name": "Lf Stipanska",
+      "lat": 43.406667,
+      "lon": 16.173333,
+      "text": "43°24,4' N / 016°10,4' E",
+      "bearing": 14.0
+     }
+    ],
+    "fix_time": 242,
+    "fix_log": 562.0,
+    "MgK": 328.0,
+    "speed": 5.9,
+    "three_bearing_time": 292,
+    "three_bearings": [
+     {
+      "name": "Lf Soltanski K W",
+      "lat": 43.408333,
+      "lon": 16.151667,
+      "text": "43°24,5' N / 016°09,1' E",
+      "bearing": 100.0
+     },
+     {
+      "name": "Lf Malta",
+      "lat": 43.453333,
+      "lon": 16.116667,
+      "text": "43°27,2' N / 016°07,0' E",
+      "bearing": 40.0
+     },
+     {
+      "name": "Lf Muljica",
+      "lat": 43.473333,
+      "lon": 16.016667,
+      "text": "43°28,4' N / 016°01,0' E",
+      "bearing": 322.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.361667,
+      "lon": 16.163333,
+      "text": "43°21,7' N / 016°09,8' E"
+     },
+     "rwK": 316.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Malta",
+      "lat": 43.453333,
+      "lon": 16.116667,
+      "text": "43°27,2' N / 016°07,0' E",
+      "characteristic": "B Bl (2) 8s 11m 5M",
+      "description": "weißer Blitz, 2-Grp, Wiederkehr 8 Sek, FH 11 m, NTW 5 sm"
+     }
+    }
+   },
+   "task3": {
+    "mw": -4,
+    "start": {
+     "lat": 43.468333,
+     "lon": 16.46,
+     "text": "43°28,1' N / 016°27,6' E"
+    },
+    "start_time": 1265,
+    "start_log": 334.0,
+    "MgK": 272.0,
+    "speed": 4.6,
+    "wind_from": 225.0,
+    "wind_text": "SW",
+    "leeway": 5.0,
+    "transit": [
+     {
+      "name": "Lf Rt Ciovo",
+      "lat": 43.488333,
+      "lon": 16.398333,
+      "text": "43°29,3' N / 016°23,9' E"
+     },
+     {
+      "name": "Lf Rt Marjan",
+      "lat": 43.508333,
+      "lon": 16.393333,
+      "text": "43°30,5' N / 016°23,6' E"
+     }
+    ],
+    "transit_MgK": 360.0,
+    "answers": {
+     "KdW": 265.0,
+     "deviation": -6.0
+    }
+   },
+   "task4": {
+    "mw": -4,
+    "start": {
+     "lat": 43.36,
+     "lon": 16.415,
+     "text": "43°21,6' N / 016°24,9' E"
+    },
+    "start_time": 677,
+    "start_log": 641.0,
+    "MgK": 330.0,
+    "speed": 4.1,
+    "obs_time": 754,
+    "obs_pos": {
+     "lat": 43.406667,
+     "lon": 16.336667,
+     "text": "43°24,4' N / 016°20,2' E"
+    },
+    "change_time": 754,
+    "new_MgK": 340.0,
+    "current": {
+     "dir": 180.0,
+     "kn": 1.0
+    },
+    "answers": {
+     "current": {
+      "dir": 174.5,
+      "kn": 0.9
+     },
+     "KueG": 321.0
+    }
+   },
+   "task5_sail": {
+    "mw": -4,
+    "start": {
+     "lat": 43.475,
+     "lon": 15.991667,
+     "text": "43°28,5' N / 015°59,5' E"
+    },
+    "start_time": 1028,
+    "start_log": 299.0,
+    "waypoint": {
+     "lat": 43.366667,
+     "lon": 15.903333,
+     "text": "43°22,0' N / 015°54,2' E"
+    },
+    "MgK": 187.0,
+    "speed": 4.0,
+    "wind_from": 225.0,
+    "wind_kn": 20.0,
+    "wind_text": "225° / 20 kn",
+    "leeway": 10.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 217.5,
+      "kn": 22.8
+     },
+     "KdW_after_tack": 275.0,
+     "ete_min": 171,
+     "eta": 1199,
+     "log_at_target": 310.4
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-10T10:00",
+    "spring_delay_h": 48,
+    "spring_delay_text": "2 d",
+    "draft": 1.7,
+    "safety": 0.3,
+    "chart_depth": 1.7,
+    "answers": {
+     "tide_age": "Mittzeit",
+     "next_hw": "2019-05-10T14:22",
+     "next_lw": "2019-05-10T20:35",
+     "hw_height": 0.4,
+     "lw_height": -0.5,
+     "entry_from": "2019-05-10T13:03"
+    }
+   }
+  },
+  {
+   "id": "KA212",
+   "tide_id": "GA212",
+   "version_date": "21.02.2021",
+   "source": "sources/kartenarbeit/ka212_res.pdf",
+   "task1": {
+    "mw": 4,
+    "start": {
+     "lat": 43.43,
+     "lon": 16.1,
+     "text": "43°25,8' N / 016°06,0' E"
+    },
+    "start_time": 750,
+    "start_log": 329.0,
+    "waypoint": {
+     "lat": 43.311667,
+     "lon": 15.92,
+     "text": "43°18,7' N / 015°55,2' E"
+    },
+    "speed": 7.6,
+    "logge_time": 800,
+    "answers": {
+     "rwK": 228.0,
+     "MgK": 226.5,
+     "logge_pos": {
+      "lat": 43.36,
+      "lon": 15.991667,
+      "text": "43°21,6' N / 015°59,5' E"
+     },
+     "logge_log": 335.3,
+     "dist_to_wpt": 4.3,
+     "ete_min": 84,
+     "eta": 834
+    }
+   },
+   "task2": {
+    "mw": 4,
+    "fix_bearings": [
+     {
+      "name": "Lf Rt Artatur",
+      "lat": 43.478333,
+      "lon": 16.133333,
+      "text": "43°28,7' N / 016°08,0' E",
+      "bearing": 298.0
+     },
+     {
+      "name": "Lf Balkun",
+      "lat": 43.473333,
+      "lon": 16.203333,
+      "text": "43°28,4' N / 016°12,2' E",
+      "bearing": 357.0
+     }
+    ],
+    "fix_time": 1344,
+    "fix_log": 106.0,
+    "MgK": 210.0,
+    "speed": 7.0,
+    "three_bearing_time": 1379,
+    "three_bearings": [
+     {
+      "name": "Lf Maslinica",
+      "lat": 43.395,
+      "lon": 16.206667,
+      "text": "43°23,7' N / 016°12,4' E",
+      "bearing": 80.0
+     },
+     {
+      "name": "Lf Stipanska",
+      "lat": 43.406667,
+      "lon": 16.173333,
+      "text": "43°24,4' N / 016°10,4' E",
+      "bearing": 48.0
+     },
+     {
+      "name": "Lf Soltanski K W",
+      "lat": 43.408333,
+      "lon": 16.151667,
+      "text": "43°24,5' N / 016°09,1' E",
+      "bearing": 352.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.446667,
+      "lon": 16.203333,
+      "text": "43°26,8' N / 016°12,2' E"
+     },
+     "rwK": 213.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Stipanska",
+      "lat": 43.406667,
+      "lon": 16.173333,
+      "text": "43°24,4' N / 016°10,4' E",
+      "characteristic": "Z Bl (2) 5s 8m 6M",
+      "description": "grüner Blitz, 2-Grp, Wiederkehr 5 Sek, FH 8 m, NTW 6 sm"
+     }
+    }
+   },
+   "task3": {
+    "mw": 4,
+    "start": {
+     "lat": 43.551667,
+     "lon": 15.915,
+     "text": "43°33,1' N / 015°54,9' E"
+    },
+    "start_time": 615,
+    "start_log": 723.0,
+    "MgK": 205.0,
+    "speed": 6.0,
+    "wind_from": 270.0,
+    "wind_text": "W",
+    "leeway": 4.0,
+    "transit": [
+     {
+      "name": "Sz Veli Brak",
+      "lat": 43.528333,
+      "lon": 15.916667,
+      "text": "43°31,7' N / 015°55,0' E"
+     },
+     {
+      "name": "Lf Rt Gradina",
+      "lat": 43.523333,
+      "lon": 15.966667,
+      "text": "43°31,4' N / 015°58,0' E"
+     }
+    ],
+    "transit_MgK": 88.0,
+    "answers": {
+     "KdW": 205.0,
+     "deviation": 7.0
+    }
+   },
+   "task4": {
+    "mw": 4,
+    "start": {
+     "lat": 43.373333,
+     "lon": 15.916667,
+     "text": "43°22,4' N / 015°55,0' E"
+    },
+    "start_time": 635,
+    "start_log": 66.0,
+    "MgK": 42.0,
+    "speed": 4.5,
+    "obs_time": 679,
+    "obs_pos": {
+     "lat": 43.415,
+     "lon": 15.961667,
+     "text": "43°24,9' N / 015°57,7' E"
+    },
+    "change_time": 679,
+    "new_MgK": 60.0,
+    "current": {
+     "dir": 315.0,
+     "kn": 1.3
+    },
+    "answers": {
+     "current": {
+      "dir": 307.0,
+      "kn": 1.2
+     },
+     "KueG": 56.5
+    }
+   },
+   "task5_sail": {
+    "mw": 4,
+    "start": {
+     "lat": 43.435,
+     "lon": 16.243333,
+     "text": "43°26,1' N / 016°14,6' E"
+    },
+    "start_time": 808,
+    "start_log": 766.0,
+    "waypoint": {
+     "lat": 43.406667,
+     "lon": 16.463333,
+     "text": "43°24,4' N / 016°27,8' E"
+    },
+    "MgK": 48.0,
+    "speed": 4.6,
+    "wind_from": 90.0,
+    "wind_kn": 12.0,
+    "wind_text": "090° / 12 kn",
+    "leeway": 5.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 80.5,
+      "kn": 16.0
+     },
+     "KdW_after_tack": 125.0,
+     "ete_min": 153,
+     "eta": 961,
+     "log_at_target": 777.7
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-07T15:00",
+    "spring_delay_h": 48,
+    "spring_delay_text": "2 d",
+    "draft": 2.5,
+    "safety": 0.3,
+    "chart_depth": 1.9,
+    "answers": {
+     "tide_age": "Springzeit",
+     "next_hw": "2019-05-08T00:50",
+     "next_lw": "2019-05-07T18:08",
+     "hw_height": 1.0,
+     "lw_height": -0.7,
+     "entry_from": "2019-05-07T23:46"
+    }
+   }
+  },
+  {
+   "id": "KA213",
+   "tide_id": "GA213",
+   "version_date": "21.02.2021",
+   "source": "sources/kartenarbeit/ka213_res.pdf",
+   "task1": {
+    "mw": -3,
+    "start": {
+     "lat": 43.296667,
+     "lon": 16.138333,
+     "text": "43°17,8' N / 016°08,3' E"
+    },
+    "start_time": 811,
+    "start_log": 485.0,
+    "waypoint": {
+     "lat": 43.313333,
+     "lon": 16.353333,
+     "text": "43°18,8' N / 016°21,2' E"
+    },
+    "speed": 4.9,
+    "logge_time": 892,
+    "answers": {
+     "rwK": 84.0,
+     "MgK": 77.0,
+     "logge_pos": {
+      "lat": 43.308333,
+      "lon": 16.288333,
+      "text": "43°18,5' N / 016°17,3' E"
+     },
+     "logge_log": 491.6,
+     "dist_to_wpt": 2.8,
+     "ete_min": 116,
+     "eta": 927
+    }
+   },
+   "task2": {
+    "mw": -3,
+    "fix_bearings": [
+     {
+      "name": "Lf Malta",
+      "lat": 43.453333,
+      "lon": 16.116667,
+      "text": "43°27,2' N / 016°07,0' E",
+      "bearing": 133.0
+     },
+     {
+      "name": "Lf Rt Pasike",
+      "lat": 43.455,
+      "lon": 16.078333,
+      "text": "43°27,3' N / 016°04,7' E",
+      "bearing": 246.0
+     }
+    ],
+    "fix_time": 308,
+    "fix_log": 841.0,
+    "MgK": 270.0,
+    "speed": 6.4,
+    "three_bearing_time": 359,
+    "three_bearings": [
+     {
+      "name": "Lf Muljica",
+      "lat": 43.473333,
+      "lon": 16.016667,
+      "text": "43°28,4' N / 016°01,0' E",
+      "bearing": 54.0
+     },
+     {
+      "name": "Lf Rt Ploca",
+      "lat": 43.493333,
+      "lon": 15.975,
+      "text": "43°29,6' N / 015°58,5' E",
+      "bearing": 353.0
+     },
+     {
+      "name": "Lf Hr Mulo",
+      "lat": 43.515,
+      "lon": 15.923333,
+      "text": "43°30,9' N / 015°55,4' E",
+      "bearing": 330.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.463333,
+      "lon": 16.1,
+      "text": "43°27,8' N / 016°06,0' E"
+     },
+     "rwK": 259.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Rt Ploca",
+      "lat": 43.493333,
+      "lon": 15.975,
+      "text": "43°29,6' N / 015°58,5' E",
+      "characteristic": "Z Bl 5s 9m 5M Sektor Z 199° - 288°",
+      "description": "grüner Blitz, Wiederkehr 5 Sek, FH 9 m, NTW 5 sm; Sekt 199° - 288°"
+     }
+    }
+   },
+   "task3": {
+    "mw": -3,
+    "start": {
+     "lat": 43.44,
+     "lon": 16.041667,
+     "text": "43°26,4' N / 016°02,5' E"
+    },
+    "start_time": 17,
+    "start_log": 199.0,
+    "MgK": 110.0,
+    "speed": 5.2,
+    "wind_from": 67.5,
+    "wind_text": "ENE",
+    "leeway": 9.0,
+    "transit": [
+     {
+      "name": "Lf Soltanski K W",
+      "lat": 43.408333,
+      "lon": 16.151667,
+      "text": "43°24,5' N / 016°09,1' E"
+     },
+     {
+      "name": "Lf Stipanska",
+      "lat": 43.406667,
+      "lon": 16.173333,
+      "text": "43°24,4' N / 016°10,4' E"
+     }
+    ],
+    "transit_MgK": 93.0,
+    "answers": {
+     "KdW": 124.0,
+     "deviation": 6.0
+    }
+   },
+   "task4": {
+    "mw": -3,
+    "start": {
+     "lat": 43.488333,
+     "lon": 16.436667,
+     "text": "43°29,3' N / 016°26,2' E"
+    },
+    "start_time": 593,
+    "start_log": 17.0,
+    "MgK": 188.0,
+    "speed": 6.5,
+    "obs_time": 634,
+    "obs_pos": {
+     "lat": 43.413333,
+     "lon": 16.408333,
+     "text": "43°24,8' N / 016°24,5' E"
+    },
+    "change_time": 634,
+    "new_MgK": 170.0,
+    "current": {
+     "dir": 270.0,
+     "kn": 1.1
+    },
+    "answers": {
+     "current": {
+      "dir": 262.5,
+      "kn": 1.0
+     },
+     "KueG": 179.5
+    }
+   },
+   "task5_sail": {
+    "mw": -3,
+    "start": {
+     "lat": 43.388333,
+     "lon": 15.911667,
+     "text": "43°23,3' N / 015°54,7' E"
+    },
+    "start_time": 490,
+    "start_log": 901.0,
+    "waypoint": {
+     "lat": 43.365,
+     "lon": 16.21,
+     "text": "43°21,9' N / 016°12,6' E"
+    },
+    "MgK": 154.0,
+    "speed": 5.0,
+    "wind_from": 112.5,
+    "wind_kn": 11.0,
+    "wind_text": "ESE / 11 kn",
+    "leeway": 6.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 127.5,
+      "kn": 14.8
+     },
+     "KdW_after_tack": 63.5,
+     "ete_min": 230,
+     "eta": 720,
+     "log_at_target": 920.1
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-28T12:00",
+    "spring_delay_h": 36,
+    "spring_delay_text": "1 d 12 h",
+    "draft": 2.5,
+    "safety": 0.3,
+    "chart_depth": 2.2,
+    "answers": {
+     "tide_age": "Nippzeit",
+     "next_hw": "2019-05-28T18:56",
+     "next_lw": "2019-05-28T12:44",
+     "hw_height": 0.4,
+     "lw_height": -0.2,
+     "entry_from": "2019-05-29T19:33"
+    }
+   }
+  },
+  {
+   "id": "KA214",
+   "tide_id": "GA214",
+   "version_date": "21.02.2021",
+   "source": "sources/kartenarbeit/ka214_res.pdf",
+   "task1": {
+    "mw": 5,
+    "start": {
+     "lat": 43.446667,
+     "lon": 16.466667,
+     "text": "43°26,8' N / 016°28,0' E"
+    },
+    "start_time": 475,
+    "start_log": 513.0,
+    "waypoint": {
+     "lat": 43.43,
+     "lon": 16.285,
+     "text": "43°25,8' N / 016°17,1' E"
+    },
+    "speed": 6.2,
+    "logge_time": 510,
+    "answers": {
+     "rwK": 263.0,
+     "MgK": 265.0,
+     "logge_pos": {
+      "lat": 43.44,
+      "lon": 16.385,
+      "text": "43°26,4' N / 016°23,1' E"
+     },
+     "logge_log": 516.6,
+     "dist_to_wpt": 4.4,
+     "ete_min": 77,
+     "eta": 552
+    }
+   },
+   "task2": {
+    "mw": 5,
+    "fix_bearings": [
+     {
+      "name": "Lf Plic Mlin",
+      "lat": 43.45,
+      "lon": 16.245,
+      "text": "43°27,0' N / 016°14,7' E",
+      "bearing": 230.0
+     },
+     {
+      "name": "Lf Südl Ciovo",
+      "lat": 43.465,
+      "lon": 16.301667,
+      "text": "43°27,9' N / 016°18,1' E",
+      "bearing": 110.0
+     }
+    ],
+    "fix_time": 1269,
+    "fix_log": 217.0,
+    "MgK": 80.0,
+    "speed": 6.0,
+    "three_bearing_time": 1338,
+    "three_bearings": [
+     {
+      "name": "Lf Rt Ciovo",
+      "lat": 43.488333,
+      "lon": 16.398333,
+      "text": "43°29,3' N / 016°23,9' E",
+      "bearing": 305.0
+     },
+     {
+      "name": "Lf Split Pomorac",
+      "lat": 43.5,
+      "lon": 16.448333,
+      "text": "43°30,0' N / 016°26,9' E",
+      "bearing": 360.0
+     },
+     {
+      "name": "Lf Rt Marjan",
+      "lat": 43.508333,
+      "lon": 16.393333,
+      "text": "43°30,5' N / 016°23,6' E",
+      "bearing": 320.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.47,
+      "lon": 16.285,
+      "text": "43°28,2' N / 016°17,1' E"
+     },
+     "rwK": 95.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Split Pomorac",
+      "lat": 43.5,
+      "lon": 16.448333,
+      "text": "43°30,0' N / 016°26,9' E",
+      "characteristic": "B Bl (2) 20s 10M",
+      "description": "weißer Blitz, 2-Grp, Wiederkehr 20 Sek, NTW 10 sm"
+     }
+    }
+   },
+   "task3": {
+    "mw": 5,
+    "start": {
+     "lat": 43.551667,
+     "lon": 15.915,
+     "text": "43°33,1' N / 015°54,9' E"
+    },
+    "start_time": 1357,
+    "start_log": 322.0,
+    "MgK": 201.0,
+    "speed": 5.6,
+    "wind_from": 247.5,
+    "wind_text": "WSW",
+    "leeway": 10.0,
+    "transit": [
+     {
+      "name": "Lf Hr Mulo",
+      "lat": 43.515,
+      "lon": 15.923333,
+      "text": "43°30,9' N / 015°55,4' E"
+     },
+     {
+      "name": "Lf Rt Ploca",
+      "lat": 43.493333,
+      "lon": 15.975,
+      "text": "43°29,6' N / 015°58,5' E"
+     }
+    ],
+    "transit_MgK": 110.0,
+    "answers": {
+     "KdW": 197.0,
+     "deviation": 5.0
+    }
+   },
+   "task4": {
+    "mw": 5,
+    "start": {
+     "lat": 43.356667,
+     "lon": 15.903333,
+     "text": "43°21,4' N / 015°54,2' E"
+    },
+    "start_time": 966,
+    "start_log": 318.0,
+    "MgK": 92.0,
+    "speed": 4.8,
+    "obs_time": 1041,
+    "obs_pos": {
+     "lat": 43.308333,
+     "lon": 16.038333,
+     "text": "43°18,5' N / 016°02,3' E"
+    },
+    "change_time": 1041,
+    "new_MgK": 70.0,
+    "current": {
+     "dir": 180.0,
+     "kn": 1.0
+    },
+    "answers": {
+     "current": {
+      "dir": 172.5,
+      "kn": 0.9
+     },
+     "KueG": 97.0
+    }
+   },
+   "task5_sail": {
+    "mw": 5,
+    "start": {
+     "lat": 43.43,
+     "lon": 16.218333,
+     "text": "43°25,8' N / 016°13,1' E"
+    },
+    "start_time": 1092,
+    "start_log": 933.0,
+    "waypoint": {
+     "lat": 43.43,
+     "lon": 16.01,
+     "text": "43°25,8' N / 016°00,6' E"
+    },
+    "MgK": 260.0,
+    "speed": 4.3,
+    "wind_from": 292.5,
+    "wind_kn": 22.0,
+    "wind_text": "WNW / 22 kn",
+    "leeway": 8.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 286.0,
+      "kn": 25.4
+     },
+     "KdW_after_tack": 334.0,
+     "ete_min": 156,
+     "eta": 1248,
+     "log_at_target": 944.2
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-17T15:00",
+    "spring_delay_h": 48,
+    "spring_delay_text": "2 d",
+    "draft": 2.4,
+    "safety": 0.3,
+    "chart_depth": 1.9,
+    "answers": {
+     "tide_age": "Mittzeit",
+     "next_hw": "2019-05-17T22:05",
+     "next_lw": "2019-05-17T15:39",
+     "hw_height": 1.0,
+     "lw_height": -0.7,
+     "entry_from": "2019-05-17T20:38"
+    }
+   }
+  },
+  {
+   "id": "KA215",
+   "tide_id": "GA215",
+   "version_date": "21.02.2021",
+   "source": "sources/kartenarbeit/ka215_res.pdf",
+   "task1": {
+    "mw": -4,
+    "start": {
+     "lat": 43.318333,
+     "lon": 16.28,
+     "text": "43°19,1' N / 016°16,8' E"
+    },
+    "start_time": 399,
+    "start_log": 441.0,
+    "waypoint": {
+     "lat": 43.43,
+     "lon": 16.053333,
+     "text": "43°25,8' N / 016°03,2' E"
+    },
+    "speed": 7.0,
+    "logge_time": 473,
+    "answers": {
+     "rwK": 304.0,
+     "MgK": 317.0,
+     "logge_pos": {
+      "lat": 43.398333,
+      "lon": 16.116667,
+      "text": "43°23,9' N / 016°07,0' E"
+     },
+     "logge_log": 449.6,
+     "dist_to_wpt": 3.3,
+     "ete_min": 102,
+     "eta": 501
+    }
+   },
+   "task2": {
+    "mw": -4,
+    "fix_bearings": [
+     {
+      "name": "Lf Rt Ciovo",
+      "lat": 43.488333,
+      "lon": 16.398333,
+      "text": "43°29,3' N / 016°23,9' E",
+      "bearing": 315.0
+     },
+     {
+      "name": "Lf Split Pomorac",
+      "lat": 43.5,
+      "lon": 16.448333,
+      "text": "43°30,0' N / 016°26,9' E",
+      "bearing": 352.0
+     }
+    ],
+    "fix_time": 1352,
+    "fix_log": 111.0,
+    "MgK": 328.0,
+    "speed": 7.6,
+    "three_bearing_time": 1407,
+    "three_bearings": [
+     {
+      "name": "Lf Kastela Mole",
+      "lat": 43.546667,
+      "lon": 16.403333,
+      "text": "43°32,8' N / 016°24,2' E",
+      "bearing": 73.0
+     },
+     {
+      "name": "Lf Slatine Ciovo",
+      "lat": 43.5,
+      "lon": 16.345,
+      "text": "43°30,0' N / 016°20,7' E",
+      "bearing": 198.0
+     },
+     {
+      "name": "Lf ODAS",
+      "lat": 43.521667,
+      "lon": 16.38,
+      "text": "43°31,3' N / 016°22,8' E",
+      "bearing": 106.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.446667,
+      "lon": 16.465,
+      "text": "43°26,8' N / 016°27,9' E"
+     },
+     "rwK": 316.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Slatine Ciovo",
+      "lat": 43.5,
+      "lon": 16.345,
+      "text": "43°30,0' N / 016°20,7' E",
+      "characteristic": "C Bl 3s 6m 3M",
+      "description": "roter Blitz, Wiederkehr 3 Sek, FH 6 m, NTW 3 sm"
+     }
+    }
+   },
+   "task3": {
+    "mw": -4,
+    "start": {
+     "lat": 43.46,
+     "lon": 16.273333,
+     "text": "43°27,6' N / 016°16,4' E"
+    },
+    "start_time": 1065,
+    "start_log": 212.0,
+    "MgK": 308.0,
+    "speed": 6.8,
+    "wind_from": 0.0,
+    "wind_text": "N",
+    "leeway": 4.0,
+    "transit": [
+     {
+      "name": "Lf Balkun",
+      "lat": 43.473333,
+      "lon": 16.203333,
+      "text": "43°28,4' N / 016°12,2' E"
+     },
+     {
+      "name": "Lf Galera",
+      "lat": 43.471667,
+      "lon": 16.191667,
+      "text": "43°28,3' N / 016°11,5' E"
+     }
+    ],
+    "transit_MgK": 267.0,
+    "answers": {
+     "KdW": 290.0,
+     "deviation": -5.0
+    }
+   },
+   "task4": {
+    "mw": -4,
+    "start": {
+     "lat": 43.426667,
+     "lon": 16.216667,
+     "text": "43°25,6' N / 016°13,0' E"
+    },
+    "start_time": 618,
+    "start_log": 394.0,
+    "MgK": 92.0,
+    "speed": 4.6,
+    "obs_time": 700,
+    "obs_pos": {
+     "lat": 43.401667,
+     "lon": 16.376667,
+     "text": "43°24,1' N / 016°22,6' E"
+    },
+    "change_time": 700,
+    "new_MgK": 75.0,
+    "current": {
+     "dir": 135.0,
+     "kn": 0.8
+    },
+    "answers": {
+     "current": {
+      "dir": 130.0,
+      "kn": 0.7
+     },
+     "KueG": 88.5
+    }
+   },
+   "task5_sail": {
+    "mw": -4,
+    "start": {
+     "lat": 43.39,
+     "lon": 16.013333,
+     "text": "43°23,4' N / 016°00,8' E"
+    },
+    "start_time": 652,
+    "start_log": 565.0,
+    "waypoint": {
+     "lat": 43.53,
+     "lon": 15.9,
+     "text": "43°31,8' N / 015°54,0' E"
+    },
+    "MgK": 286.0,
+    "speed": 6.1,
+    "wind_from": 315.0,
+    "wind_kn": 13.0,
+    "wind_text": "NW / 13 kn",
+    "leeway": 5.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 300.5,
+      "kn": 17.7
+     },
+     "KdW_after_tack": 2.0,
+     "ete_min": 136,
+     "eta": 788,
+     "log_at_target": 578.8
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-10T14:00",
+    "spring_delay_h": 36,
+    "spring_delay_text": "1 d 12 h",
+    "draft": 2.0,
+    "safety": 0.3,
+    "chart_depth": 1.7,
+    "answers": {
+     "tide_age": "Mittzeit",
+     "next_hw": "2019-05-10T14:22",
+     "next_lw": "2019-05-10T20:35",
+     "hw_height": 0.4,
+     "lw_height": -0.5,
+     "entry_from": "2019-05-11T01:49"
+    }
+   }
+  },
+  {
+   "id": "KA216",
+   "tide_id": "GA216",
+   "version_date": "27.05.2021",
+   "source": "sources/kartenarbeit/ka216_res_0.pdf",
+   "task1": {
+    "mw": 2,
+    "start": {
+     "lat": 43.376667,
+     "lon": 16.213333,
+     "text": "43°22,6' N / 016°12,8' E"
+    },
+    "start_time": 754,
+    "start_log": 765.0,
+    "waypoint": {
+     "lat": 43.29,
+     "lon": 16.43,
+     "text": "43°17,4' N / 016°25,8' E"
+    },
+    "speed": 5.5,
+    "logge_time": 830,
+    "answers": {
+     "rwK": 119.0,
+     "MgK": 108.5,
+     "logge_pos": {
+      "lat": 43.32,
+      "lon": 16.353333,
+      "text": "43°19,2' N / 016°21,2' E"
+     },
+     "logge_log": 772.0,
+     "dist_to_wpt": 3.8,
+     "ete_min": 118,
+     "eta": 872
+    }
+   },
+   "task2": {
+    "mw": 2,
+    "fix_bearings": [
+     {
+      "name": "Lf Mrduja",
+      "lat": 43.338333,
+      "lon": 16.415,
+      "text": "43°20,3' N / 016°24,9' E",
+      "bearing": 165.0
+     },
+     {
+      "name": "Lf Stomorska",
+      "lat": 43.373333,
+      "lon": 16.358333,
+      "text": "43°22,4' N / 016°21,5' E",
+      "bearing": 232.0
+     }
+    ],
+    "fix_time": 1279,
+    "fix_log": 444.0,
+    "MgK": 300.0,
+    "speed": 3.9,
+    "three_bearing_time": 1342,
+    "three_bearings": [
+     {
+      "name": "Lf Rt Ciovo",
+      "lat": 43.488333,
+      "lon": 16.398333,
+      "text": "43°29,3' N / 016°23,9' E",
+      "bearing": 41.0
+     },
+     {
+      "name": "Lf Rt Bad",
+      "lat": 43.4,
+      "lon": 16.31,
+      "text": "43°24,0' N / 016°18,6' E",
+      "bearing": 178.0
+     },
+     {
+      "name": "Lf Plic Mlin",
+      "lat": 43.45,
+      "lon": 16.245,
+      "text": "43°27,0' N / 016°14,7' E",
+      "bearing": 292.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.393333,
+      "lon": 16.398333,
+      "text": "43°23,6' N / 016°23,9' E"
+     },
+     "rwK": 292.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Rt Bad",
+      "lat": 43.4,
+      "lon": 16.31,
+      "text": "43°24,0' N / 016°18,6' E",
+      "characteristic": "C Bl 3s 8m 4M Sektor C 018° - 288°",
+      "description": "roter Blitz, Wiederkehr 3 Sek, FH 8 m, NTW 4 sm; Sekt 018° - 288°"
+     }
+    }
+   },
+   "task3": {
+    "mw": 2,
+    "start": {
+     "lat": 43.45,
+     "lon": 16.416667,
+     "text": "43°27,0' N / 016°25,0' E"
+    },
+    "start_time": 65,
+    "start_log": 638.0,
+    "MgK": 42.0,
+    "speed": 7.0,
+    "wind_from": 0.0,
+    "wind_text": "N",
+    "leeway": 10.0,
+    "transit": [
+     {
+      "name": "Lf X Split",
+      "lat": 43.488333,
+      "lon": 16.458333,
+      "text": "43°29,3' N / 016°27,5' E"
+     },
+     {
+      "name": "Lf Split Pomorac",
+      "lat": 43.5,
+      "lon": 16.448333,
+      "text": "43°30,0' N / 016°26,9' E"
+     }
+    ],
+    "transit_MgK": 332.0,
+    "answers": {
+     "KdW": 61.0,
+     "deviation": -5.0
+    }
+   },
+   "task4": {
+    "mw": 2,
+    "start": {
+     "lat": 43.286667,
+     "lon": 16.133333,
+     "text": "43°17,2' N / 016°08,0' E"
+    },
+    "start_time": 882,
+    "start_log": 194.0,
+    "MgK": 346.0,
+    "speed": 6.3,
+    "obs_time": 925,
+    "obs_pos": {
+     "lat": 43.361667,
+     "lon": 16.088333,
+     "text": "43°21,7' N / 016°05,3' E"
+    },
+    "change_time": 925,
+    "new_MgK": 360.0,
+    "current": {
+     "dir": 290.0,
+     "kn": 1.0
+    },
+    "answers": {
+     "current": {
+      "dir": 285.5,
+      "kn": 0.9
+     },
+     "KueG": 352.0
+    }
+   },
+   "task5_sail": {
+    "mw": 2,
+    "start": {
+     "lat": 43.463333,
+     "lon": 16.05,
+     "text": "43°27,8' N / 016°03,0' E"
+    },
+    "start_time": 453,
+    "start_log": 912.0,
+    "waypoint": {
+     "lat": 43.33,
+     "lon": 15.91,
+     "text": "43°19,8' N / 015°54,6' E"
+    },
+    "MgK": 198.0,
+    "speed": 7.2,
+    "wind_from": 247.5,
+    "wind_kn": 16.0,
+    "wind_text": "WSW / 16 kn",
+    "leeway": 6.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 232.0,
+      "kn": 21.2
+     },
+     "KdW_after_tack": 300.0,
+     "ete_min": 119,
+     "eta": 572,
+     "log_at_target": 926.3
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-17T06:00",
+    "spring_delay_h": 48,
+    "spring_delay_text": "2 d",
+    "draft": 2.2,
+    "safety": 0.3,
+    "chart_depth": 1.6,
+    "answers": {
+     "tide_age": "Mittzeit",
+     "next_hw": "2019-05-17T09:30",
+     "next_lw": "2019-05-17T15:39",
+     "hw_height": 0.7,
+     "lw_height": -0.7,
+     "entry_from": "2019-05-17T21:04"
+    }
+   }
+  },
+  {
+   "id": "KA217",
+   "tide_id": "GA217",
+   "version_date": "23.02.2021",
+   "source": "sources/kartenarbeit/ka217_res.pdf",
+   "task1": {
+    "mw": -3,
+    "start": {
+     "lat": 43.303333,
+     "lon": 15.993333,
+     "text": "43°18,2' N / 015°59,6' E"
+    },
+    "start_time": 508,
+    "start_log": 646.0,
+    "waypoint": {
+     "lat": 43.478333,
+     "lon": 15.905,
+     "text": "43°28,7' N / 015°54,3' E"
+    },
+    "speed": 6.7,
+    "logge_time": 588,
+    "answers": {
+     "rwK": 340.0,
+     "MgK": 347.5,
+     "logge_pos": {
+      "lat": 43.443333,
+      "lon": 15.923333,
+      "text": "43°26,6' N / 015°55,4' E"
+     },
+     "logge_log": 654.9,
+     "dist_to_wpt": 2.3,
+     "ete_min": 100,
+     "eta": 608
+    }
+   },
+   "task2": {
+    "mw": -3,
+    "fix_bearings": [
+     {
+      "name": "Lf Rt Ploca",
+      "lat": 43.493333,
+      "lon": 15.975,
+      "text": "43°29,6' N / 015°58,5' E",
+      "bearing": 350.0
+     },
+     {
+      "name": "Lf Muljica",
+      "lat": 43.473333,
+      "lon": 16.016667,
+      "text": "43°28,4' N / 016°01,0' E",
+      "bearing": 48.0
+     }
+    ],
+    "fix_time": 1328,
+    "fix_log": 701.0,
+    "MgK": 78.0,
+    "speed": 5.8,
+    "three_bearing_time": 1409,
+    "three_bearings": [
+     {
+      "name": "Lf Rt Artatur",
+      "lat": 43.478333,
+      "lon": 16.133333,
+      "text": "43°28,7' N / 016°08,0' E",
+      "bearing": 304.0
+     },
+     {
+      "name": "Lf Murvica",
+      "lat": 43.466667,
+      "lon": 16.061667,
+      "text": "43°28,0' N / 016°03,7' E",
+      "bearing": 276.0
+     },
+     {
+      "name": "Lf Galera",
+      "lat": 43.471667,
+      "lon": 16.191667,
+      "text": "43°28,3' N / 016°11,5' E",
+      "bearing": 73.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.453333,
+      "lon": 15.986667,
+      "text": "43°27,2' N / 015°59,2' E"
+     },
+     "rwK": 85.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Murvica",
+      "lat": 43.466667,
+      "lon": 16.061667,
+      "text": "43°28,0' N / 016°03,7' E",
+      "characteristic": "C DBl 8s 15m 7M",
+      "description": "roter Blink, 8 Sek Wiederkehr, FH 15 m, NTW 7 sm"
+     }
+    }
+   },
+   "task3": {
+    "mw": -3,
+    "start": {
+     "lat": 43.55,
+     "lon": 15.92,
+     "text": "43°33,0' N / 015°55,2' E"
+    },
+    "start_time": 1315,
+    "start_log": 662.0,
+    "MgK": 185.0,
+    "speed": 4.7,
+    "wind_from": 135.0,
+    "wind_text": "SE",
+    "leeway": 7.0,
+    "transit": [
+     {
+      "name": "Lf Hr Mulo",
+      "lat": 43.515,
+      "lon": 15.923333,
+      "text": "43°30,9' N / 015°55,4' E"
+     },
+     {
+      "name": "Lf Rt Gradina",
+      "lat": 43.523333,
+      "lon": 15.966667,
+      "text": "43°31,4' N / 015°58,0' E"
+     }
+    ],
+    "transit_MgK": 72.0,
+    "answers": {
+     "KdW": 191.0,
+     "deviation": 7.0
+    }
+   },
+   "task4": {
+    "mw": -3,
+    "start": {
+     "lat": 43.43,
+     "lon": 15.94,
+     "text": "43°25,8' N / 015°56,4' E"
+    },
+    "start_time": 915,
+    "start_log": 626.0,
+    "MgK": 102.0,
+    "speed": 6.2,
+    "obs_time": 990,
+    "obs_pos": {
+     "lat": 43.41,
+     "lon": 16.105,
+     "text": "43°24,6' N / 016°06,3' E"
+    },
+    "change_time": 990,
+    "new_MgK": 128.0,
+    "current": {
+     "dir": 360.0,
+     "kn": 1.1
+    },
+    "answers": {
+     "current": {
+      "dir": 351.5,
+      "kn": 1.0
+     },
+     "KueG": 122.5
+    }
+   },
+   "task5_sail": {
+    "mw": -3,
+    "start": {
+     "lat": 43.493333,
+     "lon": 16.413333,
+     "text": "43°29,6' N / 016°24,8' E"
+    },
+    "start_time": 442,
+    "start_log": 444.0,
+    "waypoint": {
+     "lat": 43.353333,
+     "lon": 16.426667,
+     "text": "43°21,2' N / 016°25,6' E"
+    },
+    "MgK": 230.0,
+    "speed": 4.0,
+    "wind_from": 180.0,
+    "wind_kn": 10.0,
+    "wind_text": "S / 10 kn",
+    "leeway": 4.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 193.0,
+      "kn": 13.0
+     },
+     "KdW_after_tack": 132.0,
+     "ete_min": 188,
+     "eta": 630,
+     "log_at_target": 456.6
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-30T18:00",
+    "spring_delay_h": 24,
+    "spring_delay_text": "1 d",
+    "draft": 2.2,
+    "safety": 0.3,
+    "chart_depth": 1.6,
+    "answers": {
+     "tide_age": "Mittzeit",
+     "next_hw": "2019-05-30T20:35",
+     "next_lw": "2019-05-31T02:45",
+     "hw_height": 0.7,
+     "lw_height": -0.3,
+     "entry_from": "2019-06-01T21:39"
+    }
+   }
+  },
+  {
+   "id": "KA218",
+   "tide_id": "GA218",
+   "version_date": "21.02.2021",
+   "source": "sources/kartenarbeit/ka218_res.pdf",
+   "task1": {
+    "mw": 6,
+    "start": {
+     "lat": 43.436667,
+     "lon": 15.961667,
+     "text": "43°26,2' N / 015°57,7' E"
+    },
+    "start_time": 746,
+    "start_log": 273.0,
+    "waypoint": {
+     "lat": 43.296667,
+     "lon": 16.04,
+     "text": "43°17,8' N / 016°02,4' E"
+    },
+    "speed": 6.7,
+    "logge_time": 798,
+    "answers": {
+     "rwK": 158.0,
+     "MgK": 147.0,
+     "logge_pos": {
+      "lat": 43.346667,
+      "lon": 16.011667,
+      "text": "43°20,8' N / 016°00,7' E"
+     },
+     "logge_log": 278.8,
+     "dist_to_wpt": 3.3,
+     "ete_min": 81,
+     "eta": 827
+    }
+   },
+   "task2": {
+    "mw": 6,
+    "fix_bearings": [
+     {
+      "name": "Lf Rt Okruk",
+      "lat": 43.496667,
+      "lon": 16.206667,
+      "text": "43°29,8' N / 016°12,4' E",
+      "bearing": 54.0
+     },
+     {
+      "name": "Lf Rt Artatur",
+      "lat": 43.478333,
+      "lon": 16.133333,
+      "text": "43°28,7' N / 016°08,0' E",
+      "bearing": 272.0
+     }
+    ],
+    "fix_time": 1324,
+    "fix_log": 814.0,
+    "MgK": 222.0,
+    "speed": 5.0,
+    "three_bearing_time": 1392,
+    "three_bearings": [
+     {
+      "name": "Lf Muljica",
+      "lat": 43.473333,
+      "lon": 16.016667,
+      "text": "43°28,4' N / 016°01,0' E",
+      "bearing": 325.0
+     },
+     {
+      "name": "Lf Soltanski K W",
+      "lat": 43.408333,
+      "lon": 16.151667,
+      "text": "43°24,5' N / 016°09,1' E",
+      "bearing": 95.0
+     },
+     {
+      "name": "Lf Malta",
+      "lat": 43.453333,
+      "lon": 16.116667,
+      "text": "43°27,2' N / 016°07,0' E",
+      "bearing": 34.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.476667,
+      "lon": 16.156667,
+      "text": "43°28,6' N / 016°09,4' E"
+     },
+     "rwK": 226.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Soltanski K W",
+      "lat": 43.408333,
+      "lon": 16.151667,
+      "text": "43°24,5' N / 016°09,1' E",
+      "characteristic": "B Bl (2) 5s 3M",
+      "description": "weißer Blitz, 2-Grp, Wiederkehr 5 Sek, NTW 3 sm"
+     }
+    }
+   },
+   "task3": {
+    "mw": 6,
+    "start": {
+     "lat": 43.47,
+     "lon": 16.463333,
+     "text": "43°28,2' N / 016°27,8' E"
+    },
+    "start_time": 1281,
+    "start_log": 714.0,
+    "MgK": 312.0,
+    "speed": 4.7,
+    "wind_from": 0.0,
+    "wind_text": "N",
+    "leeway": 8.0,
+    "transit": [
+     {
+      "name": "Lf nahe Rt Marjan",
+      "lat": 43.513333,
+      "lon": 16.391667,
+      "text": "43°30,8' N / 016°23,5' E"
+     },
+     {
+      "name": "Lf Plic Garifulin",
+      "lat": 43.52,
+      "lon": 16.418333,
+      "text": "43°31,2' N / 016°25,1' E"
+     }
+    ],
+    "transit_MgK": 60.0,
+    "answers": {
+     "KdW": 300.0,
+     "deviation": 5.0
+    }
+   },
+   "task4": {
+    "mw": 6,
+    "start": {
+     "lat": 43.49,
+     "lon": 15.9,
+     "text": "43°29,4' N / 015°54,0' E"
+    },
+    "start_time": 393,
+    "start_log": 663.0,
+    "MgK": 178.0,
+    "speed": 5.8,
+    "obs_time": 440,
+    "obs_pos": {
+     "lat": 43.416667,
+     "lon": 15.908333,
+     "text": "43°25,0' N / 015°54,5' E"
+    },
+    "change_time": 440,
+    "new_MgK": 190.0,
+    "current": {
+     "dir": 90.0,
+     "kn": 1.2
+    },
+    "answers": {
+     "current": {
+      "dir": 82.0,
+      "kn": 1.1
+     },
+     "KueG": 186.0
+    }
+   },
+   "task5_sail": {
+    "mw": 6,
+    "start": {
+     "lat": 43.4,
+     "lon": 16.46,
+     "text": "43°24,0' N / 016°27,6' E"
+    },
+    "start_time": 869,
+    "start_log": 135.0,
+    "waypoint": {
+     "lat": 43.421667,
+     "lon": 16.213333,
+     "text": "43°25,3' N / 016°12,8' E"
+    },
+    "MgK": 310.0,
+    "speed": 5.4,
+    "wind_from": 270.0,
+    "wind_kn": 18.0,
+    "wind_text": "W / 18 kn",
+    "leeway": 9.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 280.0,
+      "kn": 22.1
+     },
+     "KdW_after_tack": 225.0,
+     "ete_min": 169,
+     "eta": 1038,
+     "log_at_target": 150.2
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-23T18:00",
+    "spring_delay_h": 36,
+    "spring_delay_text": "1 d 12 h",
+    "draft": 1.8,
+    "safety": 0.5,
+    "chart_depth": 1.7,
+    "answers": {
+     "tide_age": "Mittzeit",
+     "next_hw": "2019-05-24T02:32",
+     "next_lw": "2019-05-23T19:36",
+     "hw_height": 0.8,
+     "lw_height": -0.5,
+     "entry_from": "2019-05-24T00:44"
+    }
+   }
+  },
+  {
+   "id": "KA219",
+   "tide_id": "GA219",
+   "version_date": "21.02.2021",
+   "source": "sources/kartenarbeit/ka219_res.pdf",
+   "task1": {
+    "mw": -6,
+    "start": {
+     "lat": 43.35,
+     "lon": 16.403333,
+     "text": "43°21,0' N / 016°24,2' E"
+    },
+    "start_time": 815,
+    "start_log": 253.0,
+    "waypoint": {
+     "lat": 43.49,
+     "lon": 16.473333,
+     "text": "43°29,4' N / 016°28,4' E"
+    },
+    "speed": 6.4,
+    "logge_time": 856,
+    "answers": {
+     "rwK": 20.0,
+     "MgK": 22.0,
+     "logge_pos": {
+      "lat": 43.418333,
+      "lon": 16.438333,
+      "text": "43°25,1' N / 016°26,3' E"
+     },
+     "logge_log": 257.4,
+     "dist_to_wpt": 4.5,
+     "ete_min": 84,
+     "eta": 899
+    }
+   },
+   "task2": {
+    "mw": -6,
+    "fix_bearings": [
+     {
+      "name": "Lf Rt Razanj",
+      "lat": 43.32,
+      "lon": 16.413333,
+      "text": "43°19,2' N / 016°24,8' E",
+      "bearing": 62.0
+     },
+     {
+      "name": "Lf Rt Livka",
+      "lat": 43.33,
+      "lon": 16.405,
+      "text": "43°19,8' N / 016°24,3' E",
+      "bearing": 6.0
+     }
+    ],
+    "fix_time": 1357,
+    "fix_log": 446.0,
+    "MgK": 306.0,
+    "speed": 8.0,
+    "three_bearing_time": 1438,
+    "three_bearings": [
+     {
+      "name": "Lf Stipanska",
+      "lat": 43.406667,
+      "lon": 16.173333,
+      "text": "43°24,4' N / 016°10,4' E",
+      "bearing": 2.0
+     },
+     {
+      "name": "Lf Maslinica",
+      "lat": 43.395,
+      "lon": 16.206667,
+      "text": "43°23,7' N / 016°12,4' E",
+      "bearing": 38.0
+     },
+     {
+      "name": "Lf Soltanski K W",
+      "lat": 43.408333,
+      "lon": 16.151667,
+      "text": "43°24,5' N / 016°09,1' E",
+      "bearing": 336.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.315,
+      "lon": 16.405,
+      "text": "43°18,9' N / 016°24,3' E"
+     },
+     "rwK": 290.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Maslinica",
+      "lat": 43.395,
+      "lon": 16.206667,
+      "text": "43°23,7' N / 016°12,4' E",
+      "characteristic": "BC Bl 3s 10m 7/4M Sektor C 011° - 056°",
+      "description": "weißer Blitz, Sektor rot, Wiederkehr 3 Sek, FH 10 m, NTW 7/4 sm; Sekt rot 011° - 056°"
+     }
+    }
+   },
+   "task3": {
+    "mw": -6,
+    "start": {
+     "lat": 43.56,
+     "lon": 15.89,
+     "text": "43°33,6' N / 015°53,4' E"
+    },
+    "start_time": 974,
+    "start_log": 714.0,
+    "MgK": 184.0,
+    "speed": 5.6,
+    "wind_from": 135.0,
+    "wind_text": "SE",
+    "leeway": 7.0,
+    "transit": [
+     {
+      "name": "Sz Veli Brak",
+      "lat": 43.528333,
+      "lon": 15.916667,
+      "text": "43°31,7' N / 015°55,0' E"
+     },
+     {
+      "name": "Lf Rt Gradina",
+      "lat": 43.523333,
+      "lon": 15.966667,
+      "text": "43°31,4' N / 015°58,0' E"
+     }
+    ],
+    "transit_MgK": 99.0,
+    "answers": {
+     "KdW": 187.0,
+     "deviation": 6.0
+    }
+   },
+   "task4": {
+    "mw": -6,
+    "start": {
+     "lat": 43.48,
+     "lon": 16.41,
+     "text": "43°28,8' N / 016°24,6' E"
+    },
+    "start_time": 676,
+    "start_log": 661.0,
+    "MgK": 265.0,
+    "speed": 4.0,
+    "obs_time": 721,
+    "obs_pos": {
+     "lat": 43.455,
+     "lon": 16.335,
+     "text": "43°27,3' N / 016°20,1' E"
+    },
+    "change_time": 721,
+    "new_MgK": 272.0,
+    "current": {
+     "dir": 225.0,
+     "kn": 1.0
+    },
+    "answers": {
+     "current": {
+      "dir": 216.0,
+      "kn": 0.9
+     },
+     "KueG": 251.5
+    }
+   },
+   "task5_sail": {
+    "mw": -6,
+    "start": {
+     "lat": 43.296667,
+     "lon": 16.016667,
+     "text": "43°17,8' N / 016°01,0' E"
+    },
+    "start_time": 474,
+    "start_log": 189.0,
+    "waypoint": {
+     "lat": 43.453333,
+     "lon": 16.046667,
+     "text": "43°27,2' N / 016°02,8' E"
+    },
+    "MgK": 335.0,
+    "speed": 7.4,
+    "wind_from": 0.0,
+    "wind_kn": 20.0,
+    "wind_text": "N / 20 kn",
+    "leeway": 10.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 347.5,
+      "kn": 25.6
+     },
+     "KdW_after_tack": 48.0,
+     "ete_min": 114,
+     "eta": 588,
+     "log_at_target": 203.0
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-19T15:00",
+    "spring_delay_h": 48,
+    "spring_delay_text": "2 d",
+    "draft": 1.8,
+    "safety": 0.5,
+    "chart_depth": 1.5,
+    "answers": {
+     "tide_age": "Springzeit",
+     "next_hw": "2019-05-19T23:31",
+     "next_lw": "2019-05-19T16:55",
+     "hw_height": 1.1,
+     "lw_height": -0.7,
+     "entry_from": "2019-05-19T21:45"
+    }
+   }
+  },
+  {
+   "id": "KA220",
+   "tide_id": "GA220",
+   "version_date": "27.05.2021",
+   "source": "sources/kartenarbeit/ka220_res_0.pdf",
+   "task1": {
+    "mw": -11,
+    "start": {
+     "lat": 43.451667,
+     "lon": 15.955,
+     "text": "43°27,1' N / 015°57,3' E"
+    },
+    "start_time": 605,
+    "start_log": 406.0,
+    "waypoint": {
+     "lat": 43.326667,
+     "lon": 15.925,
+     "text": "43°19,6' N / 015°55,5' E"
+    },
+    "speed": 6.0,
+    "logge_time": 647,
+    "answers": {
+     "rwK": 190.0,
+     "MgK": 200.0,
+     "logge_pos": {
+      "lat": 43.383333,
+      "lon": 15.938333,
+      "text": "43°23,0' N / 015°56,3' E"
+     },
+     "logge_log": 410.2,
+     "dist_to_wpt": 3.4,
+     "ete_min": 76,
+     "eta": 681
+    }
+   },
+   "task2": {
+    "mw": -11,
+    "fix_bearings": [
+     {
+      "name": "Lf Muljica",
+      "lat": 43.473333,
+      "lon": 16.016667,
+      "text": "43°28,4' N / 016°01,0' E",
+      "bearing": 330.0
+     },
+     {
+      "name": "Lf Malta",
+      "lat": 43.453333,
+      "lon": 16.116667,
+      "text": "43°27,2' N / 016°07,0' E",
+      "bearing": 41.0
+     }
+    ],
+    "fix_time": 360,
+    "fix_log": 900.0,
+    "MgK": 308.0,
+    "speed": 7.0,
+    "three_bearing_time": 405,
+    "three_bearings": [
+     {
+      "name": "Lf Hr Mulo",
+      "lat": 43.515,
+      "lon": 15.923333,
+      "text": "43°30,9' N / 015°55,4' E",
+      "bearing": 341.0
+     },
+     {
+      "name": "Lf Murvica",
+      "lat": 43.466667,
+      "lon": 16.061667,
+      "text": "43°28,0' N / 016°03,7' E",
+      "bearing": 81.0
+     },
+     {
+      "name": "Lf Muljica",
+      "lat": 43.473333,
+      "lon": 16.016667,
+      "text": "43°28,4' N / 016°01,0' E",
+      "bearing": 38.0
+     }
+    ],
+    "answers": {
+     "fix_pos": {
+      "lat": 43.415,
+      "lon": 16.086667,
+      "text": "43°24,9' N / 016°05,2' E"
+     },
+     "rwK": 287.0,
+     "draw_course": "(Karte)",
+     "three_bearing_result": "Fehlerdreieck",
+     "three_bearing_result_b": "Bewertung der Peilungen",
+     "light": {
+      "name": "Lf Murvica",
+      "lat": 43.466667,
+      "lon": 16.061667,
+      "text": "43°28,0' N / 016°03,7' E",
+      "characteristic": "C DBl 8s 15m 7M",
+      "description": "roter Blink, Wiederkehr 8 Sek, FH 15 m, NTW 7 sm"
+     }
+    }
+   },
+   "task3": {
+    "mw": -11,
+    "start": {
+     "lat": 43.44,
+     "lon": 16.203333,
+     "text": "43°26,4' N / 016°12,2' E"
+    },
+    "start_time": 1228,
+    "start_log": 166.0,
+    "MgK": 35.0,
+    "speed": 6.0,
+    "wind_from": 315.0,
+    "wind_text": "NW",
+    "leeway": 5.0,
+    "transit": [
+     {
+      "name": "Lf Zaporinovac",
+      "lat": 43.478333,
+      "lon": 16.215,
+      "text": "43°28,7' N / 016°12,9' E"
+     },
+     {
+      "name": "Lf Rt Okruk",
+      "lat": 43.496667,
+      "lon": 16.206667,
+      "text": "43°29,8' N / 016°12,4' E"
+     }
+    ],
+    "transit_MgK": 350.0,
+    "answers": {
+     "KdW": 35.0,
+     "deviation": 3.0
+    }
+   },
+   "task4": {
+    "mw": -11,
+    "start": {
+     "lat": 43.406667,
+     "lon": 16.333333,
+     "text": "43°24,4' N / 016°20,0' E"
+    },
+    "start_time": 515,
+    "start_log": 538.0,
+    "MgK": 51.0,
+    "speed": 5.8,
+    "obs_time": 550,
+    "obs_pos": {
+     "lat": 43.443333,
+     "lon": 16.373333,
+     "text": "43°26,6' N / 016°22,4' E"
+    },
+    "change_time": 550,
+    "new_MgK": 50.0,
+    "current": {
+     "dir": 270.0,
+     "kn": 1.5
+    },
+    "answers": {
+     "current": {
+      "dir": 265.5,
+      "kn": 1.3
+     },
+     "KueG": 34.5
+    }
+   },
+   "task5_sail": {
+    "mw": -11,
+    "start": {
+     "lat": 43.29,
+     "lon": 16.166667,
+     "text": "43°17,4' N / 016°10,0' E"
+    },
+    "start_time": 850,
+    "start_log": 300.0,
+    "waypoint": {
+     "lat": 43.323333,
+     "lon": 16.403333,
+     "text": "43°19,4' N / 016°24,2' E"
+    },
+    "MgK": 34.0,
+    "speed": 4.0,
+    "wind_from": 65.0,
+    "wind_kn": 9.0,
+    "wind_text": "065° / 9 kn",
+    "leeway": 6.0,
+    "answers": {
+     "apparent_wind": {
+      "dir": 52.5,
+      "kn": 12.3
+     },
+     "KdW_after_tack": 107.0,
+     "ete_min": 206,
+     "eta": 1056,
+     "log_at_target": 313.7
+    }
+   },
+   "tide": {
+    "datetime": "2019-05-22T15:00",
+    "spring_delay_h": 36,
+    "spring_delay_text": "1 d 12 h",
+    "draft": 1.9,
+    "safety": 0.5,
+    "chart_depth": 2.0,
+    "answers": {
+     "tide_age": "Mittzeit",
+     "next_hw": "2019-05-23T01:43",
+     "next_lw": "2019-05-22T18:52",
+     "hw_height": 0.9,
+     "lw_height": -0.6,
+     "entry_from": "2019-05-22T23:02"
+    }
+   }
+  }
+ ]
+}

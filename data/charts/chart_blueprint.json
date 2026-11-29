@@ -1,0 +1,68 @@
+{
+  "_comment": "Rules for the Kartenarbeit and Gezeitenarbeit exam parts (FB2). Structure and pass rules: JachtVO Anlage 7 (K.2.M.1-14, K.2.S.1-4, G.2.1-4) and Anlage 10 Z 2, 4 (BGBl. II 365/2020), OeSV 'Theorieprüfung gemäß JachtVO' (2021) and the 20 OeSV practice sets KA201-KA220. TOLERANCES ARE NOT OFFICIAL: the OeSV publishes none. They are derived from how far the official answer keys deviate from exact computation (scripts/charts/verify_official.py) plus normal plotting accuracy on a paper chart.",
+
+  "parts": {
+    "kartenarbeit": {
+      "name": "Kartenarbeit",
+      "materials": "Prüfungskarte MK 16 Rogoznica-Split, Rechenblatt mit Deviationstabelle, INT 1. GPS-Positionen können direkt in die Karte übernommen werden. Jede Aufgabe ist in sich abgeschlossen.",
+      "pass_rule_text": "Bestanden, wenn mindestens 75 % aller Aufgaben UND 50 % der Aufgaben des Moduls Segelantrieb vollständig und richtig gelöst sind. Jedenfalls nicht bestanden, wenn aus dem eingezeichneten Ergebnis erhebliche Gefahren für die Jacht ableitbar sind (nicht automatisch prüfbar).",
+      "pass_overall_min_ratio": 0.75,
+      "pass_sail_min_ratio": 0.5,
+      "question_count_note": "Anlage 10 speaks of 14 general chart tasks (K.2.M.1-14); the OeSV sheets number 16 general items (A1.01-A4.16, including 'draw the course', 'interpret the three bearings' and 'describe the light') plus 4 sail items (A5.17-A5.20). Grading here uses the 16 + 4 items of the sheets."
+    },
+    "gezeiten": {
+      "name": "Gezeitenarbeit",
+      "materials": "Mondphasen 2019 (UT), Gezeitenkalender Punta Verde Mai 2019. Die Springverspätung wird in der Aufgabe angegeben. Kartennull und Bezugsniveau des Gezeitenkalenders stimmen überein.",
+      "pass_rule_text": "Bestanden, wenn mindestens 75 % der Aufgaben vollständig und richtig gelöst sind.",
+      "pass_overall_min_ratio": 0.75
+    }
+  },
+
+  "profiles": [
+    { "id": "ka_fb2_motor_segel", "name": "Kartenarbeit FB2 Motor- und Segelantrieb + Gezeitenarbeit",
+      "kartenarbeit_tasks": ["task1", "task2", "task3", "task4", "task5_sail"], "gezeiten": true, "duration_minutes": 105 },
+    { "id": "ka_fb2_motor", "name": "Kartenarbeit FB2 Motorantrieb + Gezeitenarbeit",
+      "kartenarbeit_tasks": ["task1", "task2", "task3", "task4"], "gezeiten": true, "duration_minutes": 105 },
+    { "id": "ka_segel_erweiterung", "name": "Kartenarbeit Modul Segelantrieb (Erweiterung)",
+      "kartenarbeit_tasks": ["task5_sail"], "gezeiten": false, "duration_minutes": 20 },
+    { "id": "ga_fb2", "name": "Gezeitenarbeit FB2",
+      "kartenarbeit_tasks": [], "gezeiten": true, "duration_minutes": 15 }
+  ],
+
+  "tolerances": {
+    "_comment": "Unit in brackets. 'official residual' = largest difference between exact computation and the official answer key over the 20 sets.",
+    "course_deg": 2.0,
+    "deviation_deg": 2.0,
+    "position_nm": 0.2,
+    "fix_position_nm": 0.3,
+    "distance_nm": 0.2,
+    "log_nm": 0.2,
+    "log_after_beat_nm": 0.3,
+    "time_min": 3,
+    "time_after_beat_min": 5,
+    "current_dir_deg": 5.0,
+    "current_kn": 0.2,
+    "apparent_wind_dir_deg": 3.0,
+    "apparent_wind_kn": 1.0,
+    "tide_time_min": 10,
+    "tide_height_m": 0.1,
+    "tide_entry_min": 15
+  },
+
+  "official_known_issues": [
+    { "set": "KA207", "question": "A3.14", "note": "Die Deckungs-Seezeichen liegen nur 0,3 sm auseinander; aus den auf 0,1' gerundeten Koordinaten ergibt sich ca. 1,5°, der offizielle Lösungswert ist 5°. Bewertet wird gegen den offiziellen Wert." }
+  ],
+
+  "generation": {
+    "_comment": "Value ranges observed in the 20 official sets, used when generating new sets.",
+    "variation_deg": [2, 3, 4, 5, 6],
+    "min_land_clearance_point_nm": 0.3,
+    "min_land_clearance_leg_nm": 0.15,
+    "task1": { "distance_nm": [7.5, 15.0], "speed_kn": [4.0, 7.6], "logge_fraction": [0.4, 0.85], "start_hour": [6.5, 20.0], "log_nm": [50, 950] },
+    "task2": { "bearing_distance_nm": [0.5, 8.0], "cut_angle_deg": [30, 90], "dt_min": [30, 80], "speed_kn": [3.8, 8.0], "cocked_hat_nm": [0.25, 1.3], "three_bearing_min_separation_deg": 30 },
+    "task3": { "transit_baseline_nm": [1.5, 6.0], "distance_to_near_mark_nm": [1.3, 5.0], "speed_kn": [4.6, 7.0], "leeway_deg": [4, 10], "deviation_deg": [-10, 10] },
+    "task4": { "dt_min": [35, 105], "speed_kn": [4.0, 7.0], "current_kn": [0.7, 1.4], "given_current_dir_offset_deg": [4.5, 9.0], "given_current_kn_offset": [0.1, 0.2], "course_change_deg": [1, 26] },
+    "task5_sail": { "wind_kn": [9, 22], "speed_kn": [3.2, 8.0], "leeway_deg": [4, 10], "close_hauled_deg": [35, 50], "target_off_wind_deg": [4, 30], "distance_nm": [6.0, 15.0] },
+    "tide": { "spring_delay_h": [24, 36, 48], "draft_m": [1.7, 2.5], "safety_m": [0.3, 0.5], "chart_depth_m": [1.5, 2.2], "required_m": [0.3, 1.0], "age_boundary_margin_days": 0.25, "min_minutes_from_extremum": 30, "min_gap_to_hw_peak_m": 0.05 }
+  }
+}

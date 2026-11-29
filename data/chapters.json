@@ -1,0 +1,13 @@
+{
+  "_comment": "Sachgebiete of the OeSV FB2 question pool. 'name' is the heading used in the OeSV PDF, 'official_name' the wording of JachtVO Anlage 10. 'part' tells which exam part the chapter belongs to: 'general' + 'motor' form the 60-question Motorantrieb part, 'sail' is the optional 14-question Modul Segelantrieb.",
+  "chapters": [
+    { "id": "A", "name": "Jachtbedienung",  "official_name": "Jachtbedienung und Jachtführung",  "part": "general" },
+    { "id": "B", "name": "Bootsbau",        "official_name": "Jachtbau und Schiffstechnik",      "part": "general" },
+    { "id": "C", "name": "Navigation",      "official_name": "Navigation",                       "part": "general" },
+    { "id": "D", "name": "Rechtskunde",     "official_name": "Rechtskunde",                      "part": "general" },
+    { "id": "E", "name": "Wetter",          "official_name": "Wetterkunde",                      "part": "general" },
+    { "id": "F", "name": "Sicherheit",      "official_name": "Sicherheit auf See, Notfälle",     "part": "general" },
+    { "id": "M", "name": "Modul Motor",     "official_name": "Motorantrieb",                     "part": "motor" },
+    { "id": "S", "name": "Modul Segeln",    "official_name": "Modul Segelantrieb",               "part": "sail" }
+  ]
+}

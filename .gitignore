@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Local learning progress (personal data, never commit)
+var/
+*.db
+*.db-journal
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store

@@ -1,0 +1,46 @@
+{
+  "_comment": "How many questions an exam draws from each chapter (Sachgebiet) and how it is graded. Source: JachtVO Anlage 10 Z 5-7 as amended by BGBl. II Nr. 365/2020 (identical to the OeSV document 'Theorieprüfung gemäß JachtVO', 12.01.2021). The earlier BGBl. II Nr. 205/2020 table (A10 B3 C11 D3 E13 F10 M10) is superseded. Only the 'Fragenkatalog' exam part is covered here; Kartenarbeit (14 + 4 Segel tasks) and Gezeitenarbeit (4 tasks) are separate exam parts that are graded separately and are not part of this question pool.",
+  "source": {
+    "document": "sources/jachtvo_anlage10_pruefung_bgbl_ii_365_2020.pdf",
+    "citation": "JachtVO Anlage 10, BGBl. II Nr. 365/2020, Z 5 lit. c, Z 6, Z 7",
+    "confirmed_by": "sources/oesv_theoriepruefung_jachtvo_2021.pdf"
+  },
+  "scoring": {
+    "question_correct_rule": "all_options_exact",
+    "question_correct_rule_text": "A question counts as correct only if every one of its four options is marked correctly (each correct option ticked, each wrong option left unticked). Between 1 and 4 options are correct.",
+    "pass_overall_min_ratio": 0.75,
+    "pass_per_chapter_min_ratio": 0.5,
+    "pass_rule_text": "Passed if at least 75 % of all questions and at least 50 % of the questions in every Sachgebiet are answered correctly."
+  },
+  "sampling_defaults": {
+    "max_per_cluster": 1,
+    "max_per_topic": 3,
+    "shuffle_options": true
+  },
+  "profiles": [
+    {
+      "id": "fb2_motor_segel",
+      "name": "FB2 Motor- und Segelantrieb",
+      "description": "Vollständiger Fragenteil FB2 für Segeljachten: Motorantrieb und Modul Segelantrieb.",
+      "total": 74,
+      "duration_minutes": 90,
+      "quotas": { "A": 10, "B": 4, "C": 8, "D": 4, "E": 12, "F": 10, "M": 12, "S": 14 }
+    },
+    {
+      "id": "fb2_motor",
+      "name": "FB2 Motorantrieb",
+      "description": "Fragenteil FB2 nur für Motorjachten (ohne Modul Segelantrieb).",
+      "total": 60,
+      "duration_minutes": 75,
+      "quotas": { "A": 10, "B": 4, "C": 8, "D": 4, "E": 12, "F": 10, "M": 12 }
+    },
+    {
+      "id": "fb2_segel_erweiterung",
+      "name": "Erweiterung FB2 Motor auf Motor- und Segelantrieb",
+      "description": "Nur das Modul Segelantrieb – Erweiterung eines bestehenden FB2 Motor.",
+      "total": 14,
+      "duration_minutes": 15,
+      "quotas": { "S": 14 }
+    }
+  ]
+}
