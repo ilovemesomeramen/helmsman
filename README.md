@@ -72,3 +72,19 @@ is a non-commercial project.
   [IALA R1001](https://www.iala.int/) and R0110, and NOAA U.S. Chart No. 1.
 - **Coastline** (`data/charts/coastline.json`, `sources/osm/`): © OpenStreetMap
   contributors, [ODbL](https://www.openstreetmap.org/copyright).
+
+## License
+
+The code is © 2026 Lukas Erlbacher, licensed under the
+[GNU General Public License v3.0](LICENSE).
+
+The GPL covers only this project's own work. Third-party material keeps its
+own terms:
+
+- ÖSV questions, figures and chart exercises (`data/questions.json`,
+  `data/images/`, `data/charts/official_sets.json`) remain © Österreichischer
+  Segel-Verband. They are included for non-commercial learning only, and
+  commercial use is not permitted.
+- Coastline data (`data/charts/coastline.json`, `sources/osm/`) is © OpenStreetMap
+  contributors under the [ODbL](https://opendatacommons.org/licenses/odbl/).
+- Law texts and NGA Pub. 102 in `sources/` are official or public-domain texts.

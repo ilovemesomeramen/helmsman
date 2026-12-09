@@ -1,5 +1,5 @@
 [project]
-name = "fb2-trainer"
+name = "helmsman"
 version = "0.2.0"
 description = "Structured OeSV FB2 question pool, exam generators and a local learning app"
 requires-python = ">=3.11"
