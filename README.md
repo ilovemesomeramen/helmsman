@@ -49,3 +49,26 @@ different file, set `FB2_DB=/path/to/file.db`. The server only listens on
 uv run pytest            # backend
 pnpm --dir frontend test # frontend
 ```
+
+## Sources
+
+The questions and exam material come from publicly available documents. This
+is a non-commercial project.
+
+- **Questions** (`data/questions.json`, `data/images/`): ÖSV
+  [Fragensammlung FB 2](https://www.segelverband.at/fileadmin/user_upload/oesv-web/Dokumente-Website/Dokumente_-_Ausbildung/Dokumente_-_Pruefungswesen_Seefahrt/OeSV_Fragensammlung_FB1_bis_FB4/oesv_fragensammlung_fb2_1_0.pdf),
+  version v01a-FB2+_230206, © Österreichischer Segel-Verband, linked from
+  [segelverband.at › Vor der Prüfung](https://www.segelverband.at/ausbildung/seefahrt/vor-der-pruefung/).
+- **Chart and tide exercises** (`data/charts/`): ÖSV practice sets KA201–KA220
+  with solutions, the ÖSV deviation table and work sheets, from the same page.
+- **Exam format** (`data/exam_blueprints.json`): JachtVO Anlage 10, BGBl. II
+  Nr. 365/2020, and the ÖSV sheet
+  [Theorieprüfung gemäß JachtVO](https://segelverband.at/fileadmin/user_upload/oesv-web/Dokumente-Website/Dokumente_-_Ausbildung/Dokumente_-_Pruefungswesen_Seefahrt/Unterlagen_Pruefung_Seefahrt/07_oesv_thp_jachtvo.pdf).
+- **Lights & signals** (`data/lights/`): every item cites its own source. They
+  are mainly the [KVR](https://www.gesetze-im-internet.de/seestro_1972/) and
+  [SeeSchStrO Anlage I](https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html)
+  (snapshots in `sources/kvr/` and `sources/seeschstro/`), the International
+  Code of Signals, NGA Pub. 102 (`sources/ics/`),
+  [IALA R1001](https://www.iala.int/) and R0110, and NOAA U.S. Chart No. 1.
+- **Coastline** (`data/charts/coastline.json`, `sources/osm/`): © OpenStreetMap
+  contributors, [ODbL](https://www.openstreetmap.org/copyright).
