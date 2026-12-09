@@ -21,3 +21,8 @@ var/
 
 # Personal notes, explainers and plans (kept local)
 docs/
+
+# Official ÖSV / JachtVO documents: needed only to rebuild data/, not redistributable here
+sources/*.pdf
+sources/*.apkg.zip
+sources/kartenarbeit/
