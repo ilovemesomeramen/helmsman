@@ -3,9 +3,8 @@
 > [!WARNING]
 > **This is AI slop.** Almost all of this code was generated with an AI
 > assistant and has not been properly reviewed, cleaned up or fleshed out.
-> It's a personal learning tool, not a finished product: expect rough edges,
-> bugs and wrong answers. Double-check anything you learn here against the
-> official sources.
+> It's a personal learning tool, not a finished product: expect rough edges
+> and bugs.
 
 A local learning app for the theory exam of the Austrian **Befähigungsausweis
 Fahrtbereich 2 (FB2)**: practice exams, practice by chapter with spaced
