@@ -14,7 +14,7 @@ export function Sparkline({ values, labels, threshold }: { values: number[]; lab
         <text x={W - 2} y={y(threshold) - 5} textAnchor="end" fontSize="11" fill="var(--bad-text)">{Math.round(threshold * 100)} %</text>
         <polyline points={pts} fill="none" stroke="var(--accent)" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" />
         {values.map((v, i) => (
-          <circle key={i} cx={x(i)} cy={y(v)} r="3.5" fill={v >= threshold ? 'var(--accent)' : '#FFFFFF'} stroke="var(--accent)" strokeWidth="1.5" />
+          <circle key={i} cx={x(i)} cy={y(v)} r="3.5" fill={v >= threshold ? 'var(--accent)' : 'var(--surface)'} stroke="var(--accent)" strokeWidth="1.5" />
         ))}
         <text x={x(0)} y={H - 4} textAnchor="middle" fontSize="10" fill="var(--muted)">{labels[0]}</text>
         <text x={x(values.length - 1)} y={H - 4} textAnchor="middle" fontSize="10" fill="var(--muted)">{labels[1]}</text>

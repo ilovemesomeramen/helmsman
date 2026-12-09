@@ -1,9 +1,13 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
+import { feedbackText } from '../feedbackText';
 import { api, CHAPTER_ORDER, type ChapterId, type Confidence, type OptionKey, type PracticeFeedback } from '../api';
 import { isTypingTarget, keyToOption, MultiHint, OptionList, QuestionFigure } from '../components/Question';
 import { IconCalendar, IconGroup, IconNext } from '../components/icons';
+import { PageHeader } from '../components/PageHeader';
+import { LightsLink } from '../components/LightsLink';
+import { ProgressBar, split } from '../components/Progress';
 import { inDays } from '../format';
 
 type Mode = 'chapter' | 'due' | 'wrong';
@@ -90,19 +94,20 @@ export function Practice() {
 
   return (
     <>
-      <header className="row wrap between gap-16" style={{ alignItems: 'flex-end' }}>
-        <div className="stack gap-8">
-          <span className="kicker">Üben · {MODES.find((m) => m.id === mode)?.label}</span>
-          <h1 className="page-title" style={{ fontSize: 44 }}>{title}</h1>
-        </div>
-        <div className="segmented" role="group" aria-label="Übungsmodus">
-          {MODES.map((m) => (
-            <button key={m.id} type="button" aria-pressed={m.id === mode} onClick={() => setMode(m.id)}>
-              {m.label}{m.id === 'due' && dash.data ? ` (${dash.data.totals.due})` : ''}
-            </button>
-          ))}
-        </div>
-      </header>
+      <PageHeader
+        kicker={`Üben · ${MODES.find((m) => m.id === mode)?.label}`}
+        title={title}
+        size={44}
+        actions={
+          <div className="segmented" role="group" aria-label="Übungsmodus">
+            {MODES.map((m) => (
+              <button key={m.id} type="button" aria-pressed={m.id === mode} onClick={() => setMode(m.id)}>
+                {m.label}{m.id === 'due' && dash.data ? ` (${dash.data.totals.due})` : ''}
+              </button>
+            ))}
+          </div>
+        }
+      />
 
       <div className="split">
         {mode === 'chapter' && (
@@ -114,9 +119,12 @@ export function Practice() {
                 <button key={id} type="button" className="chapter-item" aria-pressed={id === chapter} onClick={() => pickChapter(id)}>
                   <span className="chapter-badge">{id}</span>
                   <span className="stack gap-4" style={{ flex: 1, minWidth: 0 }}>
-                    <span className="row between gap-8" style={{ fontWeight: 500 }}><span>{c?.name ?? id}</span><span className="mono small muted">{c && c.seen ? `${c.mastery} %` : ''}</span></span>
-                    <span className="bar" aria-hidden="true"><span style={{ width: `${c?.mastery ?? 0}%` }} /></span>
-                    <span className="tiny muted">{c ? `${c.families} Gruppen · ${c.seen} geübt${c.due ? ` · ${c.due} fällig` : ''}` : ''}</span>
+                    <span className="row between gap-8" style={{ fontWeight: 500 }}>
+                      <span>{c?.name ?? id}</span>
+                      <span className="mono small muted" title="Letzte Antwort richtig">{c && c.seen && split(c).accuracy !== null ? `${split(c).accuracy} %` : ''}</span>
+                    </span>
+                    {c ? <ProgressBar c={c} height={6} /> : <span className="bar" />}
+                    <span className="tiny muted">{c ? `${c.seen} von ${c.families} bearbeitet${c.due ? ` · ${c.due} fällig` : ''}` : ''}</span>
                   </span>
                 </button>
               );
@@ -188,6 +196,7 @@ export function Practice() {
                 )}
 
                 {feedback && <Feedback fb={feedback} conf={conf} />}
+                {feedback && <LightsLink q={q} correct={feedback.correctKeys} />}
 
                 {feedback && (q.variants > 1 || q.siblings > 1) && (
                   <div className="group-info">
@@ -223,15 +232,10 @@ export function Practice() {
 }
 
 function Feedback({ fb, conf }: { fb: PracticeFeedback; conf: Confidence | null }) {
-  const parts: string[] = [];
-  if (fb.extra.length) parts.push(`${fb.extra.length} ${fb.extra.length === 1 ? 'Antwort' : 'Antworten'} falsch angekreuzt`);
-  if (fb.missing.length) parts.push(`${fb.missing.length} richtige ${fb.missing.length === 1 ? 'Antwort fehlt' : 'Antworten fehlen'}`);
   const title = fb.correct
     ? conf === 'sure' ? 'Richtig – alle vier Antworten stimmen.' : conf === 'guess' ? 'Richtig – aber geraten.' : 'Richtig.'
     : conf === 'sure' ? 'Falsch, obwohl du dir sicher warst.' : 'Nicht ganz.';
-  const text = fb.correct
-    ? conf === 'sure' ? 'Die Frage rückt eine Lernstufe weiter.' : 'Richtig, aber nicht sicher: Die Frage bleibt auf ihrer Lernstufe und kommt bald wieder.'
-    : `${parts.join(' · ')}. In der Prüfung zählt die Frage damit als falsch.${conf === 'sure' ? ' Sicher geglaubte Fehler prägen sich beim Korrigieren besonders gut ein.' : ''}`;
+  const text = feedbackText(fb, conf);
   return (
     <div role="status" className={'feedback ' + (fb.correct ? 'ok' : 'bad')}>
       <strong style={{ fontSize: 16 }}>{title}</strong>

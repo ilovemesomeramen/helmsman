@@ -1,0 +1,1269 @@
+{
+ "about": "Lichterführung nach KVR Regeln 23–30. Positionen sind schematisch: x längsschiffs (-1 Heck … 1 Bug), y querschiffs (-1 Backbord … 1 Steuerbord), z Höhe (0 Deck … 1 Masttopp). Sichtbarkeit nach Regel 21: Topplicht 225° (voraus bis 22,5° achterlicher als querab), Seitenlicht je 112,5°, Hecklicht und Schlepplicht 135° nach achtern, Rundumlicht 360°.",
+ "sources": [
+  {
+   "name": "KVR Regel 21–31 (amtliche deutsche Fassung)",
+   "url": "https://www.gesetze-im-internet.de/seestro_1972/BJNR008160977.html"
+  },
+  {
+   "name": "KVR Regel 21 Begriffsbestimmungen",
+   "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_21.html"
+  },
+  {
+   "name": "KVR Anlage I Anbringung der Lichter",
+   "url": "https://www.gesetze-im-internet.de/seestro_1972/anlage_i.html"
+  },
+  {
+   "name": "ÖSV-Fragensammlung FB2, Abschnitt D01 KVR",
+   "url": null
+  }
+ ],
+ "arcs": [
+  {
+   "kind": "masthead",
+   "name": "Topplicht",
+   "color": "white",
+   "arc": 225,
+   "text": "Weiß, von recht voraus bis 22,5° achterlicher als querab nach beiden Seiten."
+  },
+  {
+   "kind": "side",
+   "name": "Seitenlichter",
+   "color": "red/green",
+   "arc": 112.5,
+   "text": "Grün an Steuerbord, Rot an Backbord, je von recht voraus bis 22,5° achterlicher als querab."
+  },
+  {
+   "kind": "stern",
+   "name": "Hecklicht",
+   "color": "white",
+   "arc": 135,
+   "text": "Weiß, nach achtern, je 67,5° nach beiden Seiten."
+  },
+  {
+   "kind": "towing",
+   "name": "Schlepplicht",
+   "color": "yellow",
+   "arc": 135,
+   "text": "Gelb, Sichtbereich wie das Hecklicht; senkrecht über dem Hecklicht (Regel 24 a iv)."
+  },
+  {
+   "kind": "allround",
+   "name": "Rundumlicht",
+   "color": "",
+   "arc": 360,
+   "text": "Über einen Kreis von 360° sichtbar."
+  }
+ ],
+ "items": [
+  {
+   "id": "power",
+   "group": "Maschinenfahrzeuge",
+   "name": "Maschinenfahrzeug in Fahrt, unter 50 m",
+   "rule": "23 a",
+   "hint": "Topplicht, Seitenlichter, Hecklicht. Ein zweites Topplicht ist unter 50 m erlaubt, aber nicht Pflicht.",
+   "lights": [
+    {
+     "kind": "masthead",
+     "color": "white",
+     "x": 0.35,
+     "z": 0.75
+    },
+    {
+     "kind": "side",
+     "color": "green",
+     "x": 0.15,
+     "y": 0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "side",
+     "color": "red",
+     "x": 0.15,
+     "y": -0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "stern",
+     "color": "white",
+     "x": -0.95,
+     "z": 0.3
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 23 a",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_23.html",
+    "quote": "ein Fahrzeug von weniger als 50 Meter Länge kann ein solches Licht führen, ist jedoch nicht dazu verpflichtet"
+   }
+  },
+  {
+   "id": "power50",
+   "alsoTrue": [
+    "power"
+   ],
+   "group": "Maschinenfahrzeuge",
+   "name": "Maschinenfahrzeug in Fahrt, ab 50 m",
+   "rule": "23 a",
+   "hint": "Zwei Topplichter: das achtere höher als das vordere. Daran erkennst du die Fahrtrichtung.",
+   "lights": [
+    {
+     "kind": "masthead",
+     "color": "white",
+     "x": 0.55,
+     "z": 0.5
+    },
+    {
+     "kind": "masthead",
+     "color": "white",
+     "x": -0.2,
+     "z": 0.85
+    },
+    {
+     "kind": "side",
+     "color": "green",
+     "x": 0.15,
+     "y": 0.3,
+     "z": 0.3
+    },
+    {
+     "kind": "side",
+     "color": "red",
+     "x": 0.15,
+     "y": -0.3,
+     "z": 0.3
+    },
+    {
+     "kind": "stern",
+     "color": "white",
+     "x": -0.95,
+     "z": 0.25
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 23 a ii",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_23.html",
+    "quote": "ein zweites Topplicht achterlicher und höher als das vordere"
+   }
+  },
+  {
+   "id": "power12",
+   "group": "Maschinenfahrzeuge",
+   "name": "Maschinenfahrzeug unter 12 m",
+   "rule": "23 d i",
+   "hint": "Statt Topplicht und Hecklicht darf ein weißes Rundumlicht geführt werden, dazu Seitenlichter.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "white",
+     "x": -0.3,
+     "z": 0.75
+    },
+    {
+     "kind": "side",
+     "color": "green",
+     "x": 0.3,
+     "y": 0.3,
+     "z": 0.3
+    },
+    {
+     "kind": "side",
+     "color": "red",
+     "x": 0.3,
+     "y": -0.3,
+     "z": 0.3
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 23 d i",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_23.html",
+    "quote": "darf an Stelle der unter Buchstabe a vorgeschriebenen Lichter ein weißes Rundumlicht und Seitenlichter führen"
+   }
+  },
+  {
+   "id": "power7",
+   "group": "Maschinenfahrzeuge",
+   "name": "Maschinenfahrzeug unter 7 m, Höchstgeschwindigkeit bis 7 kn",
+   "rule": "23 d ii",
+   "hint": "Ein weißes Rundumlicht; wenn möglich außerdem Seitenlichter.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "white",
+     "x": -0.3,
+     "z": 0.7
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 23 d ii",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_23.html",
+    "quote": "dessen Höchstgeschwindigkeit 7 Knoten nicht übersteigt"
+   }
+  },
+  {
+   "id": "hovercraft",
+   "alsoTrue": [
+    "power"
+   ],
+   "group": "Maschinenfahrzeuge",
+   "name": "Luftkissenfahrzeug ohne Wasserverdrängung",
+   "rule": "23 b",
+   "hint": "Lichter eines Maschinenfahrzeugs und zusätzlich ein gelbes Funkellicht rundum.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "yellow",
+     "x": 0.1,
+     "z": 0.6,
+     "flash": true
+    },
+    {
+     "kind": "masthead",
+     "color": "white",
+     "x": 0.35,
+     "z": 0.75
+    },
+    {
+     "kind": "side",
+     "color": "green",
+     "x": 0.15,
+     "y": 0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "side",
+     "color": "red",
+     "x": 0.15,
+     "y": -0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "stern",
+     "color": "white",
+     "x": -0.95,
+     "z": 0.3
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 23 b",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_23.html",
+    "quote": "außer den unter Buchstabe a vorgeschriebenen Lichtern ein gelbes Rundumlicht als Funkellicht führen"
+   }
+  },
+  {
+   "id": "sail",
+   "group": "Segel- und Ruderfahrzeuge",
+   "name": "Segelfahrzeug in Fahrt",
+   "rule": "25 a",
+   "hint": "Seitenlichter und Hecklicht, kein Topplicht.",
+   "lights": [
+    {
+     "kind": "side",
+     "color": "green",
+     "x": 0.6,
+     "y": 0.3,
+     "z": 0.25
+    },
+    {
+     "kind": "side",
+     "color": "red",
+     "x": 0.6,
+     "y": -0.3,
+     "z": 0.25
+    },
+    {
+     "kind": "stern",
+     "color": "white",
+     "x": -0.95,
+     "z": 0.25
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 25 a",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_25.html",
+    "quote": "Ein Segelfahrzeug in Fahrt muß führen"
+   }
+  },
+  {
+   "id": "sail-tricolour",
+   "alsoTrue": [
+    "sail"
+   ],
+   "group": "Segel- und Ruderfahrzeuge",
+   "name": "Segelfahrzeug unter 20 m mit Dreifarbenlaterne",
+   "rule": "25 b",
+   "hint": "Seitenlichter und Hecklicht in einer Laterne an der Mastspitze. Nur unter Segel, nicht unter Maschine.",
+   "lights": [
+    {
+     "kind": "side",
+     "color": "green",
+     "x": 0.05,
+     "y": 0.15,
+     "z": 1.0
+    },
+    {
+     "kind": "side",
+     "color": "red",
+     "x": 0.05,
+     "y": -0.15,
+     "z": 1.0
+    },
+    {
+     "kind": "stern",
+     "color": "white",
+     "x": 0.05,
+     "z": 1.0
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 25 b",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_25.html",
+    "quote": "in einer Dreifarbenlaterne vereinigt werden, die an oder nahe der Mastspitze dort angebracht ist"
+   }
+  },
+  {
+   "id": "sail-redgreen",
+   "alsoTrue": [
+    "sail"
+   ],
+   "group": "Segel- und Ruderfahrzeuge",
+   "name": "Segelfahrzeug mit Rot über Grün",
+   "rule": "25 c",
+   "hint": "Darf zusätzlich zu Seiten- und Hecklicht rot über grün als Rundumlichter am Masttopp führen. Nicht zusammen mit der Dreifarbenlaterne.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.05,
+     "z": 1.0
+    },
+    {
+     "kind": "allround",
+     "color": "green",
+     "x": 0.05,
+     "z": 0.9
+    },
+    {
+     "kind": "side",
+     "color": "green",
+     "x": 0.6,
+     "y": 0.3,
+     "z": 0.25
+    },
+    {
+     "kind": "side",
+     "color": "red",
+     "x": 0.6,
+     "y": -0.3,
+     "z": 0.25
+    },
+    {
+     "kind": "stern",
+     "color": "white",
+     "x": -0.95,
+     "z": 0.25
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 25 c",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_25.html",
+    "quote": "das obere rot und das untere grün"
+   }
+  },
+  {
+   "id": "motorsail",
+   "group": "Segel- und Ruderfahrzeuge",
+   "name": "Segelfahrzeug unter Maschine",
+   "rule": "3 c, 23 a",
+   "hint": "Gilt als Maschinenfahrzeug: Topplicht, Seitenlichter, Hecklicht. Dreifarbenlaterne aus.",
+   "lights": [
+    {
+     "kind": "masthead",
+     "color": "white",
+     "x": 0.05,
+     "z": 0.7
+    },
+    {
+     "kind": "side",
+     "color": "green",
+     "x": 0.6,
+     "y": 0.3,
+     "z": 0.25
+    },
+    {
+     "kind": "side",
+     "color": "red",
+     "x": 0.6,
+     "y": -0.3,
+     "z": 0.25
+    },
+    {
+     "kind": "stern",
+     "color": "white",
+     "x": -0.95,
+     "z": 0.25
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 3 c, 23 a",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_3.html",
+    "quote": "Der Ausdruck \"Segelfahrzeug\" bezeichnet ein Fahrzeug unter Segel, dessen Maschinenantrieb, falls vorhanden, nicht benutzt wird."
+   }
+  },
+  {
+   "id": "towing",
+   "group": "Schleppen und Schieben",
+   "name": "Schleppverband, Anhang bis 200 m",
+   "rule": "24 a",
+   "hint": "Zwei Topplichter senkrecht übereinander, Seitenlichter, Hecklicht und darüber das gelbe Schlepplicht. 200 m gemessen vom Heck des Schleppers bis zum Ende des Anhangs.",
+   "lights": [
+    {
+     "kind": "masthead",
+     "color": "white",
+     "x": 0.35,
+     "z": 0.8
+    },
+    {
+     "kind": "masthead",
+     "color": "white",
+     "x": 0.35,
+     "z": 0.68
+    },
+    {
+     "kind": "side",
+     "color": "green",
+     "x": 0.15,
+     "y": 0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "side",
+     "color": "red",
+     "x": 0.15,
+     "y": -0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "towing",
+     "color": "yellow",
+     "x": -0.95,
+     "z": 0.42
+    },
+    {
+     "kind": "stern",
+     "color": "white",
+     "x": -0.95,
+     "z": 0.3
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 24 a",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_24.html",
+    "quote": "ein Schlepplicht senkrecht über dem Hecklicht"
+   }
+  },
+  {
+   "id": "towing200",
+   "group": "Schleppen und Schieben",
+   "name": "Schleppverband, Anhang über 200 m",
+   "rule": "24 a",
+   "hint": "Drei Topplichter senkrecht übereinander; sonst wie bis 200 m.",
+   "lights": [
+    {
+     "kind": "masthead",
+     "color": "white",
+     "x": 0.35,
+     "z": 0.92
+    },
+    {
+     "kind": "masthead",
+     "color": "white",
+     "x": 0.35,
+     "z": 0.8
+    },
+    {
+     "kind": "masthead",
+     "color": "white",
+     "x": 0.35,
+     "z": 0.68
+    },
+    {
+     "kind": "side",
+     "color": "green",
+     "x": 0.15,
+     "y": 0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "side",
+     "color": "red",
+     "x": 0.15,
+     "y": -0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "towing",
+     "color": "yellow",
+     "x": -0.95,
+     "z": 0.42
+    },
+    {
+     "kind": "stern",
+     "color": "white",
+     "x": -0.95,
+     "z": 0.3
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 24 a i",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_24.html",
+    "quote": "vom Heck des schleppenden Fahrzeugs bis zum Ende des Anhangs länger als 200 Meter"
+   }
+  },
+  {
+   "id": "pushing",
+   "group": "Schleppen und Schieben",
+   "name": "Schiebend oder längsseits schleppend",
+   "rule": "24 c",
+   "hint": "Zwei Topplichter senkrecht übereinander, Seitenlichter, Hecklicht. Kein Schlepplicht.",
+   "lights": [
+    {
+     "kind": "masthead",
+     "color": "white",
+     "x": 0.35,
+     "z": 0.8
+    },
+    {
+     "kind": "masthead",
+     "color": "white",
+     "x": 0.35,
+     "z": 0.68
+    },
+    {
+     "kind": "side",
+     "color": "green",
+     "x": 0.15,
+     "y": 0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "side",
+     "color": "red",
+     "x": 0.15,
+     "y": -0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "stern",
+     "color": "white",
+     "x": -0.95,
+     "z": 0.3
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 24 c",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_24.html",
+    "quote": "zwei Topplichter senkrecht übereinander"
+   }
+  },
+  {
+   "id": "towed",
+   "group": "Schleppen und Schieben",
+   "name": "Geschlepptes Fahrzeug",
+   "rule": "24 e",
+   "hint": "Seitenlichter und Hecklicht, kein Topplicht. Sieht aus wie ein Segelfahrzeug.",
+   "lights": [
+    {
+     "kind": "side",
+     "color": "green",
+     "x": 0.6,
+     "y": 0.3,
+     "z": 0.25
+    },
+    {
+     "kind": "side",
+     "color": "red",
+     "x": 0.6,
+     "y": -0.3,
+     "z": 0.25
+    },
+    {
+     "kind": "stern",
+     "color": "white",
+     "x": -0.95,
+     "z": 0.25
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 24 e",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_24.html",
+    "quote": "Ein geschlepptes Fahrzeug"
+   }
+  },
+  {
+   "id": "trawling",
+   "group": "Fischerei",
+   "name": "Trawler unter 50 m mit Fahrt durchs Wasser",
+   "rule": "26 b",
+   "hint": "Grün über Weiß als Rundumlichter, dazu Seitenlichter und Hecklicht. Ab 50 m zusätzlich ein Topplicht, achterlicher und höher als das grüne Licht.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "green",
+     "x": 0.1,
+     "z": 0.95
+    },
+    {
+     "kind": "allround",
+     "color": "white",
+     "x": 0.1,
+     "z": 0.83
+    },
+    {
+     "kind": "side",
+     "color": "green",
+     "x": 0.15,
+     "y": 0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "side",
+     "color": "red",
+     "x": 0.15,
+     "y": -0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "stern",
+     "color": "white",
+     "x": -0.95,
+     "z": 0.3
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 26 b",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_26.html",
+    "quote": "das obere grün und das untere weiß"
+   }
+  },
+  {
+   "id": "trawling-noway",
+   "group": "Fischerei",
+   "name": "Trawler unter 50 m ohne Fahrt durchs Wasser",
+   "rule": "26 b",
+   "hint": "Grün über Weiß; ohne Fahrt keine Seitenlichter und kein Hecklicht. Ab 50 m zusätzlich das Topplicht.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "green",
+     "x": 0.1,
+     "z": 0.95
+    },
+    {
+     "kind": "allround",
+     "color": "white",
+     "x": 0.1,
+     "z": 0.83
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 26 b",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_26.html",
+    "quote": "das obere grün und das untere weiß"
+   }
+  },
+  {
+   "id": "fishing",
+   "group": "Fischerei",
+   "name": "Fischer (nicht trawlend) mit Fahrt durchs Wasser",
+   "rule": "26 c",
+   "hint": "Rot über Weiß als Rundumlichter, dazu Seitenlichter und Hecklicht.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.1,
+     "z": 0.95
+    },
+    {
+     "kind": "allround",
+     "color": "white",
+     "x": 0.1,
+     "z": 0.83
+    },
+    {
+     "kind": "side",
+     "color": "green",
+     "x": 0.15,
+     "y": 0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "side",
+     "color": "red",
+     "x": 0.15,
+     "y": -0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "stern",
+     "color": "white",
+     "x": -0.95,
+     "z": 0.3
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 26 c i",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_26.html",
+    "quote": "das obere rot und das untere weiß, oder ein Stundenglas"
+   }
+  },
+  {
+   "id": "fishing-gear",
+   "group": "Fischerei",
+   "name": "Fischer mit Fanggerät über 150 m, ohne Fahrt durchs Wasser",
+   "rule": "26 c",
+   "hint": "Rot über Weiß und ein weiteres weißes Rundumlicht in Richtung des ausliegenden Geräts.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.1,
+     "z": 0.95
+    },
+    {
+     "kind": "allround",
+     "color": "white",
+     "x": 0.1,
+     "z": 0.83
+    },
+    {
+     "kind": "allround",
+     "color": "white",
+     "x": 0.1,
+     "y": 0.7,
+     "z": 0.45
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 26 c ii",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_26.html",
+    "quote": "das waagerecht mehr als 150 Meter ins Wasser reicht, ein weißes Rundumlicht oder einen Kegel"
+   }
+  },
+  {
+   "id": "nuc",
+   "group": "Eingeschränkte Fahrzeuge",
+   "name": "Manövrierunfähig ohne Fahrt durchs Wasser",
+   "rule": "27 a",
+   "hint": "Zwei rote Rundumlichter senkrecht übereinander.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.1,
+     "z": 0.95
+    },
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.1,
+     "z": 0.83
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 27 a i",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_27.html",
+    "quote": "zwei rote Rundumlichter senkrecht übereinander dort, wo sie am besten gesehen werden können"
+   }
+  },
+  {
+   "id": "nuc-way",
+   "group": "Eingeschränkte Fahrzeuge",
+   "name": "Manövrierunfähig mit Fahrt durchs Wasser",
+   "rule": "27 a",
+   "hint": "Zwei rote Rundumlichter, dazu Seitenlichter und Hecklicht – aber kein Topplicht.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.1,
+     "z": 0.95
+    },
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.1,
+     "z": 0.83
+    },
+    {
+     "kind": "side",
+     "color": "green",
+     "x": 0.15,
+     "y": 0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "side",
+     "color": "red",
+     "x": 0.15,
+     "y": -0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "stern",
+     "color": "white",
+     "x": -0.95,
+     "z": 0.3
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 27 a iii",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_27.html",
+    "quote": "Seitenlichter und ein Hecklicht"
+   }
+  },
+  {
+   "id": "ram",
+   "group": "Eingeschränkte Fahrzeuge",
+   "name": "Manövrierbehindert ohne Fahrt durchs Wasser",
+   "rule": "27 b",
+   "hint": "Rot – Weiß – Rot als Rundumlichter senkrecht übereinander.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.1,
+     "z": 0.97
+    },
+    {
+     "kind": "allround",
+     "color": "white",
+     "x": 0.1,
+     "z": 0.86
+    },
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.1,
+     "z": 0.75
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 27 b i",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_27.html",
+    "quote": "Das obere und das untere Licht müssen rot, das mittlere muß weiß sein"
+   }
+  },
+  {
+   "id": "ram-way",
+   "group": "Eingeschränkte Fahrzeuge",
+   "name": "Manövrierbehindert mit Fahrt durchs Wasser",
+   "rule": "27 b",
+   "hint": "Rot – Weiß – Rot, dazu Topplicht, Seitenlichter und Hecklicht.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.0,
+     "z": 0.82
+    },
+    {
+     "kind": "allround",
+     "color": "white",
+     "x": 0.0,
+     "z": 0.72
+    },
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.0,
+     "z": 0.62
+    },
+    {
+     "kind": "masthead",
+     "color": "white",
+     "x": 0.45,
+     "z": 0.95
+    },
+    {
+     "kind": "side",
+     "color": "green",
+     "x": 0.15,
+     "y": 0.3,
+     "z": 0.3
+    },
+    {
+     "kind": "side",
+     "color": "red",
+     "x": 0.15,
+     "y": -0.3,
+     "z": 0.3
+    },
+    {
+     "kind": "stern",
+     "color": "white",
+     "x": -0.95,
+     "z": 0.3
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 27 b iii",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_27.html",
+    "quote": "ein Topplicht oder mehrere Topplichter sowie Seitenlichter und ein Hecklicht"
+   }
+  },
+  {
+   "id": "dredger",
+   "alsoTrue": [
+    "ram"
+   ],
+   "group": "Eingeschränkte Fahrzeuge",
+   "name": "Baggerarbeiten ohne Fahrt durchs Wasser, Hindernis an Backbord",
+   "rule": "27 d",
+   "hint": "Rot – Weiß – Rot, dazu zwei rote Rundumlichter auf der behinderten Seite und zwei grüne auf der Seite, an der passiert werden kann.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.0,
+     "z": 0.97
+    },
+    {
+     "kind": "allround",
+     "color": "white",
+     "x": 0.0,
+     "z": 0.86
+    },
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.0,
+     "z": 0.75
+    },
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.0,
+     "y": -0.8,
+     "z": 0.62
+    },
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.0,
+     "y": -0.8,
+     "z": 0.52
+    },
+    {
+     "kind": "allround",
+     "color": "green",
+     "x": 0.0,
+     "y": 0.8,
+     "z": 0.62
+    },
+    {
+     "kind": "allround",
+     "color": "green",
+     "x": 0.0,
+     "y": 0.8,
+     "z": 0.52
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 27 d",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_27.html",
+    "quote": "zwei rote Rundumlichter … die Behinderung besteht"
+   }
+  },
+  {
+   "id": "mine",
+   "alsoTrue": [
+    "power"
+   ],
+   "group": "Eingeschränkte Fahrzeuge",
+   "name": "Minenräumer",
+   "rule": "27 f",
+   "hint": "Lichter eines Maschinenfahrzeugs und drei grüne Rundumlichter: eines nahe dem Vormasttopp, je eines an den Enden der vorderen Rah. Nicht näher als 1000 m herankommen.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "green",
+     "x": 0.35,
+     "z": 0.88
+    },
+    {
+     "kind": "allround",
+     "color": "green",
+     "x": 0.35,
+     "y": 0.9,
+     "z": 0.78
+    },
+    {
+     "kind": "allround",
+     "color": "green",
+     "x": 0.35,
+     "y": -0.9,
+     "z": 0.78
+    },
+    {
+     "kind": "masthead",
+     "color": "white",
+     "x": 0.35,
+     "z": 0.98
+    },
+    {
+     "kind": "side",
+     "color": "green",
+     "x": 0.15,
+     "y": 0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "side",
+     "color": "red",
+     "x": 0.15,
+     "y": -0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "stern",
+     "color": "white",
+     "x": -0.95,
+     "z": 0.3
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 27 f",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_27.html",
+    "quote": "auf weniger als 1.000 Meter zu nähern"
+   }
+  },
+  {
+   "id": "cbd",
+   "alsoTrue": [
+    "power",
+    "power50"
+   ],
+   "group": "Eingeschränkte Fahrzeuge",
+   "name": "Tiefgangbehindert",
+   "rule": "28",
+   "hint": "Darf zusätzlich zu den Lichtern eines Maschinenfahrzeugs drei rote Rundumlichter senkrecht übereinander führen.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.05,
+     "z": 0.6
+    },
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.05,
+     "z": 0.5
+    },
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.05,
+     "z": 0.4
+    },
+    {
+     "kind": "masthead",
+     "color": "white",
+     "x": 0.55,
+     "z": 0.72
+    },
+    {
+     "kind": "masthead",
+     "color": "white",
+     "x": -0.25,
+     "z": 0.98
+    },
+    {
+     "kind": "side",
+     "color": "green",
+     "x": 0.15,
+     "y": 0.3,
+     "z": 0.3
+    },
+    {
+     "kind": "side",
+     "color": "red",
+     "x": 0.15,
+     "y": -0.3,
+     "z": 0.3
+    },
+    {
+     "kind": "stern",
+     "color": "white",
+     "x": -0.95,
+     "z": 0.25
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 28",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_28.html",
+    "quote": "darf zusätzlich zu den in Regel 23 für Maschinenfahrzeuge vorgeschriebenen Lichtern drei rote Rundumlichter"
+   }
+  },
+  {
+   "id": "pilot",
+   "group": "Lotsen, Anker, Grund",
+   "name": "Lotsenfahrzeug im Dienst, in Fahrt",
+   "rule": "29",
+   "hint": "Weiß über Rot als Rundumlichter am Masttopp, dazu Seitenlichter und Hecklicht.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "white",
+     "x": 0.1,
+     "z": 0.95
+    },
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.1,
+     "z": 0.83
+    },
+    {
+     "kind": "side",
+     "color": "green",
+     "x": 0.15,
+     "y": 0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "side",
+     "color": "red",
+     "x": 0.15,
+     "y": -0.3,
+     "z": 0.35
+    },
+    {
+     "kind": "stern",
+     "color": "white",
+     "x": -0.95,
+     "z": 0.3
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 29 a",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_29.html",
+    "quote": "zwei Rundumlichter senkrecht übereinander, das obere weiß und das untere rot"
+   }
+  },
+  {
+   "id": "pilot-anchor",
+   "alsoTrue": [
+    "anchor"
+   ],
+   "group": "Lotsen, Anker, Grund",
+   "name": "Lotsenfahrzeug im Dienst, vor Anker",
+   "rule": "29",
+   "hint": "Weiß über Rot und das Ankerlicht.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "white",
+     "x": 0.1,
+     "z": 0.95
+    },
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.1,
+     "z": 0.83
+    },
+    {
+     "kind": "allround",
+     "color": "white",
+     "x": 0.85,
+     "z": 0.55
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 29 a iii",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_29.html",
+    "quote": "vor Anker zusätzlich"
+   }
+  },
+  {
+   "id": "anchor",
+   "group": "Lotsen, Anker, Grund",
+   "name": "Vor Anker, unter 50 m",
+   "rule": "30 b",
+   "hint": "Ein weißes Rundumlicht, dort wo es am besten gesehen wird.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "white",
+     "x": 0.6,
+     "z": 0.7
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 30 b",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_30.html",
+    "quote": "ein weißes Rundumlicht dort führen, wo es am besten gesehen werden kann"
+   }
+  },
+  {
+   "id": "anchor50",
+   "group": "Lotsen, Anker, Grund",
+   "name": "Vor Anker, ab 50 m",
+   "rule": "30 a",
+   "hint": "Vorn ein weißes Rundumlicht, achtern ein niedrigeres. Ab 100 m zusätzlich Deckbeleuchtung.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "white",
+     "x": 0.85,
+     "z": 0.7
+    },
+    {
+     "kind": "allround",
+     "color": "white",
+     "x": -0.9,
+     "z": 0.4
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 30 a, c",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_30.html",
+    "quote": "an oder nahe dem Heck ein weißes Rundumlicht niedriger als das Licht nach Ziffer i"
+   }
+  },
+  {
+   "id": "aground",
+   "group": "Lotsen, Anker, Grund",
+   "name": "Auf Grund, unter 50 m",
+   "rule": "30 d",
+   "hint": "Ankerlicht und zwei rote Rundumlichter senkrecht übereinander.",
+   "lights": [
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.1,
+     "z": 0.95
+    },
+    {
+     "kind": "allround",
+     "color": "red",
+     "x": 0.1,
+     "z": 0.83
+    },
+    {
+     "kind": "allround",
+     "color": "white",
+     "x": 0.85,
+     "z": 0.55
+    }
+   ],
+   "source": {
+    "ref": "KVR Regel 30 d i",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_30.html",
+    "quote": "zwei rote Rundumlichter senkrecht übereinander"
+   }
+  }
+ ]
+}

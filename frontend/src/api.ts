@@ -31,6 +31,10 @@ export interface ChapterProgress {
   sure: number;
   due: number;
   mastery: number;
+  /** latest answer right, not yet sure (missing on servers older than the progress update) */
+  right?: number;
+  /** latest answer wrong */
+  wrong?: number;
 }
 
 export interface ExamSummary {
@@ -46,10 +50,28 @@ export interface ExamSummary {
 
 export interface Dashboard {
   today: string;
-  totals: { families: number; seen: number; sure: number; due: number };
+  totals: { families: number; seen: number; sure: number; due: number; right?: number; wrong?: number };
   chapters: ChapterProgress[];
   recentExams: ExamSummary[];
   activeExam: { id: string; profile: string } | null;
+  /** null until an exam date is set */
+  countdown?: Countdown | null;
+}
+
+export interface Countdown { examDate: string; daysLeft: number; newToday: number; dailyTarget: number | null }
+
+export interface Stats {
+  today: string;
+  totals: { answers: number; correct: number; practice: number; exam: number; activeDays: number; streak: number; todayAnswers: number };
+  daily: { date: string; answers: number; correct: number }[];
+  chapters: { id: ChapterId; name: string; answers: number; correct: number }[];
+  confidence: { key: 'sure' | 'unsure' | 'guess'; answers: number; correct: number }[];
+  /** missing on servers older than the self-assessment update */
+  calibration?: {
+    answers: number; sureRight: number; sureWrong: number; notSureRight: number; notSureWrong: number;
+    match: number | null; overconfidence: number | null; underconfidence: number | null; gamma: number | null;
+    daily: { date: string; answers: number; match: number | null; overconfidence: number | null }[];
+  };
 }
 
 export interface Question {
@@ -115,6 +137,59 @@ export interface PracticeFeedback {
   due: string;
   dueInDays: number;
   siblingsPulled: number;
+  /** false: answered before it was due – level and ranking unchanged */
+  counted: boolean;
+}
+
+export type FamilyState = 'new' | 'wrong' | 'right' | 'sure';
+
+export interface CatalogueItem {
+  id: string;
+  chapter: ChapterId;
+  section: string;
+  family: string;
+  variant: string | null;
+  question: string;
+  image: boolean;
+  /** false: excluded from exams and practice (defect in the source) */
+  playable: boolean;
+  state: FamilyState;
+  level: number;
+  /** answers to this question (practice + exam) */
+  answers: number;
+  correct: number;
+  lastAnswered: string | null;
+}
+
+export interface Catalogue {
+  chapters: { id: ChapterId; name: string }[];
+  questions: CatalogueItem[];
+}
+
+export interface QuestionBrief { id: string; variant: string | null; question: string; playable: boolean }
+
+export interface QuestionDetail {
+  question: Omit<Question, 'options'> & {
+    section: string;
+    variant: string | null;
+    options: { key: OptionKey; text: string; correct: boolean }[];
+    correct: OptionKey[];
+    notes: string[];
+    playable: boolean;
+  };
+  card: {
+    state: FamilyState; level: number; due: string | null; isDue: boolean;
+    seen: number; correct: number; wrong: number;
+    lastResult: 'right' | 'wrong' | null; lastConfidence: Confidence | null; lastSeen: string | null;
+  };
+  variants: QuestionBrief[];
+  similar: QuestionBrief[];
+  history: {
+    ts: string; source: 'practice' | 'exam'; qid: string; correct: boolean;
+    confidence: Confidence | null; examId: string | null;
+    /** null for answers recorded before selections were stored */
+    selected: OptionKey[] | null;
+  }[];
 }
 
 export class ApiError extends Error {
@@ -147,6 +222,15 @@ export const api = {
   meta: () => request<Meta>('/api/meta'),
   dashboard: () => request<Dashboard>('/api/dashboard'),
   exams: () => request<ExamSummary[]>('/api/exams'),
+  stats: () => request<Stats>('/api/stats'),
+  questions: () => request<Catalogue>('/api/questions'),
+  question: (id: string) => request<QuestionDetail>(`/api/questions/${encodeURIComponent(id)}`),
+  lights: () => request<import('./lights/types').LightsData>('/api/lights'),
+  lightsAnswer: (item: string, correct: boolean) =>
+    request<{ state: string; levelBefore: number; levelAfter: number; dueInDays: number }>('/api/lights/answer', {
+      method: 'POST',
+      body: JSON.stringify({ item, correct }),
+    }),
   createExam: (profile: string) => request<Exam>('/api/exams', { method: 'POST', body: JSON.stringify({ profile }) }),
   exam: (id: string) => request<Exam>(`/api/exams/${id}`),
   saveAnswer: (id: string, qid: string, selected: OptionKey[], flagged?: boolean) =>
@@ -160,6 +244,8 @@ export const api = {
     if (params.chapter) q.set('chapter', params.chapter);
     return request<PracticeSession>(`/api/practice/session?${q}`);
   },
+  setExamDate: (examDate: string | null) =>
+    request<{ examDate: string | null }>('/api/settings', { method: 'PUT', body: JSON.stringify({ examDate }) }),
   practiceAnswer: (id: string, selected: OptionKey[], confidence: Confidence | null) =>
     request<PracticeFeedback>('/api/practice/answer', {
       method: 'POST',

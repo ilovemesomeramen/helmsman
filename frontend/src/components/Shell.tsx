@@ -1,17 +1,27 @@
 import { NavLink, Outlet } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { api } from '../api';
-import { IconExam, IconHome, IconPractice, IconResults, Logo } from './icons';
+import { IconExam, IconHome, IconPractice, IconResults, Logo, IconChartWork, IconTide, IconAuto, IconSun, IconMoon, IconLighthouse, IconCatalogue } from './icons';
+import { setThemeChoice, useTheme, type ThemeChoice } from '../theme';
+
+const THEMES: { id: ThemeChoice; label: string; icon: typeof IconSun }[] = [
+  { id: 'auto', label: 'Auto', icon: IconAuto },
+  { id: 'light', label: 'Hell', icon: IconSun },
+  { id: 'dark', label: 'Dunkel', icon: IconMoon },
+];
 
 const links = [
   { to: '/', label: 'Übersicht', icon: IconHome, end: true },
   { to: '/pruefung', label: 'Probeprüfung', icon: IconExam, end: true },
   { to: '/ueben', label: 'Üben', icon: IconPractice, end: false },
-  { to: '/ergebnisse', label: 'Ergebnisse', icon: IconResults, end: false },
+  { to: '/fragen', label: 'Fragenkatalog', icon: IconCatalogue, end: false },
+  { to: '/lichter', label: 'Lichter & Signale', icon: IconLighthouse, end: false },
+  { to: '/statistik', label: 'Statistik', icon: IconResults, end: false },
 ];
 
 export function Shell() {
   const meta = useQuery({ queryKey: ['meta'], queryFn: api.meta, staleTime: Infinity });
+  const { choice } = useTheme();
   return (
     <div className="shell">
       <nav className="sidebar" aria-label="Hauptnavigation">
@@ -19,7 +29,7 @@ export function Shell() {
           <Logo />
           <span className="stack gap-4">
             <span className="brand-name">FB2 Trainer</span>
-            <span className="tiny muted">Befähigungsausweis Küste</span>
+            <span className="brand-sub">Fahrtbereich 2 · Küste</span>
           </span>
         </NavLink>
         <div className="nav">
@@ -31,13 +41,24 @@ export function Shell() {
           ))}
         </div>
         <div className="nav">
-          <span className="kicker" style={{ padding: '0 13px 8px', fontSize: 11 }}>Weitere Prüfungsteile</span>
-          <div className="nav-muted">Kartenarbeit <span className="tag-risk" style={{ color: 'var(--muted)', borderColor: 'var(--line-strong)' }}>folgt</span></div>
-          <div className="nav-muted">Gezeitenarbeit <span className="tag-risk" style={{ color: 'var(--muted)', borderColor: 'var(--line-strong)' }}>folgt</span></div>
+          <span className="kicker" style={{ padding: '0 14px 8px', fontSize: 11 }}>Weitere Prüfungsteile</span>
+          <div className="nav-muted"><IconChartWork /><span>Kartenarbeit</span><span className="tag-soon">folgt</span></div>
+          <div className="nav-muted"><IconTide /><span>Gezeitenarbeit</span><span className="tag-soon">folgt</span></div>
         </div>
-        <div className="sidebar-foot">
+        <div className="sidebar-foot stack gap-16">
+          <div className="theme-switch" role="group" aria-label="Farbschema">
+            {THEMES.map(({ id, label, icon: Icon }) => (
+              <button key={id} type="button" aria-pressed={choice === id} onClick={() => setThemeChoice(id)}
+                title={id === 'auto' ? 'Wie im Betriebssystem eingestellt' : undefined}>
+                <Icon size={13} />{label}
+              </button>
+            ))}
+          </div>
           {meta.data ? (
-            <>OeSV-Fragensammlung {meta.data.dataset.version.split('_')[0]}<br />{meta.data.dataset.questions.toLocaleString('de-AT')} Fragen</>
+            <span className="stack gap-4">
+              <span style={{ color: 'var(--ink-2)', fontWeight: 500 }}>ÖSV-Fragensammlung</span>
+              <span>{meta.data.dataset.questions.toLocaleString('de-AT')} Fragen · Stand {meta.data.dataset.version.split('_')[0].split('-')[0]}</span>
+            </span>
           ) : ' '}
         </div>
       </nav>

@@ -18,3 +18,6 @@ var/
 .idea/
 .vscode/
 .DS_Store
+
+# Personal notes, explainers and plans (kept local)
+docs/

@@ -15,7 +15,7 @@
   "sampling_defaults": {
     "max_per_cluster": 1,
     "max_per_topic": 3,
-    "shuffle_options": true
+    "shuffle_options": false
   },
   "profiles": [
     {

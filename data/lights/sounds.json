@@ -1,0 +1,271 @@
+{
+ "about": "Schallsignale nach KVR Regeln 32–37. Kurzer Ton etwa 1 s, langer Ton 4–6 s (Regel 32).",
+ "sources": [
+  {
+   "name": "KVR Regel 32–37 (amtliche deutsche Fassung)",
+   "url": "https://www.gesetze-im-internet.de/seestro_1972/BJNR008160977.html"
+  },
+  {
+   "name": "KVR Regel 35",
+   "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_35.html"
+  },
+  {
+   "name": "KVR Anlage IV Notzeichen",
+   "url": "https://www.gesetze-im-internet.de/seestro_1972/anlage_iv.html"
+  },
+  {
+   "name": "ÖSV-Fragensammlung FB2, Abschnitt D01 KVR",
+   "url": null
+  }
+ ],
+ "items": [
+  {
+   "id": "stb",
+   "group": "In Sicht: Manöver",
+   "pattern": "s",
+   "meaning": "Ich ändere meinen Kurs nach Steuerbord.",
+   "rule": "34 a",
+   "source": {
+    "ref": "KVR Regel 34 a",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_34.html",
+    "quote": "ein kurzer Ton mit der Bedeutung"
+   },
+   "who": "Maschinenfahrzeug in Fahrt, Fahrzeuge in Sicht"
+  },
+  {
+   "id": "bb",
+   "group": "In Sicht: Manöver",
+   "pattern": "s s",
+   "meaning": "Ich ändere meinen Kurs nach Backbord.",
+   "rule": "34 a",
+   "source": {
+    "ref": "KVR Regel 34 a",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_34.html",
+    "quote": "zwei kurze Töne mit der Bedeutung"
+   },
+   "who": "Maschinenfahrzeug in Fahrt, Fahrzeuge in Sicht"
+  },
+  {
+   "id": "astern",
+   "group": "In Sicht: Manöver",
+   "pattern": "s s s",
+   "meaning": "Ich arbeite rückwärts (Maschine rückwärts).",
+   "rule": "34 a",
+   "source": {
+    "ref": "KVR Regel 34 a",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_34.html",
+    "quote": "drei kurze Töne mit der Bedeutung"
+   },
+   "who": "Maschinenfahrzeug in Fahrt, Fahrzeuge in Sicht"
+  },
+  {
+   "id": "doubt",
+   "group": "In Sicht: Manöver",
+   "pattern": "s s s s s",
+   "meaning": "Ich verstehe Ihre Absicht nicht – Zweifel oder Warnung (mindestens fünf kurze Töne).",
+   "rule": "34 d",
+   "source": {
+    "ref": "KVR Regel 34 d",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_34.html",
+    "quote": "mindestens fünf kurze, rasch aufeinanderfolgende Pfeifentöne"
+   }
+  },
+  {
+   "id": "overtake-stb",
+   "group": "In Sicht: Manöver",
+   "pattern": "l l s",
+   "meaning": "Enges Fahrwasser: Ich beabsichtige, Sie an Ihrer Steuerbordseite zu überholen.",
+   "rule": "34 c i",
+   "source": {
+    "ref": "KVR Regel 34 c i",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_34.html",
+    "quote": "Sie an Ihrer Steuerbordseite zu überholen"
+   }
+  },
+  {
+   "id": "overtake-bb",
+   "group": "In Sicht: Manöver",
+   "pattern": "l l s s",
+   "meaning": "Enges Fahrwasser: Ich beabsichtige, Sie an Ihrer Backbordseite zu überholen.",
+   "rule": "34 c i",
+   "source": {
+    "ref": "KVR Regel 34 c i",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_34.html",
+    "quote": "Sie an Ihrer Backbordseite zu überholen"
+   }
+  },
+  {
+   "id": "agree",
+   "group": "In Sicht: Manöver",
+   "pattern": "l s l s",
+   "meaning": "Zustimmung des zu Überholenden.",
+   "rule": "34 c ii",
+   "source": {
+    "ref": "KVR Regel 34 c ii",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_34.html",
+    "quote": "ein langer, ein kurzer, ein langer, ein kurzer Ton"
+   }
+  },
+  {
+   "id": "bend",
+   "group": "In Sicht: Manöver",
+   "pattern": "l",
+   "meaning": "Annäherung an eine Krümmung oder unübersichtliche Stelle; wird mit einem langen Ton beantwortet.",
+   "rule": "34 e",
+   "source": {
+    "ref": "KVR Regel 34 e",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_34.html",
+    "quote": "muß einen langen Ton geben"
+   }
+  },
+  {
+   "id": "fog-way",
+   "group": "Verminderte Sicht",
+   "pattern": "l",
+   "interval": "mindestens alle 2 Minuten",
+   "meaning": "Maschinenfahrzeug mit Fahrt durchs Wasser.",
+   "rule": "35 a",
+   "source": {
+    "ref": "KVR Regel 35 a",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_35.html",
+    "quote": "muß mindestens alle 2 Minuten einen langen Ton geben"
+   }
+  },
+  {
+   "id": "fog-noway",
+   "group": "Verminderte Sicht",
+   "pattern": "l l",
+   "interval": "mindestens alle 2 Minuten",
+   "meaning": "Maschinenfahrzeug in Fahrt, ohne Fahrt durchs Wasser.",
+   "rule": "35 b",
+   "source": {
+    "ref": "KVR Regel 35 b",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_35.html",
+    "quote": "mindestens alle 2 Minuten zwei aufeinanderfolgende lange Töne mit einem Zwischenraum von etwa 2 Sekunden"
+   }
+  },
+  {
+   "id": "fog-restricted",
+   "group": "Verminderte Sicht",
+   "pattern": "l s s",
+   "interval": "mindestens alle 2 Minuten",
+   "meaning": "Segelfahrzeug, Fischer, schleppendes oder schiebendes Fahrzeug, manövrierunfähig, manövrierbehindert oder tiefgangbehindert.",
+   "rule": "35 c",
+   "source": {
+    "ref": "KVR Regel 35 c",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_35.html",
+    "quote": "mindestens alle 2 Minuten drei aufeinanderfolgende Töne"
+   }
+  },
+  {
+   "id": "fog-towed",
+   "group": "Verminderte Sicht",
+   "pattern": "l s s s",
+   "interval": "mindestens alle 2 Minuten, möglichst unmittelbar nach dem Signal des Schleppers",
+   "meaning": "Geschlepptes Fahrzeug (letztes im Verband, wenn besetzt).",
+   "rule": "35 e",
+   "source": {
+    "ref": "KVR Regel 35 e",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_35.html",
+    "quote": "vier aufeinanderfolgende Töne"
+   }
+  },
+  {
+   "id": "fog-pilot",
+   "group": "Verminderte Sicht",
+   "pattern": "s s s s",
+   "interval": "zusätzlich zum übrigen Signal (darf)",
+   "meaning": "Lotsenfahrzeug im Dienst (Erkennungssignal).",
+   "rule": "35 k",
+   "source": {
+    "ref": "KVR Regel 35 k",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_35.html",
+    "quote": "ein Erkennungssignal von vier kurzen Tönen geben"
+   }
+  },
+  {
+   "id": "fog-anchor",
+   "group": "Verminderte Sicht",
+   "pattern": "bell",
+   "interval": "mindestens jede Minute",
+   "meaning": "Vor Anker: Glocke etwa 5 s rasch läuten; ab 100 m danach achtern der Gong. Zusätzlich erlaubt: kurz – lang – kurz.",
+   "rule": "35 g",
+   "source": {
+    "ref": "KVR Regel 35 g",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_35.html",
+    "quote": "mindestens jede Minute etwa 5 Sekunden lang die Glocke rasch läuten"
+   }
+  },
+  {
+   "id": "fog-anchor-warn",
+   "group": "Verminderte Sicht",
+   "pattern": "s l s",
+   "interval": "bei Bedarf, zusätzlich",
+   "meaning": "Ankerlieger warnt ein sich näherndes Fahrzeug.",
+   "rule": "35 g",
+   "source": {
+    "ref": "KVR Regel 35 g",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_35.html",
+    "quote": "um einem sich nähernden Fahrzeug seinen Standort"
+   }
+  },
+  {
+   "id": "fog-aground",
+   "group": "Verminderte Sicht",
+   "pattern": "strike strike strike bell strike strike strike",
+   "interval": "mindestens jede Minute",
+   "meaning": "Auf Grund: drei Glockenschläge, rasches Läuten, drei Glockenschläge.",
+   "rule": "35 h",
+   "source": {
+    "ref": "KVR Regel 35 h",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_35.html",
+    "quote": "unmittelbar vor und nach dem raschen Glockenläuten drei scharf voneinander getrennte Glockenschläge"
+   }
+  },
+  {
+   "id": "distress-horn",
+   "group": "Notsignal",
+   "pattern": "continuous",
+   "meaning": "Seenot: anhaltendes Ertönen eines Nebelsignalgeräts.",
+   "rule": "Anlage IV Nr. 1 b",
+   "source": {
+    "ref": "KVR Anlage IV Nr. 1 b",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/anlage_iv.html",
+    "quote": "anhaltendes Ertönen eines Nebelsignalgeräts"
+   }
+  },
+  {
+   "id": "distress-sos",
+   "group": "Notsignal",
+   "pattern": "s s s l l l s s s",
+   "meaning": "Seenot: SOS (· · · – – – · · ·), mit beliebiger Signalart.",
+   "rule": "Anlage IV Nr. 1 d",
+   "source": {
+    "ref": "KVR Anlage IV Nr. 1 d",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/anlage_iv.html",
+    "quote": "Morsesignal"
+   }
+  }
+ ],
+ "distressOther": [
+  "Knallsignale in Abständen von etwa einer Minute",
+  "Raketen oder Leuchtkugeln mit roten Sternen, einzeln in kurzen Abständen",
+  "Flammensignal auf dem Fahrzeug",
+  "Rote Fallschirm-Leuchtrakete oder rote Handfackel",
+  "Rauchsignal mit orangefarbenem Rauch",
+  "Langsames und wiederholtes Heben und Senken der seitlich ausgestreckten Arme",
+  "Notzeichen NC des Internationalen Signalbuchs",
+  "Viereckige Flagge, darüber oder darunter ein Ball",
+  "Sprechfunk „Mayday“, DSC-Notalarm, Signale einer Seenotfunkboje"
+ ],
+ "distressSource": {
+  "ref": "KVR Anlage IV Nr. 1",
+  "url": "https://www.gesetze-im-internet.de/seestro_1972/anlage_iv.html",
+  "quote": "langsames und wiederholtes Heben und Senken der nach beiden Seiten ausgestreckten Arme"
+ },
+ "toneSource": {
+  "ref": "KVR Regel 32",
+  "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_32.html",
+  "quote": "von vier bis sechs Sekunden Dauer"
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "about": "Signalkörper (Tagzeichen) nach KVR Regeln 24–30. Signalkörper sind schwarz. Spalten von links (Backbord) nach rechts (Steuerbord), Formen von oben nach unten.",
+ "sources": [
+  {
+   "name": "KVR Regel 24–30 und Anlage I Nr. 6 (amtliche deutsche Fassung)",
+   "url": "https://www.gesetze-im-internet.de/seestro_1972/BJNR008160977.html"
+  },
+  {
+   "name": "ÖSV-Fragensammlung FB2, Abschnitt D01 KVR",
+   "url": null
+  }
+ ],
+ "shapes": [
+  {
+   "shape": "ball",
+   "name": "Ball"
+  },
+  {
+   "shape": "cone-up",
+   "name": "Kegel, Spitze oben"
+  },
+  {
+   "shape": "cone-down",
+   "name": "Kegel, Spitze unten"
+  },
+  {
+   "shape": "cylinder",
+   "name": "Zylinder"
+  },
+  {
+   "shape": "diamond",
+   "name": "Rhombus (zwei Kegel, Grundflächen aneinander)"
+  },
+  {
+   "shape": "hourglass",
+   "name": "Stundenglas (zwei Kegel, Spitzen aneinander)"
+  }
+ ],
+ "items": [
+  {
+   "id": "anchor",
+   "name": "Vor Anker",
+   "rule": "30 a",
+   "columns": [
+    [
+     "ball"
+    ]
+   ],
+   "where": "im Vorschiff",
+   "hint": "Ein Ball, vorn wo er am besten gesehen wird.",
+   "source": {
+    "ref": "KVR Regel 30 a i",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_30.html",
+    "quote": "im vorderen Teil ein weißes Rundumlicht oder einen Ball"
+   }
+  },
+  {
+   "id": "aground",
+   "name": "Auf Grund",
+   "rule": "30 d",
+   "columns": [
+    [
+     "ball",
+     "ball",
+     "ball"
+    ]
+   ],
+   "hint": "Drei Bälle senkrecht übereinander.",
+   "source": {
+    "ref": "KVR Regel 30 d ii",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_30.html",
+    "quote": "drei Bälle senkrecht übereinander"
+   }
+  },
+  {
+   "id": "nuc",
+   "name": "Manövrierunfähig",
+   "rule": "27 a",
+   "columns": [
+    [
+     "ball",
+     "ball"
+    ]
+   ],
+   "hint": "Zwei Bälle senkrecht übereinander.",
+   "source": {
+    "ref": "KVR Regel 27 a ii",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_27.html",
+    "quote": "zwei Bälle oder ähnliche Signalkörper senkrecht übereinander"
+   }
+  },
+  {
+   "id": "ram",
+   "name": "Manövrierbehindert",
+   "rule": "27 b",
+   "columns": [
+    [
+     "ball",
+     "diamond",
+     "ball"
+    ]
+   ],
+   "hint": "Ball – Rhombus – Ball senkrecht übereinander.",
+   "source": {
+    "ref": "KVR Regel 27 b ii",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_27.html",
+    "quote": "Der obere und der untere Signalkörper müssen Bälle, der mittlere muß ein Rhombus sein"
+   }
+  },
+  {
+   "id": "dredger",
+   "alsoTrue": [
+    "ram"
+   ],
+   "name": "Baggerarbeiten, Hindernis an Backbord",
+   "rule": "27 d",
+   "columns": [
+    [
+     "ball",
+     "ball"
+    ],
+    [
+     "ball",
+     "diamond",
+     "ball"
+    ],
+    [
+     "diamond",
+     "diamond"
+    ]
+   ],
+   "hint": "Ball – Rhombus – Ball; zwei Bälle auf der behinderten Seite, zwei Rhomben auf der Seite zum Passieren.",
+   "source": {
+    "ref": "KVR Regel 27 d",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_27.html",
+    "quote": "zwei Bälle senkrecht übereinander, um die Seite anzuzeigen"
+   }
+  },
+  {
+   "id": "mine",
+   "name": "Minenräumer",
+   "rule": "27 f",
+   "columns": [
+    [
+     "",
+     "ball"
+    ],
+    [
+     "ball",
+     ""
+    ],
+    [
+     "",
+     "ball"
+    ]
+   ],
+   "hint": "Drei Bälle: nahe dem Vormasttopp und an beiden Enden der vorderen Rah. Nicht näher als 1000 m herankommen.",
+   "source": {
+    "ref": "KVR Regel 27 f",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_27.html",
+    "quote": "drei grüne Rundumlichter oder drei Bälle führen"
+   }
+  },
+  {
+   "id": "cbd",
+   "name": "Tiefgangbehindert",
+   "rule": "28",
+   "columns": [
+    [
+     "cylinder"
+    ]
+   ],
+   "hint": "Darf einen Zylinder führen.",
+   "source": {
+    "ref": "KVR Regel 28",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_28.html",
+    "quote": "drei rote Rundumlichter senkrecht übereinander oder einen Zylinder"
+   }
+  },
+  {
+   "id": "fishing",
+   "name": "Fischendes Fahrzeug",
+   "rule": "26",
+   "columns": [
+    [
+     "hourglass"
+    ]
+   ],
+   "hint": "Ein Stundenglas (zwei Kegel, Spitzen aneinander).",
+   "source": {
+    "ref": "KVR Regel 26 b i, c i",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_26.html",
+    "quote": "oder ein Stundenglas"
+   }
+  },
+  {
+   "id": "fishing-gear",
+   "alsoTrue": [
+    "fishing"
+   ],
+   "name": "Fischer mit Fanggerät über 150 m",
+   "rule": "26 c",
+   "columns": [
+    [
+     ""
+    ],
+    [
+     "hourglass"
+    ],
+    [
+     "",
+     "cone-up"
+    ]
+   ],
+   "hint": "Stundenglas und ein Kegel mit der Spitze nach oben in Richtung des Geräts.",
+   "source": {
+    "ref": "KVR Regel 26 c ii",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_26.html",
+    "quote": "einen Kegel - Spitze oben - in Richtung des Fanggeräts"
+   }
+  },
+  {
+   "id": "motorsail",
+   "name": "Unter Segel und gleichzeitig mit Maschine",
+   "rule": "25 e",
+   "columns": [
+    [
+     "cone-down"
+    ]
+   ],
+   "where": "im Vorschiff",
+   "hint": "Ein Kegel mit der Spitze nach unten, im Vorschiff – nur wenn gleichzeitig gesegelt und mit Maschine gefahren wird.",
+   "source": {
+    "ref": "KVR Regel 25 e",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_25.html",
+    "quote": "Ein Fahrzeug unter Segel, das gleichzeitig mit Maschinenkraft fährt, muß im Vorschiff einen Kegel - Spitze unten"
+   }
+  },
+  {
+   "id": "towing200",
+   "name": "Schleppverband, Anhang über 200 m",
+   "rule": "24 a, e",
+   "columns": [
+    [
+     "diamond"
+    ]
+   ],
+   "hint": "Ein Rhombus, am Schlepper und am geschleppten Fahrzeug.",
+   "source": {
+    "ref": "KVR Regel 24 a v, e iii",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_24.html",
+    "quote": "einen rhombusförmigen Signalkörper"
+   }
+  }
+ ]
+}

@@ -3,7 +3,8 @@ import { Link, Navigate, useNavigate, useParams } from 'react-router-dom';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { api, ApiError, CHAPTER_ORDER, type Exam, type OptionKey } from '../api';
 import { isTypingTarget, keyToOption, MultiHint, OptionList, QuestionFigure } from '../components/Question';
-import { IconBack, IconCheck, IconClock, IconFlag, IconNext } from '../components/icons';
+import { IconBack, IconCheck, IconClock, IconFlag, IconNext, IconMoon, IconSun } from '../components/icons';
+import { setThemeChoice, useTheme } from '../theme';
 import { mmss } from '../format';
 
 type SaveState = 'idle' | 'saving' | 'saved' | 'error';
@@ -31,6 +32,7 @@ function Runner({ exam }: { exam: Exam }) {
   const [view, setView] = useState<'exam' | 'review'>('exam');
   const [navFilter, setNavFilter] = useState<NavFilter>('all');
   const [big, setBig] = useState(() => localStorage.getItem('fb2.bigText') === '1');
+  const { theme } = useTheme();
   const [hideTimer, setHideTimer] = useState(false);
   const [warn, setWarn] = useState('');
   const [save, setSave] = useState<SaveState>('idle');
@@ -184,6 +186,7 @@ function Runner({ exam }: { exam: Exam }) {
   return (
     <div className={big ? 'big' : ''} style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
       <header className="topbar">
+        <div className="topbar-inner">
         <div className="row wrap gap-16">
           <Link to="/" className="row gap-8" style={{ minHeight: 44, fontWeight: 600, textDecoration: 'none' }}><IconBack /> Übersicht</Link>
           <span className="vsep" aria-hidden="true" />
@@ -195,13 +198,18 @@ function Runner({ exam }: { exam: Exam }) {
         <div className="row wrap gap-12">
           <SaveIndicator state={save} onRetry={retry} />
           <span className="vsep" aria-hidden="true" />
-          <button type="button" className="btn btn-ghost" aria-pressed={big} aria-label="Größere Schrift" onClick={() => setBig(!big)}>A<span style={{ fontSize: 17 }}>A</span></button>
+          <button type="button" className="btn btn-ghost" aria-pressed={big} aria-label="Größere Schrift" onClick={() => setBig(!big)} style={{ width: 44, padding: 0 }}><span style={{ lineHeight: 1 }}><span style={{ fontSize: 12 }}>A</span><span style={{ fontSize: 17, marginLeft: 1 }}>A</span></span></button>
+          <button type="button" className="btn btn-ghost" style={{ width: 44, padding: 0 }} onClick={() => setThemeChoice(theme === 'dark' ? 'light' : 'dark')}
+            aria-label={theme === 'dark' ? 'Helles Farbschema' : 'Dunkles Farbschema'} title={theme === 'dark' ? 'Helles Farbschema' : 'Dunkles Farbschema'}>
+            {theme === 'dark' ? <IconSun size={17} /> : <IconMoon size={17} />}
+          </button>
           <button type="button" className="btn btn-ghost" aria-pressed={hideTimer} onClick={() => setHideTimer(!hideTimer)}>{hideTimer ? 'Zeit zeigen' : 'Zeit ausblenden'}</button>
           {showTimer && (
             <span role="timer" aria-label="Verbleibende Zeit" className={'timer' + (remaining <= 600 ? ' low' : '')}><IconClock /> {mmss(remaining)}</span>
           )}
           <span className="small ink-2"><strong style={{ color: 'var(--ink)' }}>{answeredCount}</strong> / {qs.length} beantwortet</span>
-          <button type="button" className="btn btn-primary" onClick={() => showView('review')}>Abgabe prüfen</button>
+          <button type="button" className="btn btn-primary btn-sm" onClick={() => showView('review')}>Abgabe prüfen</button>
+        </div>
         </div>
       </header>
       <div className="progress-line" aria-hidden="true"><span style={{ width: `${(answeredCount / qs.length) * 100}%` }} /></div>
@@ -291,7 +299,7 @@ function Runner({ exam }: { exam: Exam }) {
             <div className="legend">
               <span><span className="swatch" style={{ background: 'var(--accent)' }} />aktuell</span>
               <span><span className="swatch" style={{ background: 'var(--accent-tint)', border: '1px solid var(--accent-line)' }}><IconCheck size={9} /></span>beantwortet</span>
-              <span><span className="swatch" style={{ border: '1px dashed #C4C4BE' }} />offen</span>
+              <span><span className="swatch" style={{ border: '1px dashed var(--dashed)' }} />offen</span>
               <span style={{ color: 'var(--bad)' }}><IconFlag filled size={12} /><span className="muted">markiert</span></span>
             </div>
           </aside>

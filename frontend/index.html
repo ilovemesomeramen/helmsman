@@ -3,7 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="color-scheme" content="light" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      // Apply the colour theme before first paint (same logic as src/theme.ts).
+      (function () {
+        var c = null;
+        try { c = localStorage.getItem('fb2.theme'); } catch (e) {}
+        var dark = c === 'dark' || (c !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      })();
+    </script>
     <title>FB2 Trainer</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Ccircle cx='15' cy='15' r='13.5' fill='%23F7F7F5' stroke='%2316181D' stroke-width='1.5'/%3E%3Cpath d='M15 2.5 17.2 15 15 27.5 12.8 15Z' fill='%231F3A5A'/%3E%3C/svg%3E" />
   </head>

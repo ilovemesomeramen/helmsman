@@ -1,0 +1,1039 @@
+{
+ "about": "Signalflaggen des Internationalen Signalbuchs (ISB) und Flaggenführung auf Jachten.",
+ "sources": [
+  {
+   "name": "Internationales Signalbuch, NGA Pub. 102 (US-Ausgabe 1969, rev. 2020)",
+   "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view"
+  },
+  {
+   "name": "KVR Regel 27 e, Anlage IV",
+   "url": "https://www.gesetze-im-internet.de/seestro_1972/"
+  },
+  {
+   "name": "ELWIS Fragenkatalog Sportbootführerschein See",
+   "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Spezifische-Fragen-See-node"
+  },
+  {
+   "name": "ÖSV-Fragensammlung FB2, A03 Flaggen",
+   "url": null
+  }
+ ],
+ "translationNote": "Amtliche deutsche Fassungen gibt es nur für wenige Flaggen (ÖSV-Katalog, ELWIS, KVR). Sonst ist die deutsche Bedeutung eine Übersetzung des englischen Originals, das als Quelle angegeben ist.",
+ "items": [
+  {
+   "id": "A",
+   "kind": "letter",
+   "name": "A – Alfa",
+   "letter": "A",
+   "phonetic": "Alfa",
+   "design": {
+    "type": "hoistfly",
+    "colors": [
+     "white",
+     "blue"
+    ]
+   },
+   "shape": "swallowtail",
+   "meaning": "Ich habe Taucher unten; halten Sie sich bei langsamer Fahrt gut frei.",
+   "meaningEn": "I have a diver down; keep well clear at slow speed.",
+   "source": {
+    "ref": "ÖSV-Fragenkatalog D010235",
+    "quote": "Ich habe Taucher unten"
+   },
+   "source2": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "I have a diver down; keep well clear at slow speed."
+   },
+   "note": "Bei Taucherarbeiten als feste Tafel von mindestens 1 m Höhe (KVR Regel 27 e).",
+   "source3": {
+    "ref": "KVR Regel 27 e ii",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/regel_27.html",
+    "quote": "die Flagge \"A\" des Internationalen Signalbuchs als Tafel von mindestens 1 Meter Höhe"
+   }
+  },
+  {
+   "id": "B",
+   "kind": "letter",
+   "name": "B – Bravo",
+   "letter": "B",
+   "phonetic": "Bravo",
+   "design": {
+    "type": "solid",
+    "color": "red"
+   },
+   "shape": "swallowtail",
+   "meaning": "Ich lade, lösche oder befördere gefährliche Güter.",
+   "meaningEn": "I am taking in, or discharging, or carrying dangerous goods.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "I am taking in, or discharging, or carrying dangerous goods."
+   },
+   "source2": {
+    "ref": "ELWIS Fragenkatalog SBF See Nr. 151",
+    "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-See/Spezifische-Fragen-See/Spezifische-Fragen-See-node",
+    "quote": "Fahrzeug mit gefährlichen Gütern, Abstand halten, Rauchen und offenes Feuer verboten."
+   },
+   "translated": true
+  },
+  {
+   "id": "C",
+   "kind": "letter",
+   "name": "C – Charlie",
+   "letter": "C",
+   "phonetic": "Charlie",
+   "design": {
+    "type": "hbars",
+    "colors": [
+     "blue",
+     "white",
+     "red",
+     "white",
+     "blue"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Ja (Bestätigung).",
+   "meaningEn": "Yes (affirmative",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "Yes (affirmative"
+   },
+   "translated": true
+  },
+  {
+   "id": "D",
+   "kind": "letter",
+   "name": "D – Delta",
+   "letter": "D",
+   "phonetic": "Delta",
+   "design": {
+    "type": "hbars",
+    "colors": [
+     "yellow",
+     "blue",
+     "yellow"
+    ],
+    "weights": [
+     1,
+     2,
+     1
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Halten Sie sich von mir frei; ich manövriere mit Schwierigkeit.",
+   "meaningEn": "Keep clear of me; I am maneuvering with difficulty.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "Keep clear of me; I am maneuvering with difficulty."
+   },
+   "translated": true
+  },
+  {
+   "id": "E",
+   "kind": "letter",
+   "name": "E – Echo",
+   "letter": "E",
+   "phonetic": "Echo",
+   "design": {
+    "type": "hbars",
+    "colors": [
+     "blue",
+     "red"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Ich ändere meinen Kurs nach Steuerbord.",
+   "meaningEn": "I am altering my course to starboard.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "I am altering my course to starboard."
+   },
+   "translated": true
+  },
+  {
+   "id": "F",
+   "kind": "letter",
+   "name": "F – Foxtrot",
+   "letter": "F",
+   "phonetic": "Foxtrot",
+   "design": {
+    "type": "diamond",
+    "colors": [
+     "white",
+     "red"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Ich bin manövrierunfähig; treten Sie mit mir in Verbindung.",
+   "meaningEn": "I am disabled; communicate with me.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "I am disabled; communicate with me."
+   },
+   "translated": true
+  },
+  {
+   "id": "G",
+   "kind": "letter",
+   "name": "G – Golf",
+   "letter": "G",
+   "phonetic": "Golf",
+   "design": {
+    "type": "vbars",
+    "colors": [
+     "yellow",
+     "blue",
+     "yellow",
+     "blue",
+     "yellow",
+     "blue"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Ich benötige einen Lotsen.",
+   "meaningEn": "I require a pilot.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "I require a pilot."
+   },
+   "translated": true,
+   "note": "Von Fischern in Nähe anderer Fischer: „Ich hole Netze ein“."
+  },
+  {
+   "id": "H",
+   "kind": "letter",
+   "name": "H – Hotel",
+   "letter": "H",
+   "phonetic": "Hotel",
+   "design": {
+    "type": "hoistfly",
+    "colors": [
+     "white",
+     "red"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Ich habe einen Lotsen an Bord.",
+   "meaningEn": "I have a pilot on board.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "I have a pilot on board."
+   },
+   "translated": true
+  },
+  {
+   "id": "I",
+   "kind": "letter",
+   "name": "I – India",
+   "letter": "I",
+   "phonetic": "India",
+   "design": {
+    "type": "disc",
+    "colors": [
+     "yellow",
+     "black"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Ich ändere meinen Kurs nach Backbord.",
+   "meaningEn": "I am altering my course to port.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "I am altering my course to port."
+   },
+   "translated": true
+  },
+  {
+   "id": "J",
+   "kind": "letter",
+   "name": "J – Juliett",
+   "letter": "J",
+   "phonetic": "Juliett",
+   "design": {
+    "type": "hbars",
+    "colors": [
+     "blue",
+     "white",
+     "blue"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Ich habe Feuer an Bord und gefährliche Ladung; halten Sie sich gut frei von mir. Oder: Ich verliere gefährliche Ladung.",
+   "meaningEn": "I am on fire and have dangerous cargo on board: keep well clear of me, or I am leaking dangerous cargo.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "I am on fire and have dangerous cargo on board: keep well clear of me, or I am leaking dangerous cargo."
+   },
+   "translated": true
+  },
+  {
+   "id": "K",
+   "kind": "letter",
+   "name": "K – Kilo",
+   "letter": "K",
+   "phonetic": "Kilo",
+   "design": {
+    "type": "hoistfly",
+    "colors": [
+     "yellow",
+     "blue"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Ich wünsche mit Ihnen in Verbindung zu treten.",
+   "meaningEn": "I wish to communicate with you.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "I wish to communicate with you."
+   },
+   "translated": true,
+   "note": "K und S haben besondere Bedeutung als Landesignale für Boote in Seenot."
+  },
+  {
+   "id": "L",
+   "kind": "letter",
+   "name": "L – Lima",
+   "letter": "L",
+   "phonetic": "Lima",
+   "design": {
+    "type": "quarters",
+    "colors": [
+     "yellow",
+     "black",
+     "black",
+     "yellow"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Bringen Sie Ihr Fahrzeug sofort zum Stehen.",
+   "meaningEn": "You should stop your vessel instantly.",
+   "source": {
+    "ref": "ÖSV-Fragenkatalog D010241",
+    "quote": "Bringen Sie Ihr Fahrzeug sofort zum Stehen."
+   },
+   "source2": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "You should stop your vessel instantly."
+   }
+  },
+  {
+   "id": "M",
+   "kind": "letter",
+   "name": "M – Mike",
+   "letter": "M",
+   "phonetic": "Mike",
+   "design": {
+    "type": "saltire",
+    "colors": [
+     "blue",
+     "white"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Mein Fahrzeug ist gestoppt und macht keine Fahrt durchs Wasser.",
+   "meaningEn": "My vessel is stopped and making no way through the water.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "My vessel is stopped and making no way through the water."
+   },
+   "translated": true
+  },
+  {
+   "id": "N",
+   "kind": "letter",
+   "name": "N – November",
+   "letter": "N",
+   "phonetic": "November",
+   "design": {
+    "type": "chequer",
+    "colors": [
+     "blue",
+     "white"
+    ],
+    "n": 4
+   },
+   "shape": "rect",
+   "meaning": "Nein (Verneinung).",
+   "meaningEn": "No (negative",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "No (negative"
+   },
+   "translated": true
+  },
+  {
+   "id": "O",
+   "kind": "letter",
+   "name": "O – Oscar",
+   "letter": "O",
+   "phonetic": "Oscar",
+   "design": {
+    "type": "diagonal",
+    "colors": [
+     "yellow",
+     "red"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Mensch über Bord.",
+   "meaningEn": "Man overboard.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "Man overboard."
+   },
+   "translated": true
+  },
+  {
+   "id": "P",
+   "kind": "letter",
+   "name": "P – Papa",
+   "letter": "P",
+   "phonetic": "Papa",
+   "design": {
+    "type": "square",
+    "colors": [
+     "blue",
+     "white"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Im Hafen: Alle Personen an Bord kommen, das Fahrzeug läuft aus.",
+   "meaningEn": "All persons should report on board as the vessel is about to proceed to sea.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "All persons should report on board as the vessel is about to proceed to sea."
+   },
+   "translated": true,
+   "note": "Auf See von Fischern: „Meine Netze sind an einem Hindernis festgekommen“."
+  },
+  {
+   "id": "Q",
+   "kind": "letter",
+   "name": "Q – Quebec",
+   "letter": "Q",
+   "phonetic": "Quebec",
+   "design": {
+    "type": "solid",
+    "color": "yellow"
+   },
+   "shape": "rect",
+   "meaning": "An Bord ist alles gesund, es wird freie Verkehrserlaubnis erbeten.",
+   "meaningEn": "is “healthy” and I request free pratique.",
+   "source": {
+    "ref": "ÖSV-Fragenkatalog A030511",
+    "quote": "An Bord ist alles gesund, es wird freie Verkehrserlaubnis erbeten."
+   },
+   "source2": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "is “healthy” and I request free pratique."
+   }
+  },
+  {
+   "id": "R",
+   "kind": "letter",
+   "name": "R – Romeo",
+   "letter": "R",
+   "phonetic": "Romeo",
+   "design": {
+    "type": "cross",
+    "colors": [
+     "red",
+     "yellow"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Keine eigene Bedeutung als Einzelflagge; mit Zahlen: Entfernung in Seemeilen.",
+   "meaningEn": "R—with one or more numerals DISTANCE in nautical miles.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Letter Spelling Table / Distance",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "R—with one or more numerals DISTANCE in nautical miles."
+   }
+  },
+  {
+   "id": "S",
+   "kind": "letter",
+   "name": "S – Sierra",
+   "letter": "S",
+   "phonetic": "Sierra",
+   "design": {
+    "type": "square",
+    "colors": [
+     "white",
+     "blue"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Ich arbeite rückwärts.",
+   "meaningEn": "I am operating astern propulsion.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "I am operating astern propulsion."
+   },
+   "translated": true
+  },
+  {
+   "id": "T",
+   "kind": "letter",
+   "name": "T – Tango",
+   "letter": "T",
+   "phonetic": "Tango",
+   "design": {
+    "type": "vbars",
+    "colors": [
+     "red",
+     "white",
+     "blue"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Halten Sie sich von mir frei; ich fische im Gespann (Paarschleppnetz).",
+   "meaningEn": "Keep clear of me; I am engaged in pair trawling.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "Keep clear of me; I am engaged in pair trawling."
+   },
+   "translated": true
+  },
+  {
+   "id": "U",
+   "kind": "letter",
+   "name": "U – Uniform",
+   "letter": "U",
+   "phonetic": "Uniform",
+   "design": {
+    "type": "quarters",
+    "colors": [
+     "red",
+     "white",
+     "white",
+     "red"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Sie laufen in eine Gefahr.",
+   "meaningEn": "You are running into danger.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "You are running into danger."
+   },
+   "translated": true
+  },
+  {
+   "id": "V",
+   "kind": "letter",
+   "name": "V – Victor",
+   "letter": "V",
+   "phonetic": "Victor",
+   "design": {
+    "type": "saltire",
+    "colors": [
+     "white",
+     "red"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Ich benötige Hilfe.",
+   "meaningEn": "I require assistance.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "I require assistance."
+   },
+   "translated": true
+  },
+  {
+   "id": "W",
+   "kind": "letter",
+   "name": "W – Whiskey",
+   "letter": "W",
+   "phonetic": "Whiskey",
+   "design": {
+    "type": "border",
+    "colors": [
+     "blue",
+     "white",
+     "red"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Ich benötige ärztliche Hilfe.",
+   "meaningEn": "I require medical assistance.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "I require medical assistance."
+   },
+   "translated": true
+  },
+  {
+   "id": "X",
+   "kind": "letter",
+   "name": "X – X-ray",
+   "letter": "X",
+   "phonetic": "X-ray",
+   "design": {
+    "type": "cross",
+    "colors": [
+     "white",
+     "blue"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Unterbrechen Sie Ihr Vorhaben und achten Sie auf meine Signale.",
+   "meaningEn": "Stop carrying out your intentions and watch for my signals.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "Stop carrying out your intentions and watch for my signals."
+   },
+   "translated": true
+  },
+  {
+   "id": "Y",
+   "kind": "letter",
+   "name": "Y – Yankee",
+   "letter": "Y",
+   "phonetic": "Yankee",
+   "design": {
+    "type": "diagstripes",
+    "colors": [
+     "yellow",
+     "red"
+    ],
+    "n": 10
+   },
+   "shape": "rect",
+   "meaning": "Mein Anker hält nicht (ich treibe vor Anker).",
+   "meaningEn": "I am dragging my anchor.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "I am dragging my anchor."
+   },
+   "translated": true
+  },
+  {
+   "id": "Z",
+   "kind": "letter",
+   "name": "Z – Zulu",
+   "letter": "Z",
+   "phonetic": "Zulu",
+   "design": {
+    "type": "triangles",
+    "colors": [
+     "yellow",
+     "blue",
+     "red",
+     "black"
+    ]
+   },
+   "shape": "rect",
+   "meaning": "Ich benötige einen Schlepper.",
+   "meaningEn": "I require a tug.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), Single Letter Signals",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "I require a tug."
+   },
+   "translated": true,
+   "note": "Von Fischern in Nähe anderer Fischer: „Ich setze Netze aus“."
+  },
+  {
+   "id": "NC",
+   "kind": "multi",
+   "name": "N über C",
+   "flags": [
+    "N",
+    "C"
+   ],
+   "meaning": "Ich bin in Seenot und benötige sofortige Hilfe.",
+   "meaningEn": "I am in distress and require immediate assistance.",
+   "source": {
+    "ref": "KVR Anlage IV Nr. 1 f",
+    "url": "https://www.gesetze-im-internet.de/seestro_1972/anlage_iv.html",
+    "quote": "das Notzeichen NC des Internationalen Signalbuchs"
+   },
+   "source2": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), General Section",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "I am in distress and require immediate assistance."
+   },
+   "source3": {
+    "ref": "ÖSV-Fragenkatalog F010608A",
+    "quote": "Das ist ein Seenotsignal, mit Auftrag zur Hilfeleistung."
+   }
+  },
+  {
+   "id": "AC",
+   "kind": "multi",
+   "name": "A über C",
+   "flags": [
+    "A",
+    "C"
+   ],
+   "meaning": "Ich gebe mein Fahrzeug auf.",
+   "meaningEn": "I am abandoning my vessel.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), General Section",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "I am abandoning my vessel."
+   },
+   "translated": true
+  },
+  {
+   "id": "AN",
+   "kind": "multi",
+   "name": "A über N",
+   "flags": [
+    "A",
+    "N"
+   ],
+   "meaning": "Ich benötige einen Arzt.",
+   "meaningEn": "I need a doctor.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), General Section",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "I need a doctor."
+   },
+   "translated": true
+  },
+  {
+   "id": "CB",
+   "kind": "multi",
+   "name": "C über B",
+   "flags": [
+    "C",
+    "B"
+   ],
+   "meaning": "Ich benötige sofortige Hilfe.",
+   "meaningEn": "I require immediate assistance.",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), General Section",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "I require immediate assistance."
+   },
+   "translated": true
+  },
+  {
+   "id": "DX",
+   "kind": "multi",
+   "name": "D über X",
+   "flags": [
+    "D",
+    "X"
+   ],
+   "meaning": "Ich sinke.",
+   "meaningEn": "I am sinking",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), General Section",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "I am sinking"
+   },
+   "translated": true
+  },
+  {
+   "id": "GW",
+   "kind": "multi",
+   "name": "G über W",
+   "flags": [
+    "G",
+    "W"
+   ],
+   "meaning": "Mensch über Bord. Bitte nehmen Sie ihn auf.",
+   "meaningEn": "Man overboard. Please take action to pick him up",
+   "source": {
+    "ref": "Internationales Signalbuch (NGA Pub. 102), General Section",
+    "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+    "quote": "Man overboard. Please take action to pick him up"
+   },
+   "translated": true
+  },
+  {
+   "id": "pos-gast",
+   "kind": "position",
+   "name": "Gastlandflagge",
+   "position": "Unter der Steuerbordsaling",
+   "meaning": "Gastlandflagge: unter der steuerbordsaling",
+   "source": {
+    "ref": "ÖSV-Fragenkatalog A030516",
+    "quote": "Die Gastlandflagge."
+   }
+  },
+  {
+   "id": "pos-signal",
+   "kind": "position",
+   "name": "Signalflaggen",
+   "position": "Unter der Backbordsaling",
+   "meaning": "Signalflaggen: unter der backbordsaling",
+   "source": {
+    "ref": "ÖSV-Fragenkatalog A030514",
+    "quote": "Signalflagge(n)"
+   }
+  },
+  {
+   "id": "pos-q",
+   "kind": "position",
+   "name": "Flagge Q",
+   "position": "Unter der Backbordsaling",
+   "meaning": "Flagge Q: unter der backbordsaling",
+   "source": {
+    "ref": "ÖSV-Fragenkatalog A030513",
+    "quote": "In Europa meist unter der Backbordsaling des (vordersten) (Signal-)Mastes."
+   }
+  },
+  {
+   "id": "pos-stander",
+   "kind": "position",
+   "name": "Clubstander",
+   "position": "Im Masttopp",
+   "meaning": "Clubstander: im masttopp",
+   "source": {
+    "ref": "ÖSV-Fragenkatalog A030517",
+    "quote": "Im Masttopp."
+   }
+  }
+ ],
+ "rules": [
+  {
+   "title": "Vorgeschrieben",
+   "text": "Seeflagge des Registerstaats und gegebenenfalls die Gastlandflagge; ein Clubstander ist erlaubt.",
+   "source": {
+    "ref": "ÖSV-Fragenkatalog A030501",
+    "quote": "Die Seeflagge des Registerstaats und ggf. die Gastlandflagge sind vorgeschrieben."
+   }
+  },
+  {
+   "title": "Gastlandflagge setzen",
+   "text": "Beim Einlaufen in das fremde Hoheitsgewässer.",
+   "source": {
+    "ref": "ÖSV-Fragenkatalog A030506A",
+    "quote": "Beim Einlaufen in das fremde Hoheitsgewässer."
+   }
+  },
+  {
+   "title": "Flagge Q führen",
+   "text": "Vom Erreichen der Seezollgrenze (12-Seemeilen-Zone) bis zur Beendigung der Einklarierung.",
+   "source": {
+    "ref": "ÖSV-Fragenkatalog A030512",
+    "quote": "Vom Erreichen der Seezollgrenze (12-Seemeilen-Zone) bis zur Beendigung der Einklarierungsformalitäten."
+   }
+  },
+  {
+   "title": "An Bord haben",
+   "text": "Die Signalflaggen N, C und Q sollen an Bord sein; vorgeschrieben ist keine Signalflagge.",
+   "source": {
+    "ref": "ÖSV-Fragenkatalog A030502A",
+    "quote": "November, Charlie, Quebec"
+   }
+  }
+ ],
+ "numerals": [
+  {
+   "id": "1",
+   "design": {
+    "type": "disc",
+    "colors": [
+     "white",
+     "red"
+    ],
+    "cx": 0.3
+   },
+   "shape": "pennant"
+  },
+  {
+   "id": "2",
+   "design": {
+    "type": "disc",
+    "colors": [
+     "blue",
+     "white"
+    ],
+    "cx": 0.3
+   },
+   "shape": "pennant"
+  },
+  {
+   "id": "3",
+   "design": {
+    "type": "vbars",
+    "colors": [
+     "red",
+     "white",
+     "blue"
+    ]
+   },
+   "shape": "pennant"
+  },
+  {
+   "id": "4",
+   "design": {
+    "type": "cross",
+    "colors": [
+     "red",
+     "white"
+    ]
+   },
+   "shape": "pennant"
+  },
+  {
+   "id": "5",
+   "design": {
+    "type": "hoistfly",
+    "colors": [
+     "yellow",
+     "blue"
+    ]
+   },
+   "shape": "pennant"
+  },
+  {
+   "id": "6",
+   "design": {
+    "type": "hbars",
+    "colors": [
+     "black",
+     "white"
+    ]
+   },
+   "shape": "pennant"
+  },
+  {
+   "id": "7",
+   "design": {
+    "type": "hbars",
+    "colors": [
+     "yellow",
+     "red"
+    ]
+   },
+   "shape": "pennant"
+  },
+  {
+   "id": "8",
+   "design": {
+    "type": "cross",
+    "colors": [
+     "white",
+     "red"
+    ]
+   },
+   "shape": "pennant"
+  },
+  {
+   "id": "9",
+   "design": {
+    "type": "quarters",
+    "colors": [
+     "white",
+     "black",
+     "red",
+     "yellow"
+    ]
+   },
+   "shape": "pennant"
+  },
+  {
+   "id": "0",
+   "design": {
+    "type": "vbars",
+    "colors": [
+     "yellow",
+     "red",
+     "yellow"
+    ]
+   },
+   "shape": "pennant"
+  }
+ ],
+ "substitutes": [
+  {
+   "id": "1. Hilfsstander",
+   "design": {
+    "type": "innertriangle",
+    "colors": [
+     "blue",
+     "yellow"
+    ]
+   },
+   "shape": "triangle"
+  },
+  {
+   "id": "2. Hilfsstander",
+   "design": {
+    "type": "hoistfly",
+    "colors": [
+     "blue",
+     "white"
+    ]
+   },
+   "shape": "triangle"
+  },
+  {
+   "id": "3. Hilfsstander",
+   "design": {
+    "type": "hbars",
+    "colors": [
+     "white",
+     "black",
+     "white"
+    ],
+    "weights": [
+     2,
+     1,
+     2
+    ]
+   },
+   "shape": "triangle"
+  }
+ ],
+ "answering": {
+  "design": {
+   "type": "vbars",
+   "colors": [
+    "red",
+    "white",
+    "red",
+    "white",
+    "red"
+   ]
+  },
+  "shape": "pennant",
+  "text": "Antwortwimpel: Signal gesehen (halb vorgeheißt) und verstanden (vorgeheißt); auch Dezimalzeichen.",
+  "source": {
+   "ref": "Internationales Signalbuch (NGA Pub. 102), Chapter 1, Section 5",
+   "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+   "quote": "All stations to which signals are addressed or which are indicated in signals are to hoist the answering pennant at the dip"
+  }
+ },
+ "setSource": {
+  "ref": "Internationales Signalbuch (NGA Pub. 102), Chapter 1, Section 5",
+  "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+  "quote": "A set of signal flags consists of twenty-six alphabetical flags, ten numeral pennants, three substitutes, and the answering pennant."
+ },
+ "substituteSource": {
+  "ref": "Internationales Signalbuch (NGA Pub. 102), Chapter 1, Section 5",
+  "url": "https://web.archive.org/web/20260308033921id_/https://msi.nga.mil/api/publications/download?key=16694273%2FSFH00000%2FPub102bk.pdf&type=view",
+  "quote": "The first substitute always repeats the uppermost signal flag of that class of flags which immediately precedes the substitute."
+ }
+}

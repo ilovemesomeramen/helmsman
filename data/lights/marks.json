@@ -1,0 +1,412 @@
+{
+ "about": "Seezeichen nach IALA Region A (Europa einschließlich Mittelmeer und Adria). Farben und Formen von oben nach unten.",
+ "sources": [
+  {
+   "name": "SeeSchStrO Anlage I, B.10–B.16",
+   "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html"
+  },
+  {
+   "name": "IALA R1001 The IALA Maritime Buoyage System (Ed. 2.0)",
+   "url": "https://www.irishlights.ie/media/62985/R1001-Ed20-The-IALA-Maritime-Buoyage-System.pdf"
+  },
+  {
+   "name": "NOAA U.S. Chart No. 1",
+   "url": "https://nauticalcharts.noaa.gov/publications/docs/us-chart-1/ChartNo1.pdf"
+  },
+  {
+   "name": "ÖSV-Fragensammlung FB2, Abschnitt C09 Betonnung",
+   "url": null
+  }
+ ],
+ "notes": [
+  "Betonnungsrichtung: von See kommend auf den Hafen zu, oder von der Behörde festgelegt (in der Seekarte angegeben). In dieser Richtung bleibt Rot an Backbord, Grün an Steuerbord.",
+  "Kardinalzeichen: Der Name sagt, auf welcher Seite des Zeichens das freie Wasser liegt. Nordzeichen nördlich passieren.",
+  "Merkhilfe Kardinal-Kennungen wie ein Zifferblatt: Ost 3, Süd 6 (plus Blink), West 9, Nord ununterbrochen."
+ ],
+ "items": [
+  {
+   "id": "port",
+   "group": "Lateral",
+   "name": "Backbordseite",
+   "meaning": "Linke Fahrwasserseite, einlaufend an Backbord lassen.",
+   "colors": {
+    "type": "solid",
+    "values": [
+     "red"
+    ]
+   },
+   "shape": "can",
+   "topmark": "cylinder",
+   "topmarkColor": "red",
+   "light": "Fl R 4s",
+   "lights": [
+    "Fl R 4s",
+    "Fl(2) R 6s",
+    "Oc(2) R 6s",
+    "Q R",
+    "Iso R 4s"
+   ],
+   "source": {
+    "ref": "SeeSchStrO Anlage I B.11 b",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "Backbordseite des Fahrwassers … rot. … Stumpftonne, Leuchttonne, Spierentonne … roter Zylinder"
+   },
+   "source2": {
+    "ref": "IALA R1001 (Betonnungssystem)",
+    "url": "https://www.irishlights.ie/media/62985/R1001-Ed20-The-IALA-Maritime-Buoyage-System.pdf",
+    "quote": "Any, other than that described in section 2.1.5"
+   }
+  },
+  {
+   "id": "starboard",
+   "group": "Lateral",
+   "name": "Steuerbordseite",
+   "meaning": "Rechte Fahrwasserseite, einlaufend an Steuerbord lassen.",
+   "colors": {
+    "type": "solid",
+    "values": [
+     "green"
+    ]
+   },
+   "shape": "cone",
+   "topmark": "cone-up",
+   "topmarkColor": "green",
+   "light": "Fl G 4s",
+   "lights": [
+    "Fl G 4s",
+    "Fl(2) G 6s",
+    "Oc(2) G 6s",
+    "Q G",
+    "Iso G 4s"
+   ],
+   "source": {
+    "ref": "SeeSchStrO Anlage I B.11 a",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "Steuerbordseite des Fahrwassers: … grün. … Spitztonne, Leuchttonne oder Stange … grüner Kegel, Spitze oben"
+   },
+   "source2": {
+    "ref": "IALA R1001 (Betonnungssystem)",
+    "url": "https://www.irishlights.ie/media/62985/R1001-Ed20-The-IALA-Maritime-Buoyage-System.pdf",
+    "quote": "Any, other than that described in section 2.1.5"
+   }
+  },
+  {
+   "id": "pref-starboard",
+   "alsoTrue": [
+    "port"
+   ],
+   "group": "Lateral",
+   "name": "Fahrwasserteilung, rot mit grünem Band",
+   "meaning": "Backbordseite des durchgehenden Fahrwassers; das bevorzugte Fahrwasser liegt an Steuerbord.",
+   "colors": {
+    "type": "bands",
+    "values": [
+     "red",
+     "green",
+     "red"
+    ]
+   },
+   "shape": "can",
+   "topmark": "cylinder",
+   "topmarkColor": "red",
+   "light": "Fl(2+1) R 10s",
+   "lights": [
+    "Fl(2+1) R 10s"
+   ],
+   "source": {
+    "ref": "SeeSchStrO Anlage I B.13 b",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "Backbordseite des durchgehenden Fahrwassers/Steuerbordseite des abzweigenden oder einmündenden Fahrwassers: … Fl(2+1)/Blz.(2+1)."
+   },
+   "source2": {
+    "ref": "IALA R1001 (Betonnungssystem)",
+    "url": "https://www.irishlights.ie/media/62985/R1001-Ed20-The-IALA-Maritime-Buoyage-System.pdf",
+    "quote": "Composite group flashing (2 + 1)"
+   }
+  },
+  {
+   "id": "pref-port",
+   "alsoTrue": [
+    "starboard"
+   ],
+   "group": "Lateral",
+   "name": "Fahrwasserteilung, grün mit rotem Band",
+   "meaning": "Steuerbordseite des durchgehenden Fahrwassers; das bevorzugte Fahrwasser liegt an Backbord.",
+   "colors": {
+    "type": "bands",
+    "values": [
+     "green",
+     "red",
+     "green"
+    ]
+   },
+   "shape": "cone",
+   "topmark": "cone-up",
+   "topmarkColor": "green",
+   "light": "Fl(2+1) G 10s",
+   "lights": [
+    "Fl(2+1) G 10s"
+   ],
+   "source": {
+    "ref": "SeeSchStrO Anlage I B.13 a",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "Steuerbordseite des durchgehenden Fahrwassers/Backbordseite des abzweigenden oder einmündenden Fahrwassers: … Fl(2+1)/Blz.(2+1)."
+   },
+   "source2": {
+    "ref": "IALA R1001 (Betonnungssystem)",
+    "url": "https://www.irishlights.ie/media/62985/R1001-Ed20-The-IALA-Maritime-Buoyage-System.pdf",
+    "quote": "Composite group flashing (2 + 1)"
+   }
+  },
+  {
+   "id": "north",
+   "group": "Kardinal",
+   "name": "Nordzeichen",
+   "meaning": "Freies Wasser im Norden: nördlich passieren.",
+   "colors": {
+    "type": "bands",
+    "values": [
+     "black",
+     "yellow"
+    ]
+   },
+   "shape": "pillar",
+   "topmark": "cones-up",
+   "topmarkColor": "black",
+   "light": "Q W",
+   "lights": [
+    "Q W",
+    "VQ W"
+   ],
+   "source": {
+    "ref": "SeeSchStrO Anlage I B.15 a",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "Nord-Kardinal-Zeichen: … schwarz über gelb. … zwei schwarze Kegel übereinander, Spitzen oben. … VQ/SFkl. oder Q/Fkl."
+   },
+   "source2": {
+    "ref": "IALA R1001 (Betonnungssystem)",
+    "url": "https://www.irishlights.ie/media/62985/R1001-Ed20-The-IALA-Maritime-Buoyage-System.pdf",
+    "quote": "easily remembered when one associates it with a clock face"
+   }
+  },
+  {
+   "id": "east",
+   "group": "Kardinal",
+   "name": "Ostzeichen",
+   "meaning": "Freies Wasser im Osten: östlich passieren.",
+   "colors": {
+    "type": "bands",
+    "values": [
+     "black",
+     "yellow",
+     "black"
+    ]
+   },
+   "shape": "pillar",
+   "topmark": "cones-base",
+   "topmarkColor": "black",
+   "light": "Q(3) W 10s",
+   "lights": [
+    "Q(3) W 10s",
+    "VQ(3) W 5s"
+   ],
+   "source": {
+    "ref": "SeeSchStrO Anlage I B.15 b",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "Ost-Kardinal-Zeichen: … Spitzen voneinander. … VQ(3)/SFkl.(3) oder Q(3)/Fkl.(3)."
+   },
+   "source2": {
+    "ref": "IALA R1001 (Betonnungssystem)",
+    "url": "https://www.irishlights.ie/media/62985/R1001-Ed20-The-IALA-Maritime-Buoyage-System.pdf",
+    "quote": "VQ(3) every 5 s or Q(3) every 10 s"
+   }
+  },
+  {
+   "id": "south",
+   "group": "Kardinal",
+   "name": "Südzeichen",
+   "meaning": "Freies Wasser im Süden: südlich passieren.",
+   "colors": {
+    "type": "bands",
+    "values": [
+     "yellow",
+     "black"
+    ]
+   },
+   "shape": "pillar",
+   "topmark": "cones-down",
+   "topmarkColor": "black",
+   "light": "Q(6)+LFl W 15s",
+   "lights": [
+    "Q(6)+LFl W 15s",
+    "VQ(6)+LFl W 10s"
+   ],
+   "source": {
+    "ref": "SeeSchStrO Anlage I B.15 c",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "Süd-Kardinal-Zeichen: … gelb über schwarz. … zwei schwarze Kegel übereinander, Spitzen unten."
+   },
+   "source2": {
+    "ref": "IALA R1001 (Betonnungssystem)",
+    "url": "https://www.irishlights.ie/media/62985/R1001-Ed20-The-IALA-Maritime-Buoyage-System.pdf",
+    "quote": "every 10 s or Q(6)"
+   }
+  },
+  {
+   "id": "west",
+   "group": "Kardinal",
+   "name": "Westzeichen",
+   "meaning": "Freies Wasser im Westen: westlich passieren.",
+   "colors": {
+    "type": "bands",
+    "values": [
+     "yellow",
+     "black",
+     "yellow"
+    ]
+   },
+   "shape": "pillar",
+   "topmark": "cones-point",
+   "topmarkColor": "black",
+   "light": "Q(9) W 15s",
+   "lights": [
+    "Q(9) W 15s",
+    "VQ(9) W 10s"
+   ],
+   "source": {
+    "ref": "SeeSchStrO Anlage I B.15 d",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "West-Kardinal-Zeichen: … Spitzen zueinander. … VQ(9)/SFkl.(9) oder Q(9)/Fkl.(9)."
+   },
+   "source2": {
+    "ref": "IALA R1001 (Betonnungssystem)",
+    "url": "https://www.irishlights.ie/media/62985/R1001-Ed20-The-IALA-Maritime-Buoyage-System.pdf",
+    "quote": "VQ(9) every 10 s or Q(9) every 15 s"
+   }
+  },
+  {
+   "id": "isolated",
+   "group": "Sonstige",
+   "name": "Einzelgefahrzeichen",
+   "meaning": "Einzelne Gefahr mit freiem Wasser rundum: beidseitig mit Abstand passierbar.",
+   "colors": {
+    "type": "bands",
+    "values": [
+     "black",
+     "red",
+     "black"
+    ]
+   },
+   "shape": "pillar",
+   "topmark": "balls-2",
+   "topmarkColor": "black",
+   "light": "Fl(2) W 5s",
+   "lights": [
+    "Fl(2) W 5s"
+   ],
+   "source": {
+    "ref": "SeeSchStrO Anlage I B.15 e",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "Die Gefahrenstelle kann an allen Seiten passiert werden. … zwei schwarze Bälle übereinander. … Fl(2)/Blz.(2)."
+   }
+  },
+  {
+   "id": "safe-water",
+   "group": "Sonstige",
+   "name": "Mitte-Fahrwasser-Zeichen",
+   "meaning": "Ansteuerung oder Fahrwassermitte: freies Wasser rundum.",
+   "colors": {
+    "type": "stripes",
+    "values": [
+     "red",
+     "white"
+    ]
+   },
+   "shape": "sphere",
+   "topmark": "ball",
+   "topmarkColor": "red",
+   "light": "Iso W 4s",
+   "lights": [
+    "Iso W 4s",
+    "Oc W 4s",
+    "LFl W 10s",
+    "Mo(A) W 6s"
+   ],
+   "source": {
+    "ref": "SeeSchStrO Anlage I B.10",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "rote und weiße senkrechte Streifen. … roter Ball"
+   },
+   "source2": {
+    "ref": "IALA R1001 (Betonnungssystem)",
+    "url": "https://www.irishlights.ie/media/62985/R1001-Ed20-The-IALA-Maritime-Buoyage-System.pdf",
+    "quote": "Isophase, occulting, one long flash every 10 s or Morse"
+   }
+  },
+  {
+   "id": "special",
+   "group": "Sonstige",
+   "name": "Sonderzeichen",
+   "meaning": "Besonderes Gebiet oder Objekt, z. B. Leitung, Messstation, Übungsgebiet; die Bedeutung steht in der Seekarte. In der Regel keine Fahrwasserkennzeichnung.",
+   "colors": {
+    "type": "solid",
+    "values": [
+     "yellow"
+    ]
+   },
+   "shape": "pillar",
+   "topmark": "x",
+   "topmarkColor": "yellow",
+   "light": "Fl Y 5s",
+   "lights": [
+    "Fl Y 5s",
+    "Oc(2) Y 8s"
+   ],
+   "source": {
+    "ref": "SeeSchStrO Anlage I B.16",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "Die Bedeutung ist den Seekarten oder anderen nautischen Veröffentlichungen zu entnehmen … gelbes liegendes Kreuz. … Fl/Blz., Oc(2)/Ubr.(2) oder Oc(3)/Ubr.(3)"
+   },
+   "source2": {
+    "ref": "IALA R1001 (Betonnungssystem)",
+    "url": "https://www.irishlights.ie/media/62985/R1001-Ed20-The-IALA-Maritime-Buoyage-System.pdf",
+    "quote": "not generally intended to mark channels"
+   }
+  },
+  {
+   "id": "wreck",
+   "group": "Sonstige",
+   "name": "Notfall-Wracktonne",
+   "meaning": "Vorläufige Markierung eines neuen Wracks, das noch nicht in den Seekarten steht (IALA: Emergency Wreck Marking Buoy).",
+   "colors": {
+    "type": "stripes",
+    "values": [
+     "blue",
+     "yellow"
+    ]
+   },
+   "shape": "pillar",
+   "topmark": "cross",
+   "topmarkColor": "yellow",
+   "light": "Al Oc Bu Y 3s",
+   "lights": [
+    "Al Oc Bu Y 3s"
+   ],
+   "source": {
+    "ref": "NOAA Chart No. 1",
+    "url": "https://nauticalcharts.noaa.gov/publications/docs/us-chart-1/ChartNo1.pdf",
+    "quote": "Al Oc Bu Y 3s"
+   },
+   "source2": {
+    "ref": "IALA R1001 (Betonnungssystem)",
+    "url": "https://www.irishlights.ie/media/62985/R1001-Ed20-The-IALA-Maritime-Buoyage-System.pdf",
+    "quote": "minimum 4 stripes and maximum 8"
+   }
+  }
+ ],
+ "notesSource": {
+  "ref": "SeeSchStrO Anlage I B.11",
+  "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+  "quote": "von See beginnend oder nach festgelegter Richtung"
+ }
+}

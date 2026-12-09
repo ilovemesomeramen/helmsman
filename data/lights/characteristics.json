@@ -1,0 +1,399 @@
+{
+ "about": "Kennungen von Leuchtfeuern. Begriffe und Abkürzungen wie im ÖSV-Fragenkatalog (C10); jede Angabe ist mit SeeSchStrO, IALA, NOAA oder ÖSV-Katalog belegt. Die Zeitangaben der Animation sind Richtwerte innerhalb der Definition.",
+ "sources": [
+  {
+   "name": "SeeSchStrO Anlage I (Sichtzeichen, Kennungen)",
+   "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html"
+  },
+  {
+   "name": "IALA R0110 Rhythmic Characters of Lights",
+   "url": "https://www.iala.int/product/r0110/"
+  },
+  {
+   "name": "IALA-Wörterbuch",
+   "url": "https://www.iala.int/wiki/dictionary/"
+  },
+  {
+   "name": "NOAA U.S. Chart No. 1, Abschnitt P",
+   "url": "https://nauticalcharts.noaa.gov/publications/docs/us-chart-1/ChartNo1.pdf"
+  },
+  {
+   "name": "ÖSV-Fragensammlung FB2, Abschnitt C10 Leuchtfeuer",
+   "url": null
+  }
+ ],
+ "items": [
+  {
+   "id": "F",
+   "abbr": "F",
+   "abbrDe": "F",
+   "name": "Festfeuer",
+   "example": "F R",
+   "definition": "Licht von gleichbleibender Farbe und Stärke, ohne Unterbrechung.",
+   "source": {
+    "ref": "SeeSchStrO Anlage I e",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "Festfeuer (F/F.)"
+   },
+   "source2": {
+    "ref": "ÖSV-Fragenkatalog C100105",
+    "quote": "Weißes oder farbiges Licht von gleichbleibender Farbe und Stärke ohne Unterbrechungen"
+   }
+  },
+  {
+   "id": "Oc",
+   "abbr": "Oc",
+   "abbrDe": "Ubr",
+   "name": "Unterbrochenes Feuer",
+   "example": "Oc W 4s",
+   "definition": "Die Lichterscheinungen sind länger als die Dunkelphasen.",
+   "source": {
+    "ref": "SeeSchStrO Anlage I e",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "mit Einzelunterbrechung (Oc/Ubr.)"
+   },
+   "source2": {
+    "ref": "ÖSV-Fragenkatalog C100107",
+    "quote": "Die Lichterscheinungen sind länger als die Dunkelphasen."
+   }
+  },
+  {
+   "id": "Oc2",
+   "abbr": "Oc(2)",
+   "abbrDe": "Ubr(2)",
+   "name": "Unterbrochenes Feuer in Gruppen",
+   "example": "Oc(2) R 8s",
+   "definition": "Gruppen von Unterbrechungen, hier zwei, dann längeres Licht.",
+   "source": {
+    "ref": "SeeSchStrO Anlage I e",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "mit Gruppen von 2 Unterbrechungen"
+   }
+  },
+  {
+   "id": "Iso",
+   "abbr": "Iso",
+   "abbrDe": "Glt",
+   "name": "Gleichtaktfeuer",
+   "example": "Iso W 4s",
+   "definition": "Licht und Dunkel sind gleich lang.",
+   "source": {
+    "ref": "SeeSchStrO Anlage I e",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "Gleichtaktfeuer (Iso/Glt.)"
+   },
+   "source2": {
+    "ref": "IALA-Wörterbuch: Isophase Light",
+    "url": "https://www.iala.int/wiki/dictionary/index.php/Isophase_Light",
+    "quote": "alternations of light and darkness are of equal duration"
+   }
+  },
+  {
+   "id": "Fl",
+   "abbr": "Fl",
+   "abbrDe": "Blz",
+   "name": "Blitzfeuer",
+   "example": "Fl G 5s",
+   "definition": "Die Lichterscheinungen sind kürzer als die Dunkelphasen; ein Blitz dauert weniger als 2 s (länger wäre ein Blink).",
+   "source": {
+    "ref": "SeeSchStrO Anlage I e",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "mit Einzelblitzen (Fl./Blz.)"
+   },
+   "source2": {
+    "ref": "NOAA Chart No. 1",
+    "url": "https://nauticalcharts.noaa.gov/publications/docs/us-chart-1/ChartNo1.pdf",
+    "quote": "flash 2s or longer"
+   }
+  },
+  {
+   "id": "Fl2",
+   "abbr": "Fl(2)",
+   "abbrDe": "Blz(2)",
+   "name": "Blitzfeuer in Gruppen",
+   "example": "Fl(2) W 5s",
+   "definition": "Blitze in Gruppen, hier zwei, dann längere Dunkelpause.",
+   "source": {
+    "ref": "SeeSchStrO Anlage I e",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "mit Gruppen von 2 Blitzen"
+   }
+  },
+  {
+   "id": "Fl21",
+   "abbr": "Fl(2+1)",
+   "abbrDe": "Blz(2+1)",
+   "name": "Blitzfeuer in Gruppen (2+1)",
+   "example": "Fl(2+1) R 10s",
+   "definition": "Eine Gruppe von zwei Blitzen, dann ein einzelner Blitz. In Rot oder Grün: Kennung der Fahrwasserteilung.",
+   "source": {
+    "ref": "SeeSchStrO Anlage I e",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "mit Gruppen von 2 + 1 Blitzen"
+   },
+   "source2": {
+    "ref": "IALA R1001 (Betonnungssystem)",
+    "url": "https://www.irishlights.ie/media/62985/R1001-Ed20-The-IALA-Maritime-Buoyage-System.pdf",
+    "quote": "Composite group flashing (2 + 1)"
+   }
+  },
+  {
+   "id": "LFl",
+   "abbr": "LFl",
+   "abbrDe": "Blk",
+   "name": "Blinkfeuer",
+   "example": "LFl W 10s",
+   "definition": "Lichterscheinung von mindestens 2 s, kürzer als die Dunkelphase (IALA; die SeeSchStrO schreibt „mehr als 2 Sekunden“).",
+   "source": {
+    "ref": "IALA R0110 (Kennungen)",
+    "url": "https://www.iala.int/product/r0110/",
+    "quote": "not less than 2 seconds duration"
+   },
+   "source2": {
+    "ref": "SeeSchStrO Anlage I e",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "Ein Blinken wird als Lichterscheinung von mehr als 2 Sekunden Dauer sichtbar."
+   }
+  },
+  {
+   "id": "Q",
+   "abbr": "Q",
+   "abbrDe": "Fkl",
+   "name": "Funkelfeuer",
+   "example": "Q W",
+   "definition": "Schnelle Blitze, 60 pro Minute (IALA: 50 bis 79).",
+   "source": {
+    "ref": "SeeSchStrO Anlage I e",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "Ein Funkelfeuer wird mit 60 Lichterscheinungen/Minute"
+   },
+   "source2": {
+    "ref": "IALA R0110 (Kennungen)",
+    "url": "https://www.iala.int/product/r0110/",
+    "quote": "not less than 50 flashes per minute but less than 80"
+   }
+  },
+  {
+   "id": "Q3",
+   "abbr": "Q(3)",
+   "abbrDe": "Fkl(3)",
+   "name": "Funkelfeuer in Gruppen",
+   "example": "Q(3) W 10s",
+   "definition": "Gruppen von Funkeln, hier drei, dann Dunkelpause.",
+   "source": {
+    "ref": "SeeSchStrO Anlage I e",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "mit Gruppen von 3 Funkeln"
+   }
+  },
+  {
+   "id": "IQ",
+   "abbr": "IQ",
+   "abbrDe": "Fkl unt",
+   "name": "Unterbrochenes Funkelfeuer",
+   "example": "IQ G 12s",
+   "definition": "Funkeln mit regelmäßig wiederkehrenden Dunkelpausen.",
+   "source": {
+    "ref": "SeeSchStrO Anlage I e",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "mit Unterbrechungen (IQ/Fkl. unt.)"
+   },
+   "source2": {
+    "ref": "ÖSV-Fragenkatalog C100114",
+    "quote": "Unterbrochenes Funkelfeuer"
+   }
+  },
+  {
+   "id": "VQ",
+   "abbr": "VQ",
+   "abbrDe": "SFkl",
+   "name": "Schnelles Funkelfeuer",
+   "example": "VQ W",
+   "definition": "100 bis 120 Blitze pro Minute (IALA: 80 bis 159).",
+   "source": {
+    "ref": "SeeSchStrO Anlage I e",
+    "url": "https://www.gesetze-im-internet.de/seeschstro_1971/anlage_i.html",
+    "quote": "ein schnelles Funkelfeuer mit 100 bis 120 Lichterscheinungen/Minute"
+   },
+   "source2": {
+    "ref": "IALA R0110 (Kennungen)",
+    "url": "https://www.iala.int/product/r0110/",
+    "quote": "not less than 80"
+   }
+  },
+  {
+   "id": "Mo",
+   "abbr": "Mo(K)",
+   "abbrDe": "",
+   "name": "Morsefeuer",
+   "example": "Mo(K) W 10s",
+   "definition": "Lichterscheinungen in Gruppen, die den Morsecode eines Buchstabens darstellen, hier K (lang–kurz–lang).",
+   "source": {
+    "ref": "ÖSV-Fragenkatalog C100212",
+    "quote": "Lichterscheinungen in Gruppen, die den Morsecode eines Zeichens darstellen"
+   },
+   "source2": {
+    "ref": "ÖSV-Fragenkatalog C100213",
+    "quote": "Morsefeuer weiß, Taktkennung Buchstabe K"
+   }
+  },
+  {
+   "id": "Al",
+   "abbr": "Al",
+   "abbrDe": "",
+   "name": "Wechselfeuer",
+   "example": "Al WR 4s",
+   "definition": "Unterschiedliche Farben in derselben Richtung, im Wechsel.",
+   "source": {
+    "ref": "ÖSV-Fragenkatalog C100117",
+    "quote": "Ein Leuchtfeuer mit unterschiedlichen Farben in derselben Richtung"
+   },
+   "source2": {
+    "ref": "IALA-Wörterbuch: Alternating Light",
+    "url": "https://www.iala.int/wiki/dictionary/index.php/Alternating_Light",
+    "quote": "A rhythmic light showing light of alternating colours."
+   }
+  }
+ ],
+ "terms": [
+  {
+   "term": "Kennung",
+   "text": "Die Charakteristik der Lichterscheinung, z. B. Fl(2). Farbe und Wiederkehr werden zusätzlich angegeben.",
+   "source": {
+    "ref": "ÖSV-Fragenkatalog C100104",
+    "quote": "Die Charakteristik der Lichterscheinung"
+   }
+  },
+  {
+   "term": "Wiederkehr",
+   "text": "Zeit vom Beginn einer Lichterscheinung bis zum Beginn derselben Lichterscheinung, z. B. 10s.",
+   "source": {
+    "ref": "ÖSV-Fragenkatalog C100103",
+    "quote": "Die Zeitdauer vom Beginn einer Lichterscheinung bis zum Beginn des nächsten Auftretens derselben Lichterscheinung"
+   }
+  },
+  {
+   "term": "Feuerhöhe",
+   "text": "Höhe der Lichtquelle über dem Wasser (genau: über dem Höhenbezug der Seekarte), in Metern (m).",
+   "source": {
+    "ref": "ÖSV-Fragenkatalog C100119",
+    "quote": "Die Höhe der Lichtquelle über dem Wasser"
+   },
+   "source2": {
+    "ref": "NOAA Chart No. 1",
+    "url": "https://nauticalcharts.noaa.gov/publications/docs/us-chart-1/ChartNo1.pdf",
+    "quote": "Elevation of focal plane above datum"
+   }
+  },
+  {
+   "term": "Nenntragweite",
+   "text": "Tragweite bei einer meteorologischen Sicht von 10 sm; im ÖSV-Katalog: bei einem Sichtwert von 0,74. In der Seekarte in Seemeilen (M).",
+   "source": {
+    "ref": "IALA-Wörterbuch: Nominal Range",
+    "url": "https://www.iala.int/wiki/dictionary/index.php/Nominal_Range",
+    "quote": "meteorological visibility (2-1-280) is 10 sea-miles"
+   },
+   "source2": {
+    "ref": "ÖSV-Fragenkatalog C100403",
+    "quote": "bei einem bestimmten Sichtwert (0,74)"
+   }
+  },
+  {
+   "term": "Tragweite",
+   "text": "Abstand, in dem das Feuer bei der jeweiligen Sicht noch wahrnehmbar ist; hängt von Lichtstärke und Sicht ab.",
+   "source": {
+    "ref": "IALA-Wörterbuch: Luminous Range",
+    "url": "https://www.iala.int/wiki/dictionary/index.php/Luminous_Range",
+    "quote": "as determined by the luminous intensity of the light, the atmospheric transmission factor"
+   },
+   "source2": {
+    "ref": "ÖSV-Fragenkatalog C100402",
+    "quote": "Von der Lichtstärke der Lichtquelle"
+   }
+  },
+  {
+   "term": "Sichtweite",
+   "text": "Abstand, in dem das Feuer bei einer bestimmten Augeshöhe über der Kimm erscheint.",
+   "source": {
+    "ref": "IALA-Wörterbuch: Geographical Range",
+    "url": "https://www.iala.int/wiki/dictionary/index.php/Geographical_Range",
+    "quote": "by the elevation of the observer and the object or light"
+   },
+   "source2": {
+    "ref": "ÖSV-Fragenkatalog C100404",
+    "quote": "bei einer bestimmten Augeshöhe"
+   }
+  },
+  {
+   "term": "Mischfeuer",
+   "text": "Ein Leuchtfeuer mit wechselnden Kennungen. Nur ÖSV-Wortlaut; SeeSchStrO und IALA definieren den Begriff nicht.",
+   "source": {
+    "ref": "ÖSV-Fragenkatalog C100116",
+    "quote": "Ein Leuchtfeuer mit wechselnden Kennungen"
+   }
+  },
+  {
+   "term": "Sektorenfeuer",
+   "text": "Sektoren mit unterschiedlichen Farben oder Kennungen, oder abgedunkelt. Grenzen als rechtweisende Peilung vom Schiff zum Feuer.",
+   "source": {
+    "ref": "IALA-Wörterbuch: Sector Light",
+    "url": "https://www.iala.int/wiki/dictionary/index.php/Sector_Light",
+    "quote": "displays a light of different colours and/or rhythms over designated arcs"
+   },
+   "source2": {
+    "ref": "ÖSV-Fragenkatalog C100203",
+    "quote": "Als rechtweisende Peilung vom Schiff aus"
+   }
+  },
+  {
+   "term": "Leitfeuer",
+   "text": "Leitsektor (meist weiß) zwischen andersfarbigen Warnsektoren. Einlaufend (Region A): Rot an Backbord, Grün an Steuerbord. Im roten Sektor nach Steuerbord korrigieren.",
+   "source": {
+    "ref": "ÖSV-Fragenkatalog C100207",
+    "quote": "Ein Leitsektor, der zwischen andersfarbigen Warnsektoren liegt."
+   },
+   "source2": {
+    "ref": "ÖSV-Fragenkatalog C100208",
+    "quote": "Kurs nach steuerbord korrigieren"
+   }
+  },
+  {
+   "term": "Richtfeuer",
+   "text": "Unter- und Oberfeuer hintereinander. In der Richtlinie stehen beide senkrecht übereinander.",
+   "source": {
+    "ref": "ÖSV-Fragenkatalog C100210",
+    "quote": "Wenn Ober- und Unterfeuer senkrecht übereinander erscheinen"
+   },
+   "source2": {
+    "ref": "IALA R1001 (Betonnungssystem)",
+    "url": "https://www.irishlights.ie/media/62985/R1001-Ed20-The-IALA-Maritime-Buoyage-System.pdf",
+    "quote": "two or more marks or lights"
+   }
+  }
+ ],
+ "chartExample": {
+  "notation": "Fl(3) WRG 15s 21m 15M",
+  "parts": [
+   [
+    "Fl(3)",
+    "Blitzfeuer in Dreiergruppen"
+   ],
+   [
+    "WRG",
+    "Sektorenfeuer weiß, rot, grün"
+   ],
+   [
+    "15s",
+    "Wiederkehr 15 Sekunden"
+   ],
+   [
+    "21m",
+    "Feuerhöhe 21 m"
+   ],
+   [
+    "15M",
+    "Nenntragweite 15 Seemeilen"
+   ]
+  ]
+ }
+}

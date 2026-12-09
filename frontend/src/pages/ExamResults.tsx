@@ -4,6 +4,7 @@ import { useQuery } from '@tanstack/react-query';
 import { api, CHAPTER_ORDER, type ChapterId, type Exam, type ExamResult } from '../api';
 import { errorSummary, OptionList, QuestionFigure } from '../components/Question';
 import { IconBack } from '../components/icons';
+import { LightsLink } from '../components/LightsLink';
 import { longDate, mmss, pct } from '../format';
 
 export function ExamResults() {
@@ -42,6 +43,7 @@ function Results({ exam, result }: { exam: Exam; result: ExamResult }) {
   return (
     <div style={{ minHeight: '100vh' }}>
       <header className="topbar">
+        <div className="topbar-inner">
         <div className="row wrap gap-16">
           <Link to="/" className="row gap-8" style={{ minHeight: 44, fontWeight: 600, textDecoration: 'none' }}><IconBack /> Übersicht</Link>
           <span className="vsep" aria-hidden="true" />
@@ -50,9 +52,10 @@ function Results({ exam, result }: { exam: Exam; result: ExamResult }) {
             <span className="small muted">{exam.profile.name} · abgegeben {exam.submittedAt ? longDate(exam.submittedAt) : ''}</span>
           </span>
         </div>
+        </div>
       </header>
 
-      <div className="page stack gap-24" style={{ maxWidth: 1240 }}>
+      <div className="page stack gap-24">
         <section className={'card verdict ' + (result.passed ? 'pass' : 'fail')} aria-label="Ergebnis">
           <div className="stack gap-12" style={{ flex: '999 1 420px', minWidth: 0 }}>
             <span className="kicker" style={{ color: result.passed ? 'var(--ok)' : 'var(--bad-text)' }}>Prüfungsteil Fragenkatalog</span>
@@ -62,12 +65,12 @@ function Results({ exam, result }: { exam: Exam; result: ExamResult }) {
           <div className="row wrap gap-28" style={{ flex: '1 1 320px', justifyContent: 'flex-end' }}>
             <div className="stack">
               <span className="small muted">Richtig</span>
-              <span className="big-number">{result.correct}<span className="muted" style={{ fontSize: 20 }}>/{result.total}</span></span>
+              <span className="big-number">{result.correct}<span className="unit">/{result.total}</span></span>
               <span className="small muted">nötig: {Math.ceil(exam.profile.total * exam.profile.passOverall)} ({pct(exam.profile.passOverall)} %)</span>
             </div>
             <div className="stack">
               <span className="small muted">Quote</span>
-              <span className="big-number">{pct(result.ratio)} %</span>
+              <span className="big-number">{pct(result.ratio)}<span className="unit">%</span></span>
               <span className="small muted">Zeit: {mmss(exam.usedSeconds ?? 0)} min</span>
             </div>
           </div>
@@ -83,7 +86,7 @@ function Results({ exam, result }: { exam: Exam; result: ExamResult }) {
                 </span>
                 <span style={{ fontWeight: 600, fontSize: 16 }}>{c} · {names[c]}</span>
                 <span className="small muted">{result.chapters[c].correct} von {result.chapters[c].total} richtig in dieser Probeprüfung.</span>
-                <span className="small" style={{ fontWeight: 600, color: 'var(--accent)', marginTop: 4 }}>Sachgebiet üben →</span>
+                <span className="cta">Sachgebiet üben →</span>
               </Link>
             ))}
             {wrongAnswered.length > 0 && (
@@ -91,14 +94,14 @@ function Results({ exam, result }: { exam: Exam; result: ExamResult }) {
                 <span className="kicker" style={{ fontSize: 11 }}>Wiederholung</span>
                 <span style={{ fontWeight: 600, fontSize: 16 }}>{wrongAnswered.length} falsch beantwortete Fragen</span>
                 <span className="small muted">Sind samt ähnlichen Fragen in deiner Wiederholung und morgen wieder dran. Unbeantwortete Fragen bleiben neu.</span>
-                <span className="small" style={{ fontWeight: 600, color: 'var(--accent)', marginTop: 4 }}>Jetzt wiederholen →</span>
+                <span className="cta">Jetzt wiederholen →</span>
               </Link>
             )}
             <Link to="/pruefung" className="step-card">
               <span className="kicker" style={{ fontSize: 11 }}>Nochmal</span>
               <span style={{ fontWeight: 600, fontSize: 16 }}>Neue Probeprüfung</span>
               <span className="small muted">Mit neu gezogenen Fragen derselben Aufteilung.</span>
-              <span className="small" style={{ fontWeight: 600, color: 'var(--accent)', marginTop: 4 }}>Starten →</span>
+              <span className="cta">Starten →</span>
             </Link>
           </div>
         </section>
@@ -152,6 +155,7 @@ function Results({ exam, result }: { exam: Exam; result: ExamResult }) {
                 <h3 style={{ fontSize: 17, fontWeight: 600, lineHeight: 1.45 }}>{q.question}</h3>
                 <QuestionFigure q={q} />
                 <div className="review-options"><OptionList q={q} selected={g.given} correct={g.expected} /></div>
+                <LightsLink q={q} correct={g.expected} />
               </article>
             );
           })}

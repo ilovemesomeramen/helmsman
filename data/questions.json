@@ -9332,7 +9332,12 @@
    "shuffle": true,
    "cluster": "A050701",
    "fixes": [],
-   "issues": [],
+   "issues": [
+    {
+     "severity": "info",
+     "note": "The answer key gives only b, c, d (Webeleinstek, Palstek, Stopperstek), but the Lernzielkatalog (JachtVO Anlage 7, A.6.7) lists the Achterknoten (a) among the required knots too. Answer as keyed: a counts as wrong in the exam."
+    }
+   ],
    "source": {
     "pdf_page": 44,
     "printed_page": 42
@@ -32103,7 +32108,12 @@
    "shuffle": true,
    "cluster": "E010502",
    "fixes": [],
-   "issues": [],
+   "issues": [
+    {
+     "severity": "info",
+     "note": "'Hygrometer' is the general name for any humidity meter, including instruments for absolute humidity (e.g. dew-point or absorption hygrometers), so c is technically also right. The key accepts only d, meaning the common on-board hygrometer, which shows relative humidity. Answer as keyed: c counts as wrong in the exam."
+    }
+   ],
    "source": {
     "pdf_page": 150,
     "printed_page": 148
@@ -34742,7 +34752,12 @@
    "shuffle": true,
    "cluster": "E030205",
    "fixes": [],
-   "issues": [],
+   "issues": [
+    {
+     "severity": "info",
+     "note": "Seerauch is evaporation fog that forms when very cold air flows over water that is warmer than the air (cf. E030202 c, 'Kalte Luft strömt über warmes Wasser'). The keyed answer a says 'bei kaltem Wasser', which gets the temperatures the wrong way round, so no option is fully right. Answer as keyed: tick a (the only evaporation fog), because the exam marks it correct."
+    }
+   ],
    "source": {
     "pdf_page": 162,
     "printed_page": 160
