@@ -15,7 +15,7 @@ statistics, and a "Lichter & Signale" module.
 
 - [uv](https://docs.astral.sh/uv/) (installs Python ≥ 3.11 and the backend
   dependencies for you)
-- [Node.js](https://nodejs.org) 22.6 or newer, plus
+- [Node.js](https://nodejs.org) 22.12 or newer, plus
   [pnpm](https://pnpm.io) (npm works too)
 
 ## Run it
@@ -49,6 +49,10 @@ different file, set `FB2_DB=/path/to/file.db`. The server only listens on
 uv run pytest            # backend
 pnpm --dir frontend test # frontend
 ```
+
+The scripts in `scripts/` rebuild `data/` from the official ÖSV documents.
+Those documents aren't in this repository, so the scripts won't run from a
+fresh clone. The app doesn't need them.
 
 ## Sources
 
