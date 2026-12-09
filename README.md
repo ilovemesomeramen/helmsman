@@ -1,4 +1,4 @@
-# FB2 Trainer
+# Helmsman
 
 > [!WARNING]
 > **This is AI slop.** Almost all of this code was generated with an AI
@@ -6,10 +6,10 @@
 > It's a personal learning tool, not a finished product: expect rough edges
 > and bugs.
 
-A local learning app for the theory exam of the Austrian **Befähigungsausweis
-Fahrtbereich 2 (FB2)**: practice exams, practice by chapter with spaced
-repetition, the full question catalogue, statistics, and a "Lichter & Signale"
-module.
+Sailing learning tools. For now: a local learning app for the theory exam of
+the Austrian **Befähigungsausweis Fahrtbereich 2 (FB2)**, with practice exams,
+practice by chapter with spaced repetition, the full question catalogue,
+statistics, and a "Lichter & Signale" module.
 
 ## Requirements
 
@@ -21,8 +21,8 @@ module.
 ## Run it
 
 ```sh
-git clone <repo-url> fb2
-cd fb2
+git clone https://github.com/ilovemesomeramen/helmsman.git
+cd helmsman
 uv run run.py --open
 ```
 
