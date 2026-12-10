@@ -2,11 +2,12 @@ import { Link } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { api, type ChapterProgress, type Dashboard as DashboardData, type Meta } from '../api';
 import { IconNext } from '../components/icons';
+import { LoadError } from '../components/LoadError';
 import { ExamCountdown } from '../components/ExamCountdown';
 import { PageHeader } from '../components/PageHeader';
 import { Sparkline } from '../components/Sparkline';
 import { ProgressBar, ProgressLegend, split } from '../components/Progress';
-import { pct, plural, shortDate } from '../format';
+import { num, pct, plural, shortDate } from '../format';
 
 interface Step { title: string; text: string; to: string }
 
@@ -54,7 +55,7 @@ function recommend(d: DashboardData): { kicker: string; title: string; steps: St
 export function Dashboard() {
   const dash = useQuery({ queryKey: ['dashboard'], queryFn: api.dashboard });
   const meta = useQuery({ queryKey: ['meta'], queryFn: api.meta, staleTime: Infinity });
-  if (dash.isError || meta.isError) return <p role="alert">Die Daten konnten nicht geladen werden. Läuft der Server (uv run run.py)?</p>;
+  if (dash.isError || meta.isError) return <LoadError what="Übersicht" />;
   if (!dash.data || !meta.data) return <p className="muted">Lade …</p>;
   return <DashboardView d={dash.data} meta={meta.data} />;
 }
@@ -84,16 +85,16 @@ function DashboardView({ d, meta }: { d: DashboardData; meta: Meta }) {
       <section className="card pad row wrap between gap-28" aria-labelledby="today-title">
         <div className="stack gap-12" style={{ flex: '999 1 460px', minWidth: 0 }}>
           <span className="kicker">{rec.kicker}</span>
-          <h2 id="today-title" className="serif" style={{ fontSize: 32, lineHeight: 1.15 }}>{rec.title}</h2>
+          <h2 id="today-title" className="headline">{rec.title}</h2>
           {rec.steps.length === 1 && (
-            <p className="ink-2" style={{ fontSize: 15 }}><strong style={{ color: 'var(--ink)' }}>{rec.steps[0].title}</strong> – {rec.steps[0].text}</p>
+            <p className="ink-2 measure"><strong style={{ color: 'var(--ink)' }}>{rec.steps[0].title}</strong> – {rec.steps[0].text}</p>
           )}
           {rec.steps.length > 1 && (
             <ol className="step-list">
               {rec.steps.map((s, i) => (
                 <li key={s.title}>
                   <Link to={s.to} className="step-row">
-                    <span className="num">{i + 1}</span>
+                    <span className="step-num">{i + 1}</span>
                     <span><strong>{s.title}</strong> <span className="muted">– {s.text}</span></span>
                     <span className="chev"><IconNext size={16} /></span>
                   </Link>
@@ -107,10 +108,10 @@ function DashboardView({ d, meta }: { d: DashboardData; meta: Meta }) {
 
       <section className="grid-auto" aria-label="Prüfungsteile">
         <article className="card pad stack gap-16">
-          <div className="row between"><h2 className="serif" style={{ fontSize: 23 }}>Fragenkatalog</h2><span className="tiny muted">Teil 1 von 3</span></div>
+          <div className="row between"><h2 className="section-title">Fragenkatalog</h2><span className="tiny muted">Teil 1 von 3</span></div>
           <div className="part-value">
-            <span className="big">{d.totals.seen ? d.totals.seen.toLocaleString('de-AT') : '–'}</span>
-            <span className="muted">{d.totals.seen ? `von ${d.totals.families.toLocaleString('de-AT')} Fragengruppen bearbeitet` : 'noch nicht begonnen'}</span>
+            <span className="big">{d.totals.seen ? num(d.totals.seen) : '–'}</span>
+            <span className="muted">{d.totals.seen ? `von ${num(d.totals.families)} Fragengruppen bearbeitet` : 'noch nicht begonnen'}</span>
           </div>
           <ProgressBar c={d.totals} height={10} />
           <div className="stack gap-8 small ink-2">
@@ -123,7 +124,7 @@ function DashboardView({ d, meta }: { d: DashboardData; meta: Meta }) {
         </article>
         {(['Kartenarbeit', 'Gezeitenarbeit'] as const).map((name, i) => (
           <article key={name} className="card-flat pad stack gap-16" style={{ background: 'transparent' }}>
-            <div className="row between"><h2 className="serif" style={{ fontSize: 23 }}>{name}</h2><span className="tiny muted">Teil {i + 2} von 3</span></div>
+            <div className="row between"><h2 className="section-title">{name}</h2><span className="tiny muted">Teil {i + 2} von 3</span></div>
             <div className="part-value muted"><span className="big">–</span></div>
             <div className="bar" aria-hidden="true"><span style={{ width: 0 }} /></div>
             <div className="stack gap-4 small muted">
@@ -141,15 +142,15 @@ function DashboardView({ d, meta }: { d: DashboardData; meta: Meta }) {
             <ProgressLegend />
           </div>
           <div className="scroll-x">
-            <table className="table" style={{ minWidth: 700 }}>
+            <table className="table chapter-table">
               <thead>
                 <tr>
                   <th scope="col">Sachgebiet</th>
-                  <th scope="col">Gruppen</th>
-                  <th scope="col" style={{ textAlign: 'right' }}>In Prüfung</th>
-                  <th scope="col" style={{ width: '34%', paddingLeft: 28 }}>Fortschritt</th>
-                  <th scope="col" style={{ textAlign: 'right' }} title="Anteil der bearbeiteten Fragengruppen, deren letzte Antwort richtig war">Richtig</th>
-                  <th scope="col"><span className="sr-only">Aktion</span></th>
+                  <th scope="col" className="num wide-only" title="Bearbeitete von allen Fragengruppen">Bearbeitet</th>
+                  <th scope="col" className="num wide-only" title="Fragen aus diesem Sachgebiet in der Probeprüfung">In Prüfung</th>
+                  <th scope="col" className="progress-col">Fortschritt</th>
+                  <th scope="col" className="num" title="Anteil der bearbeiteten Fragengruppen, deren letzte Antwort richtig war">Richtig</th>
+                  <th scope="col" aria-label="Aktion" />
                 </tr>
               </thead>
               <tbody>
@@ -163,7 +164,7 @@ function DashboardView({ d, meta }: { d: DashboardData; meta: Meta }) {
 
         <div className="side stack gap-24">
           <section className="card pad stack" aria-labelledby="le-title">
-            <h2 id="le-title" className="serif" style={{ fontSize: 23, marginBottom: 8 }}>Letzte Probeprüfungen</h2>
+            <h2 id="le-title" className="section-title" style={{ marginBottom: 8 }}>Letzte Probeprüfungen</h2>
             {history.length >= 2 && (
               <div style={{ marginBottom: 12 }}>
                 <Sparkline values={history.map((e) => e.ratio)} labels={[shortDate(history[0].submittedAt), shortDate(history[history.length - 1].submittedAt)]} threshold={profile.passOverall} />
@@ -180,14 +181,14 @@ function DashboardView({ d, meta }: { d: DashboardData; meta: Meta }) {
           </section>
 
           <section className="card-flat pad stack gap-12 small ink-2" style={{ background: 'transparent' }} aria-labelledby="rules-title">
-            <h2 id="rules-title" className="serif" style={{ fontSize: 21, color: 'var(--ink)' }}>So wird bewertet</h2>
+            <h2 id="rules-title" className="section-title" style={{ color: 'var(--ink)' }}>So wird bewertet</h2>
             {[
               <>Eine Frage zählt nur, wenn <strong>alle vier</strong> Antworten richtig angekreuzt bzw. freigelassen sind.</>,
               <>Mindestens <strong>{pct(profile.passOverall)} %</strong> aller Fragen richtig.</>,
               <>In <strong>jedem Sachgebiet</strong> mindestens {pct(profile.passPerChapter)} % richtig.</>,
             ].map((t, i) => (
               <div key={i} className="row gap-12" style={{ alignItems: 'flex-start' }}>
-                <span className="serif" style={{ fontSize: 20, lineHeight: 1.1, color: 'var(--accent)' }}>{i + 1}</span>
+                <span className="step-num">{i + 1}</span>
                 <span>{t}</span>
               </div>
             ))}
@@ -204,25 +205,19 @@ function ChapterRow({ c, quota, risk }: { c: ChapterProgress; quota: number; ris
     <tr>
       <td>
         <span className="row gap-12">
-          <span className="mono" style={{ width: 18, color: 'var(--accent)', fontWeight: 500 }}>{c.id}</span>
+          <span className="mono chapter-id">{c.id}</span>
           <span style={{ fontWeight: 500 }}>{c.name}</span>
+          {risk && <span className="tag-risk" title="In der letzten Probeprüfung unter 50 %">Risiko</span>}
         </span>
       </td>
-      <td className="ink-2">{c.families} <span className="muted tiny">· {c.seen} bearbeitet</span></td>
-      <td className="mono" style={{ textAlign: 'right' }}>{quota || '–'}</td>
-      <td style={{ paddingLeft: 28 }}>
-        {c.seen === 0 ? (
-          <span className="small muted">noch nicht begonnen</span>
-        ) : (
-          <span className="row gap-12">
-            <ProgressBar c={c} />
-            <span style={{ width: 54, flex: 'none' }}>{risk && <span className="tag-risk" title="In der letzten Probeprüfung unter 50 %">Risiko</span>}</span>
-          </span>
-        )}
+      <td className="mono small num wide-only">{c.seen}/{c.families}</td>
+      <td className="mono small num wide-only">{quota || '–'}</td>
+      <td className="progress-col">
+        {c.seen === 0 ? <span className="small muted">noch nicht begonnen</span> : <ProgressBar c={c} />}
       </td>
-      <td className="mono small" style={{ textAlign: 'right' }}>{c.seen && split(c).accuracy !== null ? `${split(c).accuracy} %` : '–'}</td>
-      <td style={{ textAlign: 'right' }}>
-        <Link to={`/ueben?kapitel=${c.id}`} className="small" style={{ fontWeight: 600, textDecoration: 'none' }}>Üben →</Link>
+      <td className="mono small num">{c.seen && split(c).accuracy !== null ? `${split(c).accuracy} %` : '–'}</td>
+      <td className="num">
+        <Link to={`/ueben?kapitel=${c.id}`} className="small table-action">Üben</Link>
       </td>
     </tr>
   );

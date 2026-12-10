@@ -60,6 +60,7 @@
    "id": "power",
    "group": "Maschinenfahrzeuge",
    "name": "Maschinenfahrzeug in Fahrt, unter 50 m",
+   "short": "In Fahrt, unter 50 m",
    "rule": "23 a",
    "hint": "Topplicht, Seitenlichter, Hecklicht. Ein zweites Topplicht ist unter 50 m erlaubt, aber nicht Pflicht.",
    "lights": [
@@ -103,6 +104,7 @@
    ],
    "group": "Maschinenfahrzeuge",
    "name": "Maschinenfahrzeug in Fahrt, ab 50 m",
+   "short": "In Fahrt, ab 50 m",
    "rule": "23 a",
    "hint": "Zwei Topplichter: das achtere höher als das vordere. Daran erkennst du die Fahrtrichtung.",
    "lights": [
@@ -149,6 +151,7 @@
    "id": "power12",
    "group": "Maschinenfahrzeuge",
    "name": "Maschinenfahrzeug unter 12 m",
+   "short": "Unter 12 m",
    "rule": "23 d i",
    "hint": "Statt Topplicht und Hecklicht darf ein weißes Rundumlicht geführt werden, dazu Seitenlichter.",
    "lights": [
@@ -183,6 +186,7 @@
    "id": "power7",
    "group": "Maschinenfahrzeuge",
    "name": "Maschinenfahrzeug unter 7 m, Höchstgeschwindigkeit bis 7 kn",
+   "short": "Unter 7 m, bis 7 kn",
    "rule": "23 d ii",
    "hint": "Ein weißes Rundumlicht; wenn möglich außerdem Seitenlichter.",
    "lights": [
@@ -206,6 +210,7 @@
    ],
    "group": "Maschinenfahrzeuge",
    "name": "Luftkissenfahrzeug ohne Wasserverdrängung",
+   "short": "Luftkissenfahrzeug",
    "rule": "23 b",
    "hint": "Lichter eines Maschinenfahrzeugs und zusätzlich ein gelbes Funkellicht rundum.",
    "lights": [
@@ -253,6 +258,7 @@
    "id": "sail",
    "group": "Segel- und Ruderfahrzeuge",
    "name": "Segelfahrzeug in Fahrt",
+   "short": "In Fahrt",
    "rule": "25 a",
    "hint": "Seitenlichter und Hecklicht, kein Topplicht.",
    "lights": [
@@ -290,6 +296,7 @@
    ],
    "group": "Segel- und Ruderfahrzeuge",
    "name": "Segelfahrzeug unter 20 m mit Dreifarbenlaterne",
+   "short": "Dreifarbenlaterne",
    "rule": "25 b",
    "hint": "Seitenlichter und Hecklicht in einer Laterne an der Mastspitze. Nur unter Segel, nicht unter Maschine.",
    "lights": [
@@ -327,6 +334,7 @@
    ],
    "group": "Segel- und Ruderfahrzeuge",
    "name": "Segelfahrzeug mit Rot über Grün",
+   "short": "Rot über Grün",
    "rule": "25 c",
    "hint": "Darf zusätzlich zu Seiten- und Hecklicht rot über grün als Rundumlichter am Masttopp führen. Nicht zusammen mit der Dreifarbenlaterne.",
    "lights": [
@@ -373,6 +381,7 @@
    "id": "motorsail",
    "group": "Segel- und Ruderfahrzeuge",
    "name": "Segelfahrzeug unter Maschine",
+   "short": "Unter Maschine",
    "rule": "3 c, 23 a",
    "hint": "Gilt als Maschinenfahrzeug: Topplicht, Seitenlichter, Hecklicht. Dreifarbenlaterne aus.",
    "lights": [
@@ -413,6 +422,7 @@
    "id": "towing",
    "group": "Schleppen und Schieben",
    "name": "Schleppverband, Anhang bis 200 m",
+   "short": "Anhang bis 200 m",
    "rule": "24 a",
    "hint": "Zwei Topplichter senkrecht übereinander, Seitenlichter, Hecklicht und darüber das gelbe Schlepplicht. 200 m gemessen vom Heck des Schleppers bis zum Ende des Anhangs.",
    "lights": [
@@ -465,6 +475,7 @@
    "id": "towing200",
    "group": "Schleppen und Schieben",
    "name": "Schleppverband, Anhang über 200 m",
+   "short": "Anhang über 200 m",
    "rule": "24 a",
    "hint": "Drei Topplichter senkrecht übereinander; sonst wie bis 200 m.",
    "lights": [
@@ -523,6 +534,7 @@
    "id": "pushing",
    "group": "Schleppen und Schieben",
    "name": "Schiebend oder längsseits schleppend",
+   "short": "Schiebend oder längsseits",
    "rule": "24 c",
    "hint": "Zwei Topplichter senkrecht übereinander, Seitenlichter, Hecklicht. Kein Schlepplicht.",
    "lights": [
@@ -569,6 +581,7 @@
    "id": "towed",
    "group": "Schleppen und Schieben",
    "name": "Geschlepptes Fahrzeug",
+   "short": "Geschlepptes Fahrzeug",
    "rule": "24 e",
    "hint": "Seitenlichter und Hecklicht, kein Topplicht. Sieht aus wie ein Segelfahrzeug.",
    "lights": [
@@ -603,6 +616,7 @@
    "id": "trawling",
    "group": "Fischerei",
    "name": "Trawler unter 50 m mit Fahrt durchs Wasser",
+   "short": "Trawler, mit Fahrt",
    "rule": "26 b",
    "hint": "Grün über Weiß als Rundumlichter, dazu Seitenlichter und Hecklicht. Ab 50 m zusätzlich ein Topplicht, achterlicher und höher als das grüne Licht.",
    "lights": [
@@ -649,6 +663,7 @@
    "id": "trawling-noway",
    "group": "Fischerei",
    "name": "Trawler unter 50 m ohne Fahrt durchs Wasser",
+   "short": "Trawler, ohne Fahrt",
    "rule": "26 b",
    "hint": "Grün über Weiß; ohne Fahrt keine Seitenlichter und kein Hecklicht. Ab 50 m zusätzlich das Topplicht.",
    "lights": [
@@ -675,6 +690,7 @@
    "id": "fishing",
    "group": "Fischerei",
    "name": "Fischer (nicht trawlend) mit Fahrt durchs Wasser",
+   "short": "Fischer, mit Fahrt",
    "rule": "26 c",
    "hint": "Rot über Weiß als Rundumlichter, dazu Seitenlichter und Hecklicht.",
    "lights": [
@@ -721,6 +737,7 @@
    "id": "fishing-gear",
    "group": "Fischerei",
    "name": "Fischer mit Fanggerät über 150 m, ohne Fahrt durchs Wasser",
+   "short": "Fischer, Fanggerät über 150 m",
    "rule": "26 c",
    "hint": "Rot über Weiß und ein weiteres weißes Rundumlicht in Richtung des ausliegenden Geräts.",
    "lights": [
@@ -754,6 +771,7 @@
    "id": "nuc",
    "group": "Eingeschränkte Fahrzeuge",
    "name": "Manövrierunfähig ohne Fahrt durchs Wasser",
+   "short": "Manövrierunfähig, ohne Fahrt",
    "rule": "27 a",
    "hint": "Zwei rote Rundumlichter senkrecht übereinander.",
    "lights": [
@@ -780,6 +798,7 @@
    "id": "nuc-way",
    "group": "Eingeschränkte Fahrzeuge",
    "name": "Manövrierunfähig mit Fahrt durchs Wasser",
+   "short": "Manövrierunfähig, mit Fahrt",
    "rule": "27 a",
    "hint": "Zwei rote Rundumlichter, dazu Seitenlichter und Hecklicht – aber kein Topplicht.",
    "lights": [
@@ -826,6 +845,7 @@
    "id": "ram",
    "group": "Eingeschränkte Fahrzeuge",
    "name": "Manövrierbehindert ohne Fahrt durchs Wasser",
+   "short": "Manövrierbehindert, ohne Fahrt",
    "rule": "27 b",
    "hint": "Rot – Weiß – Rot als Rundumlichter senkrecht übereinander.",
    "lights": [
@@ -858,6 +878,7 @@
    "id": "ram-way",
    "group": "Eingeschränkte Fahrzeuge",
    "name": "Manövrierbehindert mit Fahrt durchs Wasser",
+   "short": "Manövrierbehindert, mit Fahrt",
    "rule": "27 b",
    "hint": "Rot – Weiß – Rot, dazu Topplicht, Seitenlichter und Hecklicht.",
    "lights": [
@@ -919,6 +940,7 @@
    ],
    "group": "Eingeschränkte Fahrzeuge",
    "name": "Baggerarbeiten ohne Fahrt durchs Wasser, Hindernis an Backbord",
+   "short": "Baggerarbeiten",
    "rule": "27 d",
    "hint": "Rot – Weiß – Rot, dazu zwei rote Rundumlichter auf der behinderten Seite und zwei grüne auf der Seite, an der passiert werden kann.",
    "lights": [
@@ -982,6 +1004,7 @@
    ],
    "group": "Eingeschränkte Fahrzeuge",
    "name": "Minenräumer",
+   "short": "Minenräumer",
    "rule": "27 f",
    "hint": "Lichter eines Maschinenfahrzeugs und drei grüne Rundumlichter: eines nahe dem Vormasttopp, je eines an den Enden der vorderen Rah. Nicht näher als 1000 m herankommen.",
    "lights": [
@@ -1046,6 +1069,7 @@
    ],
    "group": "Eingeschränkte Fahrzeuge",
    "name": "Tiefgangbehindert",
+   "short": "Tiefgangbehindert",
    "rule": "28",
    "hint": "Darf zusätzlich zu den Lichtern eines Maschinenfahrzeugs drei rote Rundumlichter senkrecht übereinander führen.",
    "lights": [
@@ -1110,6 +1134,7 @@
    "id": "pilot",
    "group": "Lotsen, Anker, Grund",
    "name": "Lotsenfahrzeug im Dienst, in Fahrt",
+   "short": "Lotse, in Fahrt",
    "rule": "29",
    "hint": "Weiß über Rot als Rundumlichter am Masttopp, dazu Seitenlichter und Hecklicht.",
    "lights": [
@@ -1159,6 +1184,7 @@
    ],
    "group": "Lotsen, Anker, Grund",
    "name": "Lotsenfahrzeug im Dienst, vor Anker",
+   "short": "Lotse, vor Anker",
    "rule": "29",
    "hint": "Weiß über Rot und das Ankerlicht.",
    "lights": [
@@ -1191,6 +1217,7 @@
    "id": "anchor",
    "group": "Lotsen, Anker, Grund",
    "name": "Vor Anker, unter 50 m",
+   "short": "Vor Anker, unter 50 m",
    "rule": "30 b",
    "hint": "Ein weißes Rundumlicht, dort wo es am besten gesehen wird.",
    "lights": [
@@ -1211,6 +1238,7 @@
    "id": "anchor50",
    "group": "Lotsen, Anker, Grund",
    "name": "Vor Anker, ab 50 m",
+   "short": "Vor Anker, ab 50 m",
    "rule": "30 a",
    "hint": "Vorn ein weißes Rundumlicht, achtern ein niedrigeres. Ab 100 m zusätzlich Deckbeleuchtung.",
    "lights": [
@@ -1237,6 +1265,7 @@
    "id": "aground",
    "group": "Lotsen, Anker, Grund",
    "name": "Auf Grund, unter 50 m",
+   "short": "Auf Grund, unter 50 m",
    "rule": "30 d",
    "hint": "Ankerlicht und zwei rote Rundumlichter senkrecht übereinander.",
    "lights": [

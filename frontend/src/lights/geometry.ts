@@ -8,6 +8,11 @@ export function norm(a: number): number {
   return x > 180 ? x - 360 : x;
 }
 
+/** The same bearing on the compass scale 0..359 (for sliders and labels). */
+export function compass(a: number): number {
+  return ((a % 360) + 360) % 360;
+}
+
 /** Sidelights reach 1–3° across the bow (KVR Anlage I 9 a i); modelled as 2°, so both show from right ahead. */
 const SIDE_OVERLAP = 2;
 

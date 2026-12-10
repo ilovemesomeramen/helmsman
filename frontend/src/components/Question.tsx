@@ -65,7 +65,7 @@ export function OptionList({
           >
             <span className="box">{sel && <IconCheck size={14} />}</span>
             <span className="letter">{LETTERS[i]})</span>
-            <span style={{ flex: 1 }}>{o.text}</span>
+            <span className="option-text">{o.text}</span>
             {state && state !== 'neutral' && <span className="tag">{TAGS[state]}</span>}
           </button>
         );

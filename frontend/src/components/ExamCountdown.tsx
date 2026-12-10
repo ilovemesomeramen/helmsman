@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { api, type Dashboard } from '../api';
 import { countdownText } from '../countdownText';
+import { num } from '../format';
 import { ProgressBar } from './Progress';
 
 /** Days to the exam, catalogue coverage and today's target of new question groups. */
@@ -18,7 +19,7 @@ export function ExamCountdown({ d }: { d: Dashboard }) {
     return (
       <section className="card pad row wrap between gap-16" aria-labelledby="cd-title" style={{ alignItems: 'center' }}>
         <div className="stack gap-4">
-          <h2 id="cd-title" className="serif" style={{ fontSize: 23 }}>Prüfungstermin</h2>
+          <h2 id="cd-title" className="section-title">Prüfungstermin</h2>
           <span className="small muted">Mit Termin zeigt die Übersicht, wie viele neue Fragen du pro Tag schaffen musst.</span>
         </div>
         <form className="row gap-8" onSubmit={(e) => {
@@ -40,12 +41,12 @@ export function ExamCountdown({ d }: { d: Dashboard }) {
   return (
     <section className="card pad stack gap-12" aria-labelledby="cd-title">
       <div className="row wrap between gap-12" style={{ alignItems: 'baseline' }}>
-        <h2 id="cd-title" className="serif" style={{ fontSize: 23 }}>{t.headline}</h2>
+        <h2 id="cd-title" className="section-title">{t.headline}</h2>
         <button type="button" className="btn btn-secondary btn-sm" onClick={() => setEditing(true)}>Termin ändern</button>
       </div>
       <ProgressBar c={d.totals} height={10} />
       <span className="small muted">
-        {d.totals.seen.toLocaleString('de-AT')} von {d.totals.families.toLocaleString('de-AT')} Fragengruppen gesehen
+        {num(d.totals.seen)} von {num(d.totals.families)} Fragengruppen gesehen
       </span>
       {t.target && (
         <div className="stack gap-8">

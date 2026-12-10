@@ -13,7 +13,8 @@ export interface Mark {
 }
 export type LightKind = 'masthead' | 'side' | 'stern' | 'towing' | 'allround';
 export interface VesselLight { kind: LightKind; color: 'white' | 'red' | 'green' | 'yellow'; x: number; y?: number; z: number; flash?: boolean }
-export interface Vessel { id: string; group: string; name: string; rule: string; hint: string; lights: VesselLight[]; alsoTrue?: string[]; source?: ItemSource; source2?: ItemSource }
+/** `short` labels the vessel inside its group (the group already says what kind of vessel it is). */
+export interface Vessel { id: string; group: string; name: string; short?: string; rule: string; hint: string; lights: VesselLight[]; alsoTrue?: string[]; source?: ItemSource; source2?: ItemSource }
 export type Shape = 'ball' | 'cone-up' | 'cone-down' | 'cylinder' | 'diamond' | 'hourglass' | '';
 export interface DayShape { id: string; name: string; rule: string; columns: Shape[][]; hint: string; where?: string; alsoTrue?: string[]; source?: ItemSource; source2?: ItemSource }
 export interface SoundSignal { id: string; group: string; pattern: string; meaning: string; rule: string; interval?: string; who?: string; source?: ItemSource; source2?: ItemSource }

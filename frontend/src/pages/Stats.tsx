@@ -1,15 +1,14 @@
 import { Link } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { api, CHAPTER_ORDER, type Dashboard, type ExamSummary, type Stats as StatsData } from '../api';
-import { longDate, pct, shortDate } from '../format';
+import { longDate, num, pct, shortDate } from '../format';
 import { PageHeader } from '../components/PageHeader';
 import { ProgressBar, ProgressLegend, split } from '../components/Progress';
 import { ActivityChart } from '../components/ActivityChart';
 import { Calibration } from '../components/Calibration';
+import { LoadError } from '../components/LoadError';
 import { Sparkline } from '../components/Sparkline';
 import { UNIT_META, UNIT_ORDER, unitCounts } from '../lights/types';
-
-const fmt = (n: number) => n.toLocaleString('de-AT');
 
 export function Stats() {
   const stats = useQuery({ queryKey: ['stats'], queryFn: api.stats, staleTime: 0, refetchOnMount: 'always' });
@@ -19,9 +18,7 @@ export function Stats() {
   return (
     <>
       <PageHeader title="Statistik" actions={<Link to="/pruefung" className="btn btn-secondary">Neue Probeprüfung</Link>} />
-      {stats.isError && (
-        <p role="alert" className="banner warn">Statistik nicht verfügbar. Server neu starten: uv run run.py</p>
-      )}
+      {stats.isError && <LoadError what="Statistik" />}
       {stats.data && dash.data && <StatsView s={stats.data} d={dash.data} />}
       <LightsProgress />
       <ExamList exams={exams.data} />
@@ -48,23 +45,23 @@ function StatsView({ s, d }: { s: StatsData; d: Dashboard }) {
       <section className="kpi-grid" aria-label="Kennzahlen">
         <div className="card kpi">
           <span className="label">Antworten</span>
-          <span className="value">{fmt(t.answers)}</span>
-          {t.exam > 0 && <span className="sub">{fmt(t.practice)} Üben · {fmt(t.exam)} Probeprüfung</span>}
+          <span className="value">{num(t.answers)}</span>
+          {t.exam > 0 && <span className="sub">{num(t.practice)} Üben · {num(t.exam)} Probeprüfung</span>}
         </div>
         <div className="card kpi">
           <span className="label">Trefferquote</span>
           <span className="value">{pct(t.correct / t.answers)}<span className="unit">%</span></span>
-          <span className="sub">{fmt(t.correct)} von {fmt(t.answers)} · Ziel 75 %</span>
+          <span className="sub">{num(t.correct)} von {num(t.answers)} · Ziel 75 %</span>
         </div>
         <div className="card kpi">
           <span className="label">Bearbeitet</span>
           <span className="value">{tot.coverage}<span className="unit">%</span></span>
-          <span className="sub">{fmt(d.totals.seen)} von {fmt(d.totals.families)} Fragengruppen</span>
+          <span className="sub">{num(d.totals.seen)} von {num(d.totals.families)} Fragengruppen</span>
         </div>
         <div className="card kpi">
           <span className="label">Lernserie</span>
           <span className="value">{t.streak}<span className="unit">{t.streak === 1 ? 'Tag' : 'Tage'}</span></span>
-          <span className="sub">heute {fmt(t.todayAnswers)} Antworten</span>
+          <span className="sub">heute {num(t.todayAnswers)} Antworten</span>
         </div>
       </section>
 

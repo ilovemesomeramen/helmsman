@@ -1,12 +1,14 @@
 import { useState } from 'react';
-import { Buoy, describeColors } from './Buoy';
+import { Buoy } from './Buoy';
+import { Flag, FlagHoist } from './Flag';
+import { compass, visible } from './geometry';
 import { toGerman } from './kennung';
 import { Lamp } from './Lamp';
 import { DayShapes, PlayButton, SoundPattern } from './Signals';
-import { Flag } from './Flag';
-import { SourceRef, SourceRefs } from './SourceRef';
-import type { LightsUnits, Source, UnitId } from './types';
-import { NightView, TopView, VESSEL_CSS, visible } from './Vessel';
+import { SharedSource, sharedRef, SourceRef, SourceRefs } from './SourceRef';
+import { COLOR_DE, describeColors } from './text';
+import type { FlagItem, LightsUnits, Source, UnitId } from './types';
+import { NightView, TopView, VESSEL_CSS } from './Vessel';
 
 export function Learn({ units, unit }: { units: LightsUnits; unit: UnitId }) {
   const view = {
@@ -33,21 +35,23 @@ function Sources({ sources }: { sources: Source[] }) {
 // ------------------------------------------------------------------ Leuchtfeuer
 
 function Kennungen({ u }: { u: LightsUnits['kennungen'] }) {
+  const shared = sharedRef(u.items);
   return (
     <>
+      <SharedSource shared={shared} />
       <div className="learn-grid">
         {u.items.map((c) => (
           <article key={c.id} className="card learn-card">
             <Lamp notation={c.example} size={56} />
             <div className="stack gap-4">
               <span className="row wrap" style={{ alignItems: 'baseline', columnGap: 8 }}>
-                <strong className="mono" style={{ fontSize: 17 }}>{c.abbr}</strong>
+                <strong className="abbr">{c.abbr}</strong>
                 {c.abbrDe && c.abbrDe !== c.abbr && <span className="mono small muted">{c.abbrDe}</span>}
               </span>
-              <span style={{ fontWeight: 600 }}>{c.name}</span>
+              <span className="card-name">{c.name}</span>
               <span className="small ink-2">{c.definition}</span>
               <span className="tiny muted mono">{c.example} · {toGerman(c.example)}</span>
-              <SourceRefs item={c} />
+              <SourceRefs item={c} shared={shared} />
             </div>
           </article>
         ))}
@@ -56,7 +60,7 @@ function Kennungen({ u }: { u: LightsUnits['kennungen'] }) {
       <div className="split">
         <section className="card pad stack gap-12 grow">
           <h2 className="section-title">Seekarte lesen</h2>
-          <p className="mono" style={{ fontSize: 20 }}>{u.chartExample.notation}</p>
+          <p className="abbr" style={{ fontSize: 20 }}>{u.chartExample.notation}</p>
           <dl className="term-list">
             {u.chartExample.parts.map(([k, v]) => <div key={k}><dt className="mono">{k}</dt><dd>{v}</dd></div>)}
           </dl>
@@ -68,7 +72,7 @@ function Kennungen({ u }: { u: LightsUnits['kennungen'] }) {
         <section className="card pad stack gap-12 side">
           <h2 className="section-title">Leitfeuer</h2>
           <LeadingLight />
-          <p className="small ink-2">Einlaufend (Region A): Rot an Backbord, Grün an Steuerbord. Im roten Sektor nach Steuerbord korrigieren, im grünen nach Backbord.</p>
+          <p className="small ink-2 measure">Einlaufend (Region A): Rot an Backbord, Grün an Steuerbord. Im roten Sektor nach Steuerbord korrigieren, im grünen nach Backbord.</p>
         </section>
       </div>
     </>
@@ -99,9 +103,13 @@ function LeadingLight() {
 
 function Seezeichen({ u }: { u: LightsUnits['seezeichen'] }) {
   const groups = [...new Set(u.items.map((m) => m.group))];
+  const shared = sharedRef(u.items);
   return (
     <>
-      <ul className="note-list">{u.notes.map((n, i) => <li key={n}>{n}{i === 0 && <> <SourceRef source={u.notesSource} /></>}</li>)}</ul>
+      <div className="stack gap-12">
+        <ul className="note-list measure">{u.notes.map((n, i) => <li key={n}>{n}{i === 0 && <> <SourceRef source={u.notesSource} /></>}</li>)}</ul>
+        <SharedSource shared={shared} />
+      </div>
       {groups.map((g) => (
         <section key={g} className="stack gap-12">
           <h2 className="section-title">{g === 'Sonstige' ? 'Weitere Zeichen' : `${g}zeichen`}</h2>
@@ -109,15 +117,15 @@ function Seezeichen({ u }: { u: LightsUnits['seezeichen'] }) {
             {u.items.filter((m) => m.group === g).map((m) => (
               <article key={m.id} className="card learn-card">
                 <Buoy mark={m} size={70} />
-                <div className="stack gap-8" style={{ minWidth: 0 }}>
-                  <span style={{ fontWeight: 600 }}>{m.name}</span>
+                <div className="stack gap-8">
+                  <span className="card-name">{m.name}</span>
                   <span className="small ink-2">{m.meaning}</span>
                   <span className="tiny muted">{describeColors(m)}</span>
                   <span className="row gap-12" style={{ alignItems: 'center' }}>
                     <Lamp notation={m.light} size={30} strip={false} />
                     <span className="tiny mono">{m.lights.join(' · ')}</span>
                   </span>
-                  <SourceRefs item={m} />
+                  <SourceRefs item={m} shared={shared} />
                 </div>
               </article>
             ))}
@@ -132,8 +140,8 @@ function Seezeichen({ u }: { u: LightsUnits['seezeichen'] }) {
 
 const ASPECT_BUTTONS: [string, number][] = [['Von vorn', 0], ['Steuerbord', 90], ['Von achtern', 180], ['Backbord', 270]];
 const KIND_DE = { masthead: 'Topplicht', side: 'Seitenlicht', stern: 'Hecklicht', towing: 'Schlepplicht', allround: 'Rundumlicht' } as const;
-const COLOR_DE = { white: 'weiß', red: 'rot', green: 'grün', yellow: 'gelb' } as const;
 
+/** Pick a kind of vessel, then one of its few configurations; the viewer shows its lights from any side. */
 function Schiffe({ u }: { u: LightsUnits['schiffe'] }) {
   const [id, setId] = useState(u.items[0].id);
   const [aspect, setAspect] = useState(30);
@@ -141,46 +149,60 @@ function Schiffe({ u }: { u: LightsUnits['schiffe'] }) {
   const v = u.items.find((x) => x.id === id)!;
   const groups = [...new Set(u.items.map((x) => x.group))];
   const shown = v.lights.filter((l) => visible(l, aspect));
+  const bearing = compass(aspect);
   return (
     <>
-      <div className="split">
-        <nav className="card nav-panel side" aria-label="Fahrzeuge" style={{ flex: '1 1 280px', gap: 10, maxHeight: 640, overflowY: 'auto' }}>
-          {groups.map((g) => (
-            <div key={g} className="stack gap-4">
-              <span className="kicker" style={{ fontSize: 11, padding: '4px 8px' }}>{g}</span>
-              {u.items.filter((x) => x.group === g).map((x) => (
-                <button key={x.id} type="button" className="vessel-item" aria-pressed={x.id === id} onClick={() => setId(x.id)}>{x.name}</button>
-              ))}
-            </div>
-          ))}
-        </nav>
-        <section className="card pad grow stack gap-16">
-          <div className="row between wrap gap-12">
-            <h2 className="section-title">{v.name}</h2>
-            <SourceRef source={v.source} fallback={`KVR Regel ${v.rule}`} />
+      <section className="card pad stack gap-20" aria-label="Lichterführung">
+        <div className="stack gap-12">
+          <div className="chapter-chips" role="group" aria-label="Art des Fahrzeugs">
+            {groups.map((g) => (
+              <button key={g} type="button" className="pill" aria-pressed={g === v.group}
+                onClick={() => { if (g !== v.group) setId(u.items.find((x) => x.group === g)!.id); }}>{g}</button>
+            ))}
           </div>
-          <p className="ink-2">{v.hint}</p>
-          <div className="row wrap gap-20" style={{ alignItems: 'center' }}>
-            <NightView vessel={v} aspect={aspect} outline={outline} height={230} />
-            <TopView vessel={v} aspect={aspect} onAspect={setAspect} />
+          <div className="vessel-chips" role="group" aria-label={v.group}>
+            {u.items.filter((x) => x.group === v.group).map((x) => (
+              <button key={x.id} type="button" className="vessel-item" aria-pressed={x.id === id} title={x.name} onClick={() => setId(x.id)}>{x.short ?? x.name}</button>
+            ))}
+          </div>
+        </div>
+
+        <div className="vessel-detail">
+          <div className="stack gap-8">
+            <div className="row between wrap gap-12" style={{ alignItems: 'baseline' }}>
+              <h2 className="section-title">{v.name}</h2>
+              <SourceRef source={v.source} fallback={`KVR Regel ${v.rule}`} />
+            </div>
+            <p className="ink-2 measure">{v.hint}</p>
+          </div>
+          <div className="vessel-stage">
+            <NightView vessel={v} aspect={aspect} outline={outline} width={560} />
+            <div className="vessel-aside">
+              <TopView vessel={v} aspect={aspect} onAspect={setAspect} />
+              <div className="stack gap-8">
+                <span className="small" style={{ fontWeight: 600 }}>Von hier sichtbar</span>
+                <ul className="light-list">
+                  {shown.map((l, i) => (
+                    <li key={i}><span className="sw" style={{ background: VESSEL_CSS[l.color] }} />{KIND_DE[l.kind]} {COLOR_DE[l.color]}{l.flash ? ', Funkellicht' : ''}</li>
+                  ))}
+                  {shown.length === 0 && <li className="muted">kein Licht</li>}
+                </ul>
+                <span className="tiny muted">Klick in die Draufsicht versetzt den Beobachter.</span>
+              </div>
+            </div>
           </div>
           <div className="row wrap gap-12">
             <div className="segmented" role="group" aria-label="Blickrichtung">
               {ASPECT_BUTTONS.map(([label, a]) => (
-                <button key={label} type="button" aria-pressed={((aspect % 360) + 360) % 360 === a} onClick={() => setAspect(a)}>{label}</button>
+                <button key={label} type="button" aria-pressed={bearing === a} onClick={() => setAspect(a)}>{label}</button>
               ))}
             </div>
-            <input type="range" min="0" max="359" value={((aspect % 360) + 360) % 360} onChange={(e) => setAspect(Number(e.target.value))}
-              aria-label="Blickrichtung in Grad" style={{ flex: '1 1 160px' }} />
+            <input type="range" min="0" max="359" value={bearing} onChange={(e) => setAspect(Number(e.target.value))}
+              aria-label="Blickrichtung in Grad" style={{ flex: '1 1 160px', maxWidth: 320 }} />
             <label className="row gap-8 small"><input type="checkbox" checked={outline} onChange={(e) => setOutline(e.target.checked)} /> Umriss</label>
           </div>
-          <ul className="light-list">
-            {shown.map((l, i) => (
-              <li key={i}><span className="sw" style={{ background: VESSEL_CSS[l.color] }} />{KIND_DE[l.kind]} {COLOR_DE[l.color]}{l.flash ? ', Funkellicht' : ''}</li>
-            ))}
-          </ul>
-        </section>
-      </div>
+        </div>
+      </section>
       <section className="card pad stack gap-12">
         <h2 className="section-title">Sichtbereiche (Regel 21)</h2>
         <dl className="term-list">
@@ -200,7 +222,7 @@ function Tagzeichen({ u }: { u: LightsUnits['tagzeichen'] }) {
         <article key={s.id} className="card learn-card">
           <DayShapes item={s} size={90} />
           <div className="stack gap-4">
-            <span style={{ fontWeight: 600 }}>{s.name}</span>
+            <span className="card-name">{s.name}</span>
             <span className="small ink-2">{s.hint}</span>
             <SourceRef source={s.source} fallback={`KVR Regel ${s.rule}`} />
           </div>
@@ -242,55 +264,51 @@ function Schall({ u }: { u: LightsUnits['schall'] }) {
 
 // ------------------------------------------------------------------ Flaggen
 
-/** Flags hoisted one above the other (multi-flag signals read from the top). */
-export function FlagHoist({ units, ids, width = 70 }: { units: LightsUnits; ids: string[]; width?: number }) {
-  return (
-    <span className="flag-hoist">
-      {ids.map((id, i) => {
-        const f = units.flaggen.items.find((x) => x.id === id)!;
-        return <Flag key={i} design={f.design!} shape={f.shape} width={width} label={f.name} />;
-      })}
-    </span>
-  );
-}
-
 function Flaggen({ u }: { u: LightsUnits['flaggen'] }) {
   const letters = u.items.filter((x) => x.kind === 'letter');
   const multi = u.items.filter((x) => x.kind === 'multi');
   const positions = u.items.filter((x) => x.kind === 'position');
-  const units = { flaggen: u } as LightsUnits;
+  const byId = (fid: string) => u.items.find((x) => x.id === fid)!;
+  const sharedLetters = sharedRef(letters);
+  const sharedMulti = sharedRef(multi);
   return (
     <>
-      <p className="small muted">{u.translationNote}</p>
+      <div className="stack gap-4">
+        <p className="small muted measure">{u.translationNote}</p>
+        <SharedSource shared={sharedLetters} />
+      </div>
       <div className="learn-grid">
         {letters.map((f) => (
           <article key={f.id} className="card learn-card">
             <Flag design={f.design!} shape={f.shape} width={84} label={f.name} />
             <div className="stack gap-4">
               <span className="row wrap" style={{ alignItems: 'baseline', columnGap: 8 }}>
-                <strong className="mono" style={{ fontSize: 17 }}>{f.letter}</strong>
+                <strong className="abbr">{f.letter}</strong>
                 <span className="small muted">{f.phonetic}</span>
               </span>
               <span className="small">{f.meaning}</span>
               {f.note && <span className="tiny muted">{f.note}</span>}
-              {f.translated && <span className="tiny muted" title={f.meaningEn}>Übersetzung, Original: „{f.meaningEn}“</span>}
-              <SourceRefs item={f} />
+              {f.translated && <span className="tiny muted">Übersetzung, Original: „{f.meaningEn}“</span>}
+              <SourceRefs item={f} shared={sharedLetters} />
             </div>
           </article>
         ))}
       </div>
 
       <section className="stack gap-12">
-        <h2 className="section-title">Flaggensignale</h2>
+        <div className="stack gap-4">
+          <h2 className="section-title">Flaggensignale</h2>
+          <SharedSource shared={sharedMulti} />
+        </div>
         <div className="learn-grid">
           {multi.map((f) => (
             <article key={f.id} className="card learn-card">
-              <FlagHoist units={units} ids={f.flags!} width={56} />
+              <FlagHoist flags={f.flags!.map(byId)} width={56} />
               <div className="stack gap-4">
                 <strong className="mono">{f.flags!.join(' über ')}</strong>
                 <span className="small">{f.meaning}</span>
                 {f.translated && <span className="tiny muted">Übersetzung, Original: „{f.meaningEn}“</span>}
-                <SourceRefs item={f} />
+                <SourceRefs item={f} shared={sharedMulti} />
               </div>
             </article>
           ))}
@@ -300,7 +318,7 @@ function Flaggen({ u }: { u: LightsUnits['flaggen'] }) {
       <div className="split">
         <section className="card pad stack gap-12 side">
           <h2 className="section-title">Flaggenführung</h2>
-          <YachtFlags units={units} />
+          <YachtFlags q={byId('Q')} />
           <ul className="note-list">
             {positions.map((p) => <li key={p.id}><strong>{p.name}:</strong> {p.position} <SourceRefs item={p} /></li>)}
           </ul>
@@ -328,7 +346,7 @@ function Flaggen({ u }: { u: LightsUnits['flaggen'] }) {
               <Flag design={u.answering.design} shape={u.answering.shape} width={60} label="Antwortwimpel" /><span className="tiny">Antwortwimpel</span>
             </span>
           </div>
-          <p className="small ink-2">
+          <p className="small ink-2 measure">
             Ein Flaggensatz: 26 Buchstabenflaggen, 10 Zahlenwimpel, 3 Hilfsstander und der Antwortwimpel. <SourceRef source={u.setSource} /><br />
             Hilfsstander wiederholen eine Flagge derselben Gruppe, wenn nur ein Satz an Bord ist. <SourceRef source={u.substituteSource} /><br />
             {u.answering.text} <SourceRef source={u.answering.source} />
@@ -341,8 +359,7 @@ function Flaggen({ u }: { u: LightsUnits['flaggen'] }) {
 
 /** Yacht seen from astern: starboard on the right. Burgee at the masthead, courtesy flag under the
  *  starboard spreader, signal flags (e.g. Q) under the port spreader. */
-function YachtFlags({ units }: { units: LightsUnits }) {
-  const q = units.flaggen.items.find((x) => x.id === 'Q')!;
+function YachtFlags({ q }: { q: FlagItem }) {
   return (
     <svg viewBox="0 0 260 230" width="100%" style={{ maxWidth: 320 }} role="img"
       aria-label="Jacht von achtern: Clubstander im Masttopp, Gastlandflagge unter der Steuerbordsaling, Signalflaggen unter der Backbordsaling">

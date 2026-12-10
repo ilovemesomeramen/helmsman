@@ -40,7 +40,7 @@ export function Calibration({ cal, confidence }: { cal: Cal; confidence: Stats['
         <table className="calib-grid" aria-label="Einschätzung und Ergebnis">
           <colgroup><col style={{ width: 96 }} /><col /><col /></colgroup>
           <thead>
-            <tr><th className="corner" aria-hidden="true" /><th scope="col">richtig</th><th scope="col">falsch</th></tr>
+            <tr><th aria-hidden="true" /><th scope="col">richtig</th><th scope="col">falsch</th></tr>
           </thead>
           <tbody>
             <tr>

@@ -1,6 +1,7 @@
 import { NavLink, Outlet } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { api } from '../api';
+import { num } from '../format';
 import { IconExam, IconHome, IconPractice, IconResults, Logo, IconChartWork, IconTide, IconAuto, IconSun, IconMoon, IconLighthouse, IconCatalogue } from './icons';
 import { setThemeChoice, useTheme, type ThemeChoice } from '../theme';
 
@@ -32,7 +33,7 @@ export function Shell() {
             <span className="brand-sub">Fahrtbereich 2 · Küste</span>
           </span>
         </NavLink>
-        <div className="nav">
+        <div className="nav nav-main">
           {links.map(({ to, label, icon: Icon, end }) => (
             <NavLink key={to} to={to} end={end} className={({ isActive }) => 'nav-link' + (isActive ? ' active' : '')}>
               <Icon />
@@ -40,8 +41,8 @@ export function Shell() {
             </NavLink>
           ))}
         </div>
-        <div className="nav">
-          <span className="kicker" style={{ padding: '0 14px 8px', fontSize: 11 }}>Weitere Prüfungsteile</span>
+        <div className="nav nav-soon">
+          <span className="kicker sm" style={{ padding: '0 14px 8px' }}>Weitere Prüfungsteile</span>
           <div className="nav-muted"><IconChartWork /><span>Kartenarbeit</span><span className="tag-soon">folgt</span></div>
           <div className="nav-muted"><IconTide /><span>Gezeitenarbeit</span><span className="tag-soon">folgt</span></div>
         </div>
@@ -49,17 +50,17 @@ export function Shell() {
           <div className="theme-switch" role="group" aria-label="Farbschema">
             {THEMES.map(({ id, label, icon: Icon }) => (
               <button key={id} type="button" aria-pressed={choice === id} onClick={() => setThemeChoice(id)}
-                title={id === 'auto' ? 'Wie im Betriebssystem eingestellt' : undefined}>
-                <Icon size={13} />{label}
+                title={id === 'auto' ? 'Wie im Betriebssystem eingestellt' : label}>
+                <Icon size={13} /><span className="label">{label}</span>
               </button>
             ))}
           </div>
-          {meta.data ? (
-            <span className="stack gap-4">
+          {meta.data && (
+            <span className="stack gap-4 dataset-info">
               <span style={{ color: 'var(--ink-2)', fontWeight: 500 }}>ÖSV-Fragensammlung</span>
-              <span>{meta.data.dataset.questions.toLocaleString('de-AT')} Fragen · Stand {meta.data.dataset.version.split('_')[0].split('-')[0]}</span>
+              <span>{num(meta.data.dataset.questions)} Fragen · Stand {meta.data.dataset.version.split('_')[0].split('-')[0]}</span>
             </span>
-          ) : ' '}
+          )}
         </div>
       </nav>
       <main className="main">

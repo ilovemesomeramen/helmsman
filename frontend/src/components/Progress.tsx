@@ -1,3 +1,5 @@
+import { num } from '../format';
+
 /** Progress of question families as four states: sicher / richtig / falsch / neu.
  *  "richtig" and "falsch" describe the latest answer, so progress shows from the first answer on;
  *  "sicher" needs two right answers marked "sicher" in a row, the second when due again (SRS level 3). */
@@ -18,11 +20,9 @@ export function split(c: ProgressCounts) {
   return { sure, right, wrong, new: fresh, accuracy, coverage };
 }
 
-const fmt = (n: number) => n.toLocaleString('de-AT');
-
 export function describe(c: ProgressCounts): string {
   const s = split(c);
-  return `${fmt(c.seen)} von ${fmt(c.families)} Fragengruppen bearbeitet: ${fmt(s.sure)} sicher, ${fmt(s.right)} zuletzt richtig, ${fmt(s.wrong)} zuletzt falsch, ${fmt(s.new)} neu.`;
+  return `${num(c.seen)} von ${num(c.families)} Fragengruppen bearbeitet: ${num(s.sure)} sicher, ${num(s.right)} zuletzt richtig, ${num(s.wrong)} zuletzt falsch, ${num(s.new)} neu.`;
 }
 
 /** One whole split into parts; every non-zero part stays visible (min 3 px), 2 px gaps between parts. */
@@ -33,7 +33,7 @@ export function ProgressBar({ c, height = 8 }: { c: ProgressCounts; height?: num
     <span className="pbar" style={{ height }} role="img" aria-label={describe(c)}>
       {parts.filter(([, v]) => v > 0).map(([k, v]) => (
         <span key={k} className={'pbar-' + k} style={{ flexGrow: v }}
-          title={`${fmt(v)} ${STATE_LABEL[k]} (${Math.round((v / Math.max(1, c.families)) * 100)} %)`} />
+          title={`${num(v)} ${STATE_LABEL[k]} (${Math.round((v / Math.max(1, c.families)) * 100)} %)`} />
       ))}
     </span>
   );
@@ -46,7 +46,7 @@ export function ProgressLegend({ c, showNew = true }: { c?: ProgressCounts; show
   return (
     <span className="plegend">
       {keys.map((k) => (
-        <span key={k}><span className={'sw pbar-' + k} aria-hidden="true" />{s ? <strong>{fmt(s[k])}</strong> : null} {STATE_LABEL[k]}</span>
+        <span key={k}><span className={'sw pbar-' + k} aria-hidden="true" />{s ? <strong>{num(s[k])}</strong> : null} {STATE_LABEL[k]}</span>
       ))}
     </span>
   );

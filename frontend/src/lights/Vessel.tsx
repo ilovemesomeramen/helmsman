@@ -1,7 +1,6 @@
-import { norm, visible } from './geometry';
+import { compass, norm, visible } from './geometry';
+import { COLOR_DE } from './text';
 import type { Vessel, VesselLight } from './types';
-
-export { norm, signature, sideName, visible } from './geometry';
 
 export const VESSEL_CSS: Record<VesselLight['color'], string> = { white: '#FFF6DA', red: '#FF4A3D', green: '#3DF08A', yellow: '#FFC93D' };
 
@@ -17,15 +16,16 @@ function project(x: number, y: number, z: number, aspect: number) {
   return { sx: W / 2 + L * x * Math.sin(a) - (L * K * c + MIN_SPREAD * (c >= 0 ? 1 : -1)) * y, sy: BASE - z * Z };
 }
 
-/** The vessel at night from the observer's position: only its lights (optionally a faint outline). */
-export function NightView({ vessel, aspect, outline = false, height = 210 }: { vessel: Vessel; aspect: number; outline?: boolean; height?: number }) {
+/** The vessel at night from the observer's position: only its lights (optionally a faint outline).
+ *  Scales down with its container; `width` is the largest size it is drawn at. */
+export function NightView({ vessel, aspect, outline = false, width = W }: { vessel: Vessel; aspect: number; outline?: boolean; width?: number }) {
   const shown = vessel.lights.filter((l) => visible(l, aspect));
   const hull = [[1, 0], [0.3, 0.3], [-1, 0.3], [-1, -0.3], [0.3, -0.3]].map(([x, y]) => project(x, y, 0.1, aspect).sx);
   const x0 = Math.min(...hull), x1 = Math.max(...hull);
   const mast = project(0.1, 0, 0, aspect).sx;
   return (
-    <svg className="night-view" viewBox={`0 0 ${W} ${H}`} height={height} role="img"
-      aria-label={`Lichter: ${shown.map((l) => colorDe(l.color)).join(', ') || 'keine'}`}>
+    <svg className="night-view" viewBox={`0 0 ${W} ${H}`} style={{ width, aspectRatio: `${W} / ${H}` }} role="img"
+      aria-label={`Lichter: ${shown.map((l) => COLOR_DE[l.color]).join(', ') || 'keine'}`}>
       <rect width={W} height={H} className="night-sky" />
       <line x1="0" x2={W} y1={BASE + 6} y2={BASE + 6} className="night-horizon" />
       {outline && (
@@ -47,10 +47,6 @@ export function NightView({ vessel, aspect, outline = false, height = 210 }: { v
       })}
     </svg>
   );
-}
-
-function colorDe(c: VesselLight['color']) {
-  return { white: 'weiß', red: 'rot', green: 'grün', yellow: 'gelb' }[c];
 }
 
 const C = 95, R = 80;
@@ -75,7 +71,7 @@ export function TopView({ vessel, aspect, onAspect }: { vessel: Vessel; aspect: 
   };
   return (
     <svg className="top-view" viewBox="0 0 190 190" width="190" height="190" onClick={click} role="img"
-      aria-label={`Draufsicht. Beobachter ${Math.round(((aspect % 360) + 360) % 360)} Grad vom Bug.`} style={{ cursor: onAspect ? 'pointer' : undefined }}>
+      aria-label={`Draufsicht. Beobachter ${Math.round(compass(aspect))} Grad vom Bug.`} style={{ cursor: onAspect ? 'pointer' : undefined }}>
       <circle cx={C} cy={C} r={R} className="top-ring" />
       {has('masthead') && <path d={wedge(-112.5, 112.5, 66)} fill="var(--top-white)" />}
       {has('side') && <path d={wedge(0, 112.5, 52)} fill={VESSEL_CSS.green} opacity="0.35" />}

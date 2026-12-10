@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { api } from '../api';
+import { LoadError } from '../components/LoadError';
 import { PageHeader } from '../components/PageHeader';
 import { ProgressBar } from '../components/Progress';
 import { Learn } from '../lights/Learn';
@@ -14,7 +15,7 @@ function useLights() {
 }
 
 function Loading({ q }: { q: ReturnType<typeof useLights> }) {
-  if (q.isError) return <p role="alert" className="banner warn">Lichter nicht verfügbar. Server neu starten: uv run run.py</p>;
+  if (q.isError) return <LoadError what="Lichter & Signale" />;
   return <p className="muted">Lade …</p>;
 }
 
@@ -32,7 +33,7 @@ export function LightsOverview() {
           return (
             <article key={u} className="card pad stack gap-12">
               <div className="stack gap-4">
-                <h2 className="serif" style={{ fontSize: 23 }}>{UNIT_META[u].title}</h2>
+                <h2 className="section-title">{UNIT_META[u].title}</h2>
                 <span className="small muted">{UNIT_META[u].short}</span>
               </div>
               <ProgressBar c={c} />
@@ -60,8 +61,8 @@ export function LightsUnit() {
   const tab = all || params.get('tab') === 'ueben' ? 'ueben' : 'lernen';
   return (
     <>
-      <PageHeader kicker={<Link to="/lichter" style={{ color: 'inherit' }}>Lichter & Signale</Link>}
-        title={all ? 'Alles üben' : UNIT_META[u].title} size={44}
+      <PageHeader kicker={<Link to="/lichter">Lichter & Signale</Link>}
+        title={all ? 'Alles üben' : UNIT_META[u].title}
         actions={!all && (
           <div className="segmented" role="group" aria-label="Ansicht">
             <button type="button" aria-pressed={tab === 'lernen'} onClick={() => setParams({})}>Lernen</button>
@@ -77,7 +78,7 @@ function Practice({ data, units }: { data: LightsData; units: UnitId[] }) {
   const [round, setRound] = useState(() => buildRound(data.units, units, data.progress));
   const [key, setKey] = useState(0);
   return (
-    <div style={{ maxWidth: 860, width: '100%' }}>
+    <div className="quiz-column">
       <Quiz key={key} units={data.units} items={round}
         onNewRound={() => { setRound(buildRound(data.units, units, data.progress)); setKey((k) => k + 1); }} />
     </div>

@@ -217,7 +217,7 @@ function Runner({ exam }: { exam: Exam }) {
       {view === 'exam' ? (
         <div className="page split">
           <section className="grow stack gap-16" aria-label="Aktuelle Frage">
-            <div role="status" aria-live="polite">
+            <div role="status" aria-live="polite" className="live-slot">
               {warn && (
                 <div className="banner warn">
                   <span className="row gap-8"><IconClock /> {warn}</span>
@@ -258,7 +258,7 @@ function Runner({ exam }: { exam: Exam }) {
 
           <aside className="side card nav-panel" aria-label="Fragenübersicht">
             <div className="row between" style={{ alignItems: 'baseline' }}>
-              <h2 className="serif" style={{ fontSize: 22 }}>Fragenübersicht</h2>
+              <h2 className="section-title">Fragenübersicht</h2>
               <span className="small muted">{answeredCount} von {qs.length}</span>
             </div>
             <div className="segmented" role="group" aria-label="Fragen filtern">
@@ -308,10 +308,10 @@ function Runner({ exam }: { exam: Exam }) {
         <div className="page narrow stack gap-24">
           <div className="stack gap-8">
             <span className="kicker">Vor der Abgabe</span>
-            <h1 className="verdict-title" style={{ fontSize: 46 }}>
+            <h1 className="verdict-title">
               {openIdx.length ? `${openIdx.length} ${openIdx.length === 1 ? 'Frage ist' : 'Fragen sind'} noch offen` : 'Alle Fragen beantwortet'}
             </h1>
-            <p className="ink-2">Offene Fragen werden als falsch gewertet. Nach der Abgabe kannst du nichts mehr ändern.</p>
+            <p className="lead">Offene Fragen werden als falsch gewertet. Nach der Abgabe kannst du nichts mehr ändern.</p>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: 14 }}>
             {[[answeredCount, 'beantwortet'], [openIdx.length, 'offen'], [flaggedIdx.length, 'markiert'], [mmss(remaining), 'Restzeit']].map(([v, l]) => (
@@ -342,7 +342,7 @@ function ReviewList({ title, idx, exam, action, go }: { title: string; idx: numb
   const shown = all ? idx : idx.slice(0, LIMIT);
   return (
     <section className="card pad stack" aria-label={title}>
-      <h2 className="serif" style={{ fontSize: 23, marginBottom: 8 }}>{title} <span className="muted" style={{ fontSize: 18 }}>({idx.length})</span></h2>
+      <h2 className="section-title" style={{ marginBottom: 8 }}>{title} <span className="muted">({idx.length})</span></h2>
       {shown.map((i) => {
         const q = exam.questions[i];
         return (

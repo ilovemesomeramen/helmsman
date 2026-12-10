@@ -125,3 +125,12 @@ export function Flag({ design, shape = 'rect', width = 90, label }: { design: Fl
     </svg>
   );
 }
+
+/** Flags hoisted one above the other (multi-flag signals read from the top). */
+export function FlagHoist({ flags, width = 70 }: { flags: { name: string; design?: FlagDesign; shape?: FlagShape }[]; width?: number }) {
+  return (
+    <span className="flag-hoist">
+      {flags.map((f, i) => <Flag key={i} design={f.design!} shape={f.shape} width={width} label={f.name} />)}
+    </span>
+  );
+}

@@ -60,7 +60,7 @@ function Results({ exam, result }: { exam: Exam; result: ExamResult }) {
           <div className="stack gap-12" style={{ flex: '999 1 420px', minWidth: 0 }}>
             <span className="kicker" style={{ color: result.passed ? 'var(--ok)' : 'var(--bad-text)' }}>Prüfungsteil Fragenkatalog</span>
             <h1 className="verdict-title">{result.passed ? 'Bestanden' : 'Nicht bestanden'}</h1>
-            <p className="ink-2" style={{ fontSize: 16 }}>{verdictReason(result, exam, names)}</p>
+            <p className="lead">{verdictReason(result, exam, names)}</p>
           </div>
           <div className="row wrap gap-28" style={{ flex: '1 1 320px', justifyContent: 'flex-end' }}>
             <div className="stack">
@@ -81,25 +81,25 @@ function Results({ exam, result }: { exam: Exam; result: ExamResult }) {
           <div className="grid-auto" style={{ gap: 12 }}>
             {weakest.map((c) => (
               <Link key={c} to={`/ueben?kapitel=${c}`} className="step-card">
-                <span className="kicker" style={{ fontSize: 11, color: result.chapters[c].passed ? undefined : 'var(--bad-text)' }}>
+                <span className="kicker sm" style={{ color: result.chapters[c].passed ? undefined : 'var(--bad-text)' }}>
                   {result.chapters[c].passed ? 'Schwächstes Sachgebiet' : `Unter der ${pct(exam.profile.passPerChapter)} %-Grenze`}
                 </span>
-                <span style={{ fontWeight: 600, fontSize: 16 }}>{c} · {names[c]}</span>
+                <span className="title">{c} · {names[c]}</span>
                 <span className="small muted">{result.chapters[c].correct} von {result.chapters[c].total} richtig in dieser Probeprüfung.</span>
                 <span className="cta">Sachgebiet üben →</span>
               </Link>
             ))}
             {wrongAnswered.length > 0 && (
               <Link to="/ueben?modus=wrong" className="step-card">
-                <span className="kicker" style={{ fontSize: 11 }}>Wiederholung</span>
-                <span style={{ fontWeight: 600, fontSize: 16 }}>{wrongAnswered.length} falsch beantwortete Fragen</span>
+                <span className="kicker sm">Wiederholung</span>
+                <span className="title">{wrongAnswered.length} falsch beantwortete Fragen</span>
                 <span className="small muted">Sind samt ähnlichen Fragen in deiner Wiederholung und morgen wieder dran. Unbeantwortete Fragen bleiben neu.</span>
                 <span className="cta">Jetzt wiederholen →</span>
               </Link>
             )}
             <Link to="/pruefung" className="step-card">
-              <span className="kicker" style={{ fontSize: 11 }}>Nochmal</span>
-              <span style={{ fontWeight: 600, fontSize: 16 }}>Neue Probeprüfung</span>
+              <span className="kicker sm">Nochmal</span>
+              <span className="title">Neue Probeprüfung</span>
               <span className="small muted">Mit neu gezogenen Fragen derselben Aufteilung.</span>
               <span className="cta">Starten →</span>
             </Link>
@@ -152,7 +152,7 @@ function Results({ exam, result }: { exam: Exam; result: ExamResult }) {
                   <span className="small muted">Frage {(q.index ?? 0) + 1} · {q.chapter} {q.chapterName} · <span className="mono">{q.id}</span> · S. {q.page}</span>
                   <span className={'result-chip ' + (g.correct ? 'ok' : 'bad')}>{g.correct ? 'Richtig' : errorSummary(g.given, g.expected)}</span>
                 </div>
-                <h3 style={{ fontSize: 17, fontWeight: 600, lineHeight: 1.45 }}>{q.question}</h3>
+                <h3 className="review-question">{q.question}</h3>
                 <QuestionFigure q={q} />
                 <div className="review-options"><OptionList q={q} selected={g.given} correct={g.expected} /></div>
                 <LightsLink q={q} correct={g.expected} />

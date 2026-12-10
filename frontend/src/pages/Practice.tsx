@@ -97,7 +97,6 @@ export function Practice() {
       <PageHeader
         kicker={`Üben · ${MODES.find((m) => m.id === mode)?.label}`}
         title={title}
-        size={44}
         actions={
           <div className="segmented" role="group" aria-label="Übungsmodus">
             {MODES.map((m) => (
@@ -111,20 +110,19 @@ export function Practice() {
 
       <div className="split">
         {mode === 'chapter' && (
-          <nav className="side card nav-panel" aria-label="Sachgebiete" style={{ flex: '1 1 290px', gap: 4 }}>
-            <span className="kicker" style={{ padding: '4px 8px 8px' }}>Sachgebiet wählen</span>
+          <nav className="side card nav-panel chapter-nav" aria-label="Sachgebiet wählen">
             {CHAPTER_ORDER.map((id) => {
               const c = chapters.find((x) => x.id === id);
               return (
-                <button key={id} type="button" className="chapter-item" aria-pressed={id === chapter} onClick={() => pickChapter(id)}>
+                <button key={id} type="button" className="chapter-item" aria-pressed={id === chapter} title={c?.name} onClick={() => pickChapter(id)}>
                   <span className="chapter-badge">{id}</span>
                   <span className="stack gap-4" style={{ flex: 1, minWidth: 0 }}>
                     <span className="row between gap-8" style={{ fontWeight: 500 }}>
                       <span>{c?.name ?? id}</span>
-                      <span className="mono small muted" title="Letzte Antwort richtig">{c && c.seen && split(c).accuracy !== null ? `${split(c).accuracy} %` : ''}</span>
+                      <span className="mono small muted chapter-pct" title="Letzte Antwort richtig">{c && c.seen && split(c).accuracy !== null ? `${split(c).accuracy} %` : ''}</span>
                     </span>
                     {c ? <ProgressBar c={c} height={6} /> : <span className="bar" />}
-                    <span className="tiny muted">{c ? `${c.seen} von ${c.families} bearbeitet${c.due ? ` · ${c.due} fällig` : ''}` : ''}</span>
+                    <span className="tiny muted chapter-count">{c ? `${c.seen} von ${c.families}${c.due ? ` · ${c.due} fällig` : ''}` : ''}</span>
                   </span>
                 </button>
               );
@@ -136,7 +134,7 @@ export function Practice() {
           {session.isLoading && <p className="muted">Lade Fragen …</p>}
           {session.data && qs.length === 0 && (
             <div className="card empty">
-              <h2 className="serif" style={{ fontSize: 28 }}>{mode === 'due' ? 'Heute ist nichts fällig.' : 'Keine falschen Fragen offen.'}</h2>
+              <h2 className="headline">{mode === 'due' ? 'Heute ist nichts fällig.' : 'Keine falschen Fragen offen.'}</h2>
               <p className="muted">{mode === 'due' ? 'Neue Fragen lernst du am besten nach Sachgebiet.' : 'Falsch beantwortete Fragen aus Übung und Probeprüfung landen hier.'}</p>
               <button type="button" className="btn btn-primary" onClick={() => setMode('chapter')}>Nach Sachgebiet üben</button>
             </div>
@@ -158,8 +156,8 @@ export function Practice() {
           {finished && (
             <article className="card pad stack gap-16" style={{ alignItems: 'flex-start' }}>
               <span className="kicker">Runde beendet</span>
-              <h2 className="serif" style={{ fontSize: 40 }}>{right} von {answeredN} richtig{answeredN < qs.length ? ` · ${qs.length - answeredN} übersprungen` : ''}</h2>
-              <p className="ink-2">Falsch beantwortete Fragen kommen morgen wieder, zusammen mit ähnlichen Fragen derselben Gruppe.</p>
+              <h2 className="headline">{right} von {answeredN} richtig{answeredN < qs.length ? ` · ${qs.length - answeredN} übersprungen` : ''}</h2>
+              <p className="ink-2 measure">Falsch beantwortete Fragen kommen morgen wieder, zusammen mit ähnlichen Fragen derselben Gruppe.</p>
               <div className="row wrap gap-12">
                 <button type="button" className="btn btn-primary" onClick={() => setRound((r) => r + 1)}>Nächste Runde</button>
                 {mode === 'chapter' && (
@@ -181,7 +179,7 @@ export function Practice() {
                     </span>
                   </span>
                 </div>
-                <h2 className="question-text" style={{ fontSize: 28 }}>{q.question}</h2>
+                <h2 className="question-text">{q.question}</h2>
                 <QuestionFigure q={q} />
                 <MultiHint />
                 <OptionList q={q} selected={sel} onToggle={toggle} correct={feedback?.correctKeys ?? null} />
@@ -238,8 +236,8 @@ function Feedback({ fb, conf }: { fb: PracticeFeedback; conf: Confidence | null 
   const text = feedbackText(fb, conf);
   return (
     <div role="status" className={'feedback ' + (fb.correct ? 'ok' : 'bad')}>
-      <strong style={{ fontSize: 16 }}>{title}</strong>
-      <span style={{ fontSize: 15 }}>{text}</span>
+      <strong className="feedback-title">{title}</strong>
+      <span>{text}</span>
       <span className="row gap-8 small ink-2" style={{ marginTop: 6 }}>
         <IconCalendar size={16} />
         Nächste Wiederholung {inDays(fb.dueInDays)} (Lernstufe {fb.levelAfter} von 5).

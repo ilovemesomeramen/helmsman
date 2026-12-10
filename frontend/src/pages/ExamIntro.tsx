@@ -37,7 +37,7 @@ export function ExamIntro() {
       <div className="stack gap-12">
         <span className="kicker">Probeprüfung · Prüfungsteil Fragenkatalog</span>
         <h1 className="page-title">Bereit für {profile.total} Fragen?</h1>
-        <p className="ink-2" style={{ fontSize: 17, maxWidth: 640 }}>
+        <p className="lead">
           Die Probeprüfung ist wie die echte aufgebaut: gleiche Sachgebiete, gleiche Anzahl Fragen, gleiche Bewertung. Die Zeit läuft erst, wenn du startest.
         </p>
       </div>
@@ -68,18 +68,18 @@ export function ExamIntro() {
           [String(needed), `richtige Antworten zum Bestehen (${pct(profile.passOverall)} %)`],
         ].map(([big, label]) => (
           <div key={label} className="card-flat pad-sm stack gap-4">
-            <span className="serif" style={{ fontSize: 34, lineHeight: 1 }}>{big}</span>
+            <span className="headline">{big}</span>
             <span className="small muted">{label}</span>
           </div>
         ))}
       </div>
 
       <section className="card pad stack gap-12" aria-labelledby="howto">
-        <h2 id="howto" className="serif" style={{ fontSize: 24 }}>So funktioniert es</h2>
+        <h2 id="howto" className="section-title">So funktioniert es</h2>
         {rules.map(([title, text], i) => (
-          <div key={title} style={{ display: 'grid', gridTemplateColumns: '28px minmax(0,1fr)', gap: 12, fontSize: 15 }} className="ink-2">
-            <span className="serif" style={{ fontSize: 20, color: 'var(--accent)' }}>{i + 1}</span>
-            <span><strong style={{ color: 'var(--ink)' }}>{title}</strong> {text}</span>
+          <div key={title} className="numbered ink-2">
+            <span className="step-num">{i + 1}</span>
+            <span className="measure"><strong style={{ color: 'var(--ink)' }}>{title}</strong> {text}</span>
           </div>
         ))}
         <div className="small muted" style={{ borderTop: '1px solid var(--line-soft)', paddingTop: 12 }}>

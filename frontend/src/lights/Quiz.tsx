@@ -1,13 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useQueryClient } from '@tanstack/react-query';
 import { api } from '../api';
+import { isTypingTarget } from '../components/Question';
 import { Buoy } from './Buoy';
 import { Lamp, reduced } from './Lamp';
 import { makeQuestion, type Question, type Visual } from './quiz';
 import { DayShapes, PlayButton, SoundPattern } from './Signals';
 import { SourceRefs } from './SourceRef';
-import { Flag } from './Flag';
-import { FlagHoist } from './Learn';
+import { Flag, FlagHoist } from './Flag';
 import type { LightsUnits } from './types';
 import { NightView, TopView } from './Vessel';
 
@@ -23,7 +23,7 @@ export function QuizVisual({ units, visual, revealed }: { units: LightsUnits; vi
       const f = units.flaggen.items.find((x) => x.id === visual.id)!;
       return <Flag design={f.design!} shape={f.shape} width={180} label="Signalflagge" />;
     }
-    case 'hoist': return <FlagHoist units={units} ids={visual.ids} width={110} />;
+    case 'hoist': return <FlagHoist flags={visual.ids.map((id) => units.flaggen.items.find((x) => x.id === id)!)} width={110} />;
     case 'none': return null;
     case 'vessel': {
       const v = units.schiffe.items.find((x) => x.id === visual.id)!;
@@ -60,16 +60,20 @@ export function Quiz({ units, items, onNewRound }: { units: LightsUnits; items: 
   const next = () => { setChosen(null); setIdx((x) => x + 1); };
 
   useEffect(() => { if (chosen !== null) nextBtn.current?.focus(); }, [chosen]);
+  // One listener reading the latest render through a ref (same pattern as the catalogue practice).
+  const keys = useRef({ chosen, choose, next });
+  keys.current = { chosen, choose, next };
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.metaKey || e.ctrlKey || e.altKey || isTypingTarget(e.target)) return;
+      const k = keys.current;
       const n = '1234'.indexOf(e.key) >= 0 ? '1234'.indexOf(e.key) : 'abcd'.indexOf(e.key.toLowerCase());
-      if (n >= 0 && chosen === null) { e.preventDefault(); choose(n); }
-      else if (e.key === 'Enter' && chosen !== null) { e.preventDefault(); next(); }
+      if (n >= 0 && k.chosen === null) { e.preventDefault(); k.choose(n); }
+      else if (e.key === 'Enter' && k.chosen !== null) { e.preventDefault(); k.next(); }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  });
+  }, []);
 
   if (questions.length === 0) return <p className="muted">Keine Elemente zum Üben.</p>;
   if (!q) {
@@ -92,7 +96,7 @@ export function Quiz({ units, items, onNewRound }: { units: LightsUnits; items: 
           {questions.map((_, i) => <span key={i} className={i < results.length ? (results[i] ? 'ok' : 'bad') : i === idx ? 'cur' : ''} />)}
         </span>
       </div>
-      <h2 className="question-text" style={{ fontSize: 26 }}>{q.prompt}</h2>
+      <h2 className="question-text">{q.prompt}</h2>
       {q.visual.kind !== 'none' && <div className="quiz-visual"><QuizVisual units={units} visual={q.visual} revealed={chosen !== null} /></div>}
       <div className="options" role="group" aria-label="Antworten">
         {q.options.map((o, i) => {
@@ -100,7 +104,7 @@ export function Quiz({ units, items, onNewRound }: { units: LightsUnits; items: 
           return (
             <button key={i} type="button" className={'option' + state} disabled={chosen !== null} onClick={() => choose(i)}>
               <span className="letter">{'abcd'[i]})</span>
-              <span style={{ flex: 1 }}>{o}</span>
+              <span className="option-text">{o}</span>
             </button>
           );
         })}

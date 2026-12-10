@@ -5,6 +5,11 @@ export function mmss(totalSeconds: number): string {
   return `${m}:${r < 10 ? '0' : ''}${r}`;
 }
 
+/** Integer with the Austrian thousands separator ("1 412"). */
+export function num(n: number): string {
+  return n.toLocaleString('de-AT');
+}
+
 export function pct(ratio: number): number {
   return Math.round(ratio * 100);
 }
@@ -24,5 +29,5 @@ export function inDays(n: number): string {
 }
 
 export function plural(n: number, one: string, many: string): string {
-  return `${n.toLocaleString('de-AT')} ${n === 1 ? one : many}`;
+  return `${num(n)} ${n === 1 ? one : many}`;
 }

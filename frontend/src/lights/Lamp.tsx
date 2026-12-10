@@ -41,8 +41,8 @@ export function Lamp({ notation, size = 72, strip = true, label }: { notation: s
   }, [tl, size]);
 
   return (
-    <span className="lamp-wrap">
-      <span className="lamp-night" style={{ width: size * 1.6, height: size * 1.6 }} role="img" aria-label={label ?? `Leuchtfeuer ${notation}`}>
+    <span className="lamp-wrap" style={{ width: size * 1.6 }}>
+      <span className="lamp-night" style={{ height: size * 1.6 }} role="img" aria-label={label ?? `Leuchtfeuer ${notation}`}>
         <span ref={dot} className="lamp-dot" style={{ width: size / 5, height: size / 5 }} />
       </span>
       {strip && <RhythmStrip tl={tl} headRef={head} />}
